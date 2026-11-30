@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-30T16:19:44Z",
+  "capturedAt": "2026-11-30T17:36:28Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
   "pendingOrders": [
     {
@@ -21,13 +21,13 @@
     {
       "id": "agentic",
       "label": "Agentic",
-      "accountNumberMasked": "\u2022\u2022\u2022\u20229327",
+      "accountNumberMasked": "••••9327",
       "tradable": true,
       "analysisOnly": false,
-      "totalValue": 39.16,
+      "totalValue": 37.16,
       "cash": 1.16,
       "buyingPower": 1.16,
-      "optionsValue": 38,
+      "optionsValue": 36,
       "pendingDeposits": 0,
       "positions": [
         {
@@ -40,28 +40,45 @@
           "side": "long",
           "cost": 0.25,
           "multiplier": 100,
-          "pendingSell": 1,
-          "pendingSellLimit": 0.43,
           "openedAt": "2026-11-25T15:29:30.269667Z",
           "hardFloor": null,
-          "lastBid": 0.37,
-          "lastAsk": 0.38,
-          "lastMark": 0.375
+          "lastBid": 0.35,
+          "lastAsk": 0.36,
+          "lastMark": 0.355,
+          "pendingSell": 1,
+          "pendingSellLimit": 0.43
         }
       ]
     },
     {
       "id": "individual",
       "label": "Individual",
-      "accountNumberMasked": "\u2022\u2022\u2022\u20223364",
+      "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 231.09,
-      "cash": 231.09,
-      "buyingPower": 231.09,
-      "optionsValue": 0,
+      "totalValue": 231.05,
+      "cash": 79.05,
+      "buyingPower": 79.05,
+      "optionsValue": 152,
       "pendingDeposits": 0,
-      "positions": []
+      "positions": [
+        {
+          "optionId": "77ab50c5-28b4-4e8d-8a02-a12aebee249e",
+          "symbol": "NFLX",
+          "right": "put",
+          "strike": 60,
+          "expiration": "2026-12-24",
+          "quantity": 1,
+          "side": "long",
+          "cost": 1.52,
+          "multiplier": 100,
+          "openedAt": "2026-11-30T17:21:16.490108Z",
+          "hardFloor": null,
+          "lastBid": 1.45,
+          "lastAsk": 1.58,
+          "lastMark": 1.515
+        }
+      ]
     }
   ]
 }
