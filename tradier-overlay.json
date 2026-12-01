@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-30T22:17:51Z",
+  "capturedAt": "2026-12-01T14:36:51Z",
   "note": "Live Tradier overlay. Display only. This desk never places orders.",
   "accounts": [
     {
@@ -9,9 +9,9 @@
       "accountNumberMasked": "••••8958",
       "tradable": false,
       "analysisOnly": true,
-      "cash": 27.89,
-      "buyingPower": 27.89,
-      "totalValue": 27.89,
+      "cash": 27.86,
+      "buyingPower": 27.86,
+      "totalValue": 27.86,
       "optionsValue": 0,
       "positions": []
     }
