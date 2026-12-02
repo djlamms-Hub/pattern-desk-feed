@@ -1,22 +1,7 @@
 {
-  "capturedAt": "2026-12-02T20:34:27Z",
+  "capturedAt": "2026-12-02T21:34:12Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
-  "pendingOrders": [
-    {
-      "id": "6b107f2c-03ae-4554-abe4-1b3afcac8b90",
-      "account": "individual",
-      "symbol": "HIMS",
-      "right": "call",
-      "strike": 16,
-      "expiration": "2026-12-18",
-      "side": "buy",
-      "quantity": 1,
-      "limit": 0.61,
-      "state": "confirmed",
-      "optionId": "67afbb74-4940-4e28-bffb-8094b4fa8664",
-      "createdAt": "2026-12-02T20:27:24.835879Z"
-    }
-  ],
+  "pendingOrders": [],
   "accounts": [
     {
       "id": "agentic",
@@ -37,10 +22,10 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 248.41,
+      "totalValue": 245.41,
       "cash": 194.41,
-      "buyingPower": 133.39,
-      "optionsValue": 54,
+      "buyingPower": 194.41,
+      "optionsValue": 51,
       "pendingDeposits": 0,
       "positions": [
         {
@@ -55,9 +40,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-02T20:22:53.369402Z",
           "hardFloor": null,
-          "lastBid": 0.53,
-          "lastAsk": 0.55,
-          "lastMark": 0.54
+          "lastBid": 0.49,
+          "lastAsk": 0.52,
+          "lastMark": 0.51
         }
       ]
     }
