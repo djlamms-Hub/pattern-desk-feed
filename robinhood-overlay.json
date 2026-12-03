@@ -1,7 +1,22 @@
 {
-  "capturedAt": "2026-12-02T21:34:12Z",
+  "capturedAt": "2026-12-03T15:30:16Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
-  "pendingOrders": [],
+  "pendingOrders": [
+    {
+      "id": "6b1182d2-ede7-400f-be6b-cc6ad08add1d",
+      "account": "individual",
+      "symbol": "WMT",
+      "right": "call",
+      "strike": 130,
+      "expiration": "2026-12-18",
+      "side": "buy",
+      "quantity": 1,
+      "limit": 0.75,
+      "state": "confirmed",
+      "optionId": "d2c41b93-b1e8-4e8f-9f88-e4a03cf54575",
+      "createdAt": "2026-12-03T14:55:14.230355Z"
+    }
+  ],
   "accounts": [
     {
       "id": "agentic",
@@ -22,12 +37,28 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 245.41,
-      "cash": 194.41,
-      "buyingPower": 194.41,
-      "optionsValue": 51,
+      "totalValue": 226.39,
+      "cash": 109.39,
+      "buyingPower": 34.37,
+      "optionsValue": 117,
       "pendingDeposits": 0,
       "positions": [
+        {
+          "optionId": "d2c41b93-b1e8-4e8f-9f88-e4a03cf54575",
+          "symbol": "WMT",
+          "right": "call",
+          "strike": 130,
+          "expiration": "2026-12-18",
+          "quantity": 1,
+          "side": "long",
+          "cost": 0.85,
+          "multiplier": 100,
+          "openedAt": "2026-12-03T14:47:09.402854Z",
+          "hardFloor": null,
+          "lastBid": 0.95,
+          "lastAsk": 1,
+          "lastMark": 0.975
+        },
         {
           "optionId": "a5805bf8-44e8-4753-b615-26d0bb0fc64c",
           "symbol": "IBIT",
@@ -40,9 +71,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-02T20:22:53.369402Z",
           "hardFloor": null,
-          "lastBid": 0.49,
-          "lastAsk": 0.52,
-          "lastMark": 0.51
+          "lastBid": 0.18,
+          "lastAsk": 0.2,
+          "lastMark": 0.19
         }
       ]
     }
