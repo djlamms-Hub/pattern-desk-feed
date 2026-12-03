@@ -1,7 +1,22 @@
 {
-  "capturedAt": "2026-12-03T20:31:24Z",
+  "capturedAt": "2026-12-03T21:29:01Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
-  "pendingOrders": [],
+  "pendingOrders": [
+    {
+      "id": "6b11d820-d778-4ca5-9bed-a4bed316ed00",
+      "account": "individual",
+      "symbol": "HIMS",
+      "right": "call",
+      "strike": 16,
+      "expiration": "2026-12-18",
+      "side": "sell",
+      "quantity": 1,
+      "limit": 0.87,
+      "state": "confirmed",
+      "optionId": "67afbb74-4940-4e28-bffb-8094b4fa8664",
+      "createdAt": "2026-12-03T20:59:12.445433Z"
+    }
+  ],
   "accounts": [
     {
       "id": "agentic",
@@ -22,10 +37,10 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 241.37,
+      "totalValue": 236.37,
       "cash": 51.37,
       "buyingPower": 51.37,
-      "optionsValue": 190,
+      "optionsValue": 185,
       "pendingDeposits": 0,
       "positions": [
         {
@@ -40,9 +55,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-03T14:47:09.402854Z",
           "hardFloor": null,
-          "lastBid": 0.93,
-          "lastAsk": 0.98,
-          "lastMark": 0.955
+          "lastBid": 0.9,
+          "lastAsk": 0.94,
+          "lastMark": 0.92
         },
         {
           "optionId": "67afbb74-4940-4e28-bffb-8094b4fa8664",
@@ -56,9 +71,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-03T16:33:33.421533Z",
           "hardFloor": null,
-          "lastBid": 0.7,
-          "lastAsk": 0.75,
-          "lastMark": 0.725
+          "lastBid": 0.71,
+          "lastAsk": 0.76,
+          "lastMark": 0.735
         },
         {
           "optionId": "a5805bf8-44e8-4753-b615-26d0bb0fc64c",
@@ -72,9 +87,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-02T20:22:53.369402Z",
           "hardFloor": null,
-          "lastBid": 0.2,
-          "lastAsk": 0.22,
-          "lastMark": 0.21
+          "lastBid": 0.18,
+          "lastAsk": 0.19,
+          "lastMark": 0.185
         }
       ]
     }
