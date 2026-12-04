@@ -1,7 +1,21 @@
 {
-  "capturedAt": "2026-12-04T17:36:08Z",
+  "capturedAt": "2026-12-04T20:29:16Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
   "pendingOrders": [
+    {
+      "id": "6b131d93-610d-44de-90a3-f27a3e703e27",
+      "account": "individual",
+      "symbol": "MARA",
+      "right": "call",
+      "strike": 6,
+      "expiration": "2026-12-18",
+      "side": "sell",
+      "quantity": 4,
+      "limit": 0.21,
+      "state": "confirmed",
+      "optionId": "0894a198-c638-4261-b91b-011a0824693f",
+      "createdAt": "2026-12-04T20:07:47.241630Z"
+    },
     {
       "id": "6b11d820-d778-4ca5-9bed-a4bed316ed00",
       "account": "individual",
@@ -24,10 +38,10 @@
       "accountNumberMasked": "••••9327",
       "tradable": true,
       "analysisOnly": false,
-      "totalValue": 29.09,
+      "totalValue": 25.09,
       "cash": 5.09,
       "buyingPower": 5.09,
-      "optionsValue": 24,
+      "optionsValue": 20,
       "pendingDeposits": 0,
       "positions": [
         {
@@ -42,9 +56,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-04T14:44:46.670660Z",
           "hardFloor": null,
-          "lastBid": 0.23,
-          "lastAsk": 0.25,
-          "lastMark": 0.24
+          "lastBid": 0.19,
+          "lastAsk": 0.2,
+          "lastMark": 0.195
         }
       ]
     },
@@ -54,10 +68,10 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 359.76,
-      "cash": 119.25,
-      "buyingPower": 119.25,
-      "optionsValue": 125,
+      "totalValue": 333.35,
+      "cash": 96.23,
+      "buyingPower": 96.23,
+      "optionsValue": 124,
       "pendingDeposits": 0,
       "positions": [
         {
@@ -72,9 +86,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-03T16:33:33.421533Z",
           "hardFloor": null,
-          "lastBid": 0.5,
-          "lastAsk": 0.55,
-          "lastMark": 0.525,
+          "lastBid": 0.41,
+          "lastAsk": 0.47,
+          "lastMark": 0.44,
           "pendingSell": 1,
           "pendingSellLimit": 0.87
         },
@@ -84,15 +98,17 @@
           "right": "call",
           "strike": 6,
           "expiration": "2026-12-18",
-          "quantity": 3,
+          "quantity": 4,
           "side": "long",
-          "cost": 0.296667,
+          "cost": 0.28,
           "multiplier": 100,
           "openedAt": "2026-12-04T14:59:26.931076Z",
           "hardFloor": null,
-          "lastBid": 0.23,
-          "lastAsk": 0.25,
-          "lastMark": 0.24
+          "lastBid": 0.19,
+          "lastAsk": 0.2,
+          "lastMark": 0.195,
+          "pendingSell": 4,
+          "pendingSellLimit": 0.21
         }
       ]
     }
