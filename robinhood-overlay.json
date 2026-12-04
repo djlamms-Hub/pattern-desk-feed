@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-03T21:29:01Z",
+  "capturedAt": "2026-12-04T15:35:55Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
   "pendingOrders": [
     {
@@ -24,12 +24,29 @@
       "accountNumberMasked": "••••9327",
       "tradable": true,
       "analysisOnly": false,
-      "totalValue": 39.11,
-      "cash": 39.11,
-      "buyingPower": 39.11,
-      "optionsValue": 0,
+      "totalValue": 29.09,
+      "cash": 5.09,
+      "buyingPower": 5.09,
+      "optionsValue": 24,
       "pendingDeposits": 0,
-      "positions": []
+      "positions": [
+        {
+          "optionId": "0894a198-c638-4261-b91b-011a0824693f",
+          "symbol": "MARA",
+          "right": "call",
+          "strike": 6,
+          "expiration": "2026-12-18",
+          "quantity": 1,
+          "side": "long",
+          "cost": 0.34,
+          "multiplier": 100,
+          "openedAt": "2026-12-04T14:44:46.670660Z",
+          "hardFloor": null,
+          "lastBid": 0.23,
+          "lastAsk": 0.25,
+          "lastMark": 0.24
+        }
+      ]
     },
     {
       "id": "individual",
@@ -37,28 +54,12 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 236.37,
-      "cash": 51.37,
-      "buyingPower": 51.37,
-      "optionsValue": 185,
+      "totalValue": 358.83,
+      "cash": 119.25,
+      "buyingPower": 119.25,
+      "optionsValue": 123,
       "pendingDeposits": 0,
       "positions": [
-        {
-          "optionId": "d2c41b93-b1e8-4e8f-9f88-e4a03cf54575",
-          "symbol": "WMT",
-          "right": "call",
-          "strike": 130,
-          "expiration": "2026-12-18",
-          "quantity": 1,
-          "side": "long",
-          "cost": 0.85,
-          "multiplier": 100,
-          "openedAt": "2026-12-03T14:47:09.402854Z",
-          "hardFloor": null,
-          "lastBid": 0.9,
-          "lastAsk": 0.94,
-          "lastMark": 0.92
-        },
         {
           "optionId": "67afbb74-4940-4e28-bffb-8094b4fa8664",
           "symbol": "HIMS",
@@ -71,25 +72,27 @@
           "multiplier": 100,
           "openedAt": "2026-12-03T16:33:33.421533Z",
           "hardFloor": null,
-          "lastBid": 0.71,
-          "lastAsk": 0.76,
-          "lastMark": 0.735
+          "lastBid": 0.48,
+          "lastAsk": 0.53,
+          "lastMark": 0.505,
+          "pendingSell": 1,
+          "pendingSellLimit": 0.87
         },
         {
-          "optionId": "a5805bf8-44e8-4753-b615-26d0bb0fc64c",
-          "symbol": "IBIT",
+          "optionId": "0894a198-c638-4261-b91b-011a0824693f",
+          "symbol": "MARA",
           "right": "call",
-          "strike": 36,
+          "strike": 6,
           "expiration": "2026-12-18",
-          "quantity": 1,
+          "quantity": 3,
           "side": "long",
-          "cost": 0.55,
+          "cost": 0.296667,
           "multiplier": 100,
-          "openedAt": "2026-12-02T20:22:53.369402Z",
+          "openedAt": "2026-12-04T14:59:26.931076Z",
           "hardFloor": null,
-          "lastBid": 0.18,
-          "lastAsk": 0.19,
-          "lastMark": 0.185
+          "lastBid": 0.23,
+          "lastAsk": 0.25,
+          "lastMark": 0.24
         }
       ]
     }
