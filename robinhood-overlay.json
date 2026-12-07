@@ -1,20 +1,20 @@
 {
-  "capturedAt": "2026-12-04T21:28:51Z",
+  "capturedAt": "2026-12-07T15:34:05Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
   "pendingOrders": [
     {
-      "id": "6b11d820-d778-4ca5-9bed-a4bed316ed00",
+      "id": "6b16cd27-5ef8-4269-a0a7-026d3c98faf0",
       "account": "individual",
-      "symbol": "HIMS",
+      "symbol": "DVN",
       "right": "call",
-      "strike": 16,
+      "strike": 45,
       "expiration": "2026-12-18",
       "side": "sell",
       "quantity": 1,
-      "limit": 0.87,
+      "limit": 0.92,
       "state": "confirmed",
-      "optionId": "67afbb74-4940-4e28-bffb-8094b4fa8664",
-      "createdAt": "2026-12-03T20:59:12.445433Z"
+      "optionId": "e67061fc-deeb-4ad7-84fa-79ba8e6e0dac",
+      "createdAt": "2026-12-07T15:13:43.942688Z"
     }
   ],
   "accounts": [
@@ -24,10 +24,10 @@
       "accountNumberMasked": "••••9327",
       "tradable": true,
       "analysisOnly": false,
-      "totalValue": 23.09,
+      "totalValue": 17.09,
       "cash": 5.09,
       "buyingPower": 5.09,
-      "optionsValue": 18,
+      "optionsValue": 12,
       "pendingDeposits": 0,
       "positions": [
         {
@@ -42,9 +42,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-04T14:44:46.670660Z",
           "hardFloor": null,
-          "lastBid": 0.17,
-          "lastAsk": 0.18,
-          "lastMark": 0.175
+          "lastBid": 0.11,
+          "lastAsk": 0.12,
+          "lastMark": 0.115
         }
       ]
     },
@@ -54,45 +54,29 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 329.45,
-      "cash": 96.23,
-      "buyingPower": 96.23,
-      "optionsValue": 119,
+      "totalValue": 288.11,
+      "cash": 94.09,
+      "buyingPower": 94.09,
+      "optionsValue": 79,
       "pendingDeposits": 0,
       "positions": [
         {
-          "optionId": "67afbb74-4940-4e28-bffb-8094b4fa8664",
-          "symbol": "HIMS",
+          "optionId": "e67061fc-deeb-4ad7-84fa-79ba8e6e0dac",
+          "symbol": "DVN",
           "right": "call",
-          "strike": 16,
+          "strike": 45,
           "expiration": "2026-12-18",
           "quantity": 1,
           "side": "long",
-          "cost": 0.58,
+          "cost": 0.73,
           "multiplier": 100,
-          "openedAt": "2026-12-03T16:33:33.421533Z",
+          "openedAt": "2026-12-07T14:49:13.212438Z",
           "hardFloor": null,
-          "lastBid": 0.44,
-          "lastAsk": 0.5,
-          "lastMark": 0.47,
+          "lastBid": 0.74,
+          "lastAsk": 0.83,
+          "lastMark": 0.785,
           "pendingSell": 1,
-          "pendingSellLimit": 0.87
-        },
-        {
-          "optionId": "0894a198-c638-4261-b91b-011a0824693f",
-          "symbol": "MARA",
-          "right": "call",
-          "strike": 6,
-          "expiration": "2026-12-18",
-          "quantity": 4,
-          "side": "long",
-          "cost": 0.28,
-          "multiplier": 100,
-          "openedAt": "2026-12-04T14:59:26.931076Z",
-          "hardFloor": null,
-          "lastBid": 0.17,
-          "lastAsk": 0.18,
-          "lastMark": 0.175
+          "pendingSellLimit": 0.92
         }
       ]
     }
