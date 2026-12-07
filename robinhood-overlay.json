@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-07T17:31:32Z",
+  "capturedAt": "2026-12-07T20:40:44Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
   "pendingOrders": [
     {
@@ -24,10 +24,10 @@
       "accountNumberMasked": "••••9327",
       "tradable": true,
       "analysisOnly": false,
-      "totalValue": 15.09,
+      "totalValue": 14.09,
       "cash": 5.09,
       "buyingPower": 5.09,
-      "optionsValue": 10,
+      "optionsValue": 9,
       "pendingDeposits": 0,
       "positions": [
         {
@@ -42,9 +42,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-04T14:44:46.670660Z",
           "hardFloor": null,
-          "lastBid": 0.09,
-          "lastAsk": 0.1,
-          "lastMark": 0.095
+          "lastBid": 0.08,
+          "lastAsk": 0.09,
+          "lastMark": 0.085
         }
       ]
     },
@@ -54,12 +54,28 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 266.39,
-      "cash": 94.09,
-      "buyingPower": 94.09,
-      "optionsValue": 59,
+      "totalValue": 250.64,
+      "cash": 0.05,
+      "buyingPower": 0.05,
+      "optionsValue": 138,
       "pendingDeposits": 0,
       "positions": [
+        {
+          "optionId": "787613dc-0d55-4971-b45a-7f9cd96d5f02",
+          "symbol": "CLF",
+          "right": "call",
+          "strike": 12,
+          "expiration": "2026-12-24",
+          "quantity": 2,
+          "side": "long",
+          "cost": 0.47,
+          "multiplier": 100,
+          "openedAt": "2026-12-07T18:37:08.036453Z",
+          "hardFloor": null,
+          "lastBid": 0.43,
+          "lastAsk": 0.47,
+          "lastMark": 0.45
+        },
         {
           "optionId": "e67061fc-deeb-4ad7-84fa-79ba8e6e0dac",
           "symbol": "DVN",
@@ -72,9 +88,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-07T14:49:13.212438Z",
           "hardFloor": null,
-          "lastBid": 0.55,
-          "lastAsk": 0.63,
-          "lastMark": 0.59,
+          "lastBid": 0.45,
+          "lastAsk": 0.5,
+          "lastMark": 0.475,
           "pendingSell": 1,
           "pendingSellLimit": 0.92
         }
