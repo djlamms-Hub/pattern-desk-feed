@@ -1,22 +1,7 @@
 {
-  "capturedAt": "2026-12-07T20:40:44Z",
+  "capturedAt": "2026-12-07T21:32:08Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
-  "pendingOrders": [
-    {
-      "id": "6b16cd27-5ef8-4269-a0a7-026d3c98faf0",
-      "account": "individual",
-      "symbol": "DVN",
-      "right": "call",
-      "strike": 45,
-      "expiration": "2026-12-18",
-      "side": "sell",
-      "quantity": 1,
-      "limit": 0.92,
-      "state": "confirmed",
-      "optionId": "e67061fc-deeb-4ad7-84fa-79ba8e6e0dac",
-      "createdAt": "2026-12-07T15:13:43.942688Z"
-    }
-  ],
+  "pendingOrders": [],
   "accounts": [
     {
       "id": "agentic",
@@ -24,10 +9,10 @@
       "accountNumberMasked": "••••9327",
       "tradable": true,
       "analysisOnly": false,
-      "totalValue": 14.09,
+      "totalValue": 15.09,
       "cash": 5.09,
       "buyingPower": 5.09,
-      "optionsValue": 9,
+      "optionsValue": 10,
       "pendingDeposits": 0,
       "positions": [
         {
@@ -42,9 +27,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-04T14:44:46.670660Z",
           "hardFloor": null,
-          "lastBid": 0.08,
-          "lastAsk": 0.09,
-          "lastMark": 0.085
+          "lastBid": 0.09,
+          "lastAsk": 0.1,
+          "lastMark": 0.095
         }
       ]
     },
@@ -54,10 +39,10 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 250.64,
+      "totalValue": 254.49,
       "cash": 0.05,
       "buyingPower": 0.05,
-      "optionsValue": 138,
+      "optionsValue": 141,
       "pendingDeposits": 0,
       "positions": [
         {
@@ -72,8 +57,8 @@
           "multiplier": 100,
           "openedAt": "2026-12-07T18:37:08.036453Z",
           "hardFloor": null,
-          "lastBid": 0.43,
-          "lastAsk": 0.47,
+          "lastBid": 0.41,
+          "lastAsk": 0.49,
           "lastMark": 0.45
         },
         {
@@ -88,11 +73,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-07T14:49:13.212438Z",
           "hardFloor": null,
-          "lastBid": 0.45,
-          "lastAsk": 0.5,
-          "lastMark": 0.475,
-          "pendingSell": 1,
-          "pendingSellLimit": 0.92
+          "lastBid": 0.43,
+          "lastAsk": 0.58,
+          "lastMark": 0.505
         }
       ]
     }
