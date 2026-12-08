@@ -1,9 +1,9 @@
 {
-  "capturedAt": "2026-12-08T15:11:07Z",
+  "capturedAt": "2026-12-08T16:42:38Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
   "pendingOrders": [
     {
-      "id": "6b181b20-ea69-469f-8157-2f6d677cec22",
+      "id": "6b181f63-3fa6-4b4d-8dac-79a18f0b0ec0",
       "account": "individual",
       "symbol": "CLF",
       "right": "call",
@@ -11,10 +11,10 @@
       "expiration": "2026-12-24",
       "side": "sell",
       "quantity": 2,
-      "limit": 0.59,
+      "limit": 0.4,
       "state": "confirmed",
       "optionId": "787613dc-0d55-4971-b45a-7f9cd96d5f02",
-      "createdAt": "2026-12-08T14:58:40.998920Z"
+      "createdAt": "2026-12-08T15:16:51.617672Z"
     }
   ],
   "accounts": [
@@ -24,10 +24,10 @@
       "accountNumberMasked": "••••9327",
       "tradable": true,
       "analysisOnly": false,
-      "totalValue": 12.09,
+      "totalValue": 11.09,
       "cash": 5.09,
       "buyingPower": 5.09,
-      "optionsValue": 7,
+      "optionsValue": 6,
       "pendingDeposits": 0,
       "positions": [
         {
@@ -42,9 +42,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-04T14:44:46.670660Z",
           "hardFloor": null,
-          "lastBid": 0.06,
-          "lastAsk": 0.07,
-          "lastMark": 0.065
+          "lastBid": 0.05,
+          "lastAsk": 0.06,
+          "lastMark": 0.055
         }
       ]
     },
@@ -54,10 +54,10 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 230.18,
+      "totalValue": 201.35,
       "cash": 0.05,
       "buyingPower": 0.05,
-      "optionsValue": 119,
+      "optionsValue": 91,
       "pendingDeposits": 0,
       "positions": [
         {
@@ -72,11 +72,11 @@
           "multiplier": 100,
           "openedAt": "2026-12-07T18:37:08.036453Z",
           "hardFloor": null,
-          "lastBid": 0.31,
-          "lastAsk": 0.5,
-          "lastMark": 0.405,
+          "lastBid": 0.27,
+          "lastAsk": 0.31,
+          "lastMark": 0.29,
           "pendingSell": 2,
-          "pendingSellLimit": 0.59
+          "pendingSellLimit": 0.4
         },
         {
           "optionId": "e67061fc-deeb-4ad7-84fa-79ba8e6e0dac",
@@ -90,9 +90,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-07T14:49:13.212438Z",
           "hardFloor": null,
-          "lastBid": 0.33,
-          "lastAsk": 0.41,
-          "lastMark": 0.37
+          "lastBid": 0.28,
+          "lastAsk": 0.37,
+          "lastMark": 0.325
         }
       ]
     }
