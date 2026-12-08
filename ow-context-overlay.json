@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of_utc": "2026-12-08T19:35:30Z",
-  "as_of_et": "2026-12-08T14:35:30-05:00",
+  "as_of_utc": "2026-12-08T19:38:32Z",
+  "as_of_et": "2026-12-08T14:38:32-05:00",
   "session_date": "2026-12-08",
   "source": "yfinance 5m RTH via scripts/discovery/intraday_bars.py",
   "source_ok": true,
@@ -10,7 +10,7 @@
   "symbols": {
     "GLD": {
       "last": 345.1643,
-      "vwap": 345.7858,
+      "vwap": 345.7863,
       "vwap_side": "below",
       "vwap_reclaim_time": "10:00",
       "vwap_loss_time": "10:05",
@@ -195,7 +195,7 @@
     },
     "SE": {
       "last": 73.015,
-      "vwap": 72.4395,
+      "vwap": 72.4375,
       "vwap_side": "above",
       "vwap_reclaim_time": "11:40",
       "vwap_loss_time": "11:25",
@@ -236,7 +236,7 @@
     },
     "TSM": {
       "last": 338.06,
-      "vwap": 341.5379,
+      "vwap": 341.5305,
       "vwap_side": "below",
       "vwap_reclaim_time": null,
       "vwap_loss_time": "09:45",
@@ -272,7 +272,7 @@
     },
     "JPM": {
       "last": 310.28,
-      "vwap": 309.4008,
+      "vwap": 309.4006,
       "vwap_side": "above",
       "vwap_reclaim_time": "13:00",
       "vwap_loss_time": "12:25",
@@ -354,7 +354,7 @@
     },
     "XLF": {
       "last": 56.23,
-      "vwap": 56.0352,
+      "vwap": 56.035,
       "vwap_side": "above",
       "vwap_reclaim_time": "13:00",
       "vwap_loss_time": "12:25",
@@ -409,7 +409,7 @@
     },
     "SPY": {
       "last": 723.55,
-      "vwap": 721.9843,
+      "vwap": 721.9845,
       "vwap_side": "above",
       "vwap_reclaim_time": "11:50",
       "vwap_loss_time": "09:55",
