@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-08T17:42:30Z",
+  "capturedAt": "2026-12-08T18:06:15Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
   "pendingOrders": [],
   "accounts": [
@@ -39,7 +39,7 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 196.83,
+      "totalValue": 197.49,
       "cash": 50,
       "buyingPower": 50,
       "optionsValue": 36,
