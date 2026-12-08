@@ -1,22 +1,7 @@
 {
-  "capturedAt": "2026-12-08T17:12:48Z",
+  "capturedAt": "2026-12-08T17:39:14Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
-  "pendingOrders": [
-    {
-      "id": "6b181f63-3fa6-4b4d-8dac-79a18f0b0ec0",
-      "account": "individual",
-      "symbol": "CLF",
-      "right": "call",
-      "strike": 12,
-      "expiration": "2026-12-24",
-      "side": "sell",
-      "quantity": 2,
-      "limit": 0.4,
-      "state": "confirmed",
-      "optionId": "787613dc-0d55-4971-b45a-7f9cd96d5f02",
-      "createdAt": "2026-12-08T15:16:51.617672Z"
-    }
-  ],
+  "pendingOrders": [],
   "accounts": [
     {
       "id": "agentic",
@@ -24,10 +9,10 @@
       "accountNumberMasked": "••••9327",
       "tradable": true,
       "analysisOnly": false,
-      "totalValue": 11.09,
+      "totalValue": 12.09,
       "cash": 5.09,
       "buyingPower": 5.09,
-      "optionsValue": 6,
+      "optionsValue": 7,
       "pendingDeposits": 0,
       "positions": [
         {
@@ -42,9 +27,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-04T14:44:46.670660Z",
           "hardFloor": null,
-          "lastBid": 0.05,
-          "lastAsk": 0.06,
-          "lastMark": 0.055
+          "lastBid": 0.06,
+          "lastAsk": 0.07,
+          "lastMark": 0.065
         }
       ]
     },
@@ -54,30 +39,12 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 204.23,
-      "cash": 0.05,
-      "buyingPower": 0.05,
-      "optionsValue": 94,
+      "totalValue": 196.95,
+      "cash": 50,
+      "buyingPower": 50,
+      "optionsValue": 36,
       "pendingDeposits": 0,
       "positions": [
-        {
-          "optionId": "787613dc-0d55-4971-b45a-7f9cd96d5f02",
-          "symbol": "CLF",
-          "right": "call",
-          "strike": 12,
-          "expiration": "2026-12-24",
-          "quantity": 2,
-          "side": "long",
-          "cost": 0.47,
-          "multiplier": 100,
-          "openedAt": "2026-12-07T18:37:08.036453Z",
-          "hardFloor": null,
-          "lastBid": 0.27,
-          "lastAsk": 0.3,
-          "lastMark": 0.285,
-          "pendingSell": 2,
-          "pendingSellLimit": 0.4
-        },
         {
           "optionId": "e67061fc-deeb-4ad7-84fa-79ba8e6e0dac",
           "symbol": "DVN",
