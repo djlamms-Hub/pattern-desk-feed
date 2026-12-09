@@ -4,39 +4,39 @@
   "detector_version": "shock-monitor-v1",
   "display_only": true,
   "settle_rule": "rth-60m-no-new-extreme+higher-low-v1",
-  "session_date": "2026-12-08",
-  "as_of_utc": "2026-12-08T15:49:16Z",
-  "as_of_et": "2026-12-08T10:49:16-05:00",
+  "session_date": "2026-12-09",
+  "as_of_utc": "2026-12-09T15:49:44Z",
+  "as_of_et": "2026-12-09T10:49:44-05:00",
   "detected_at_et": "10:49",
-  "tier": 0,
-  "tier_label": "Normal",
-  "banner": null,
+  "tier": 1,
+  "tier_label": "Shock watch",
+  "banner": "Shock watch: crypto (BTC +4.3%, basket +3.8%)",
   "drivers": [],
   "fired_rules": {
     "factor": false,
     "index": false,
-    "tier1": false
+    "tier1": true
   },
   "suppressed_prior_tier2": false,
   "inputs": {
-    "btc_ovn": -0.00316,
-    "btc_ref": 47666.19,
-    "btc_0925": 47515.49,
-    "crypto_gap": 0.00833,
+    "btc_ovn": 0.04336,
+    "btc_ref": 47440.16,
+    "btc_0925": 49497.38,
+    "crypto_gap": 0.03781,
     "crypto_basket_n": 7,
-    "spy_gap": 0.00229,
-    "qqq_gap": 0.00321,
-    "pct_pinvalid": 0.30263,
-    "prior_session": "2026-12-07"
+    "spy_gap": -0.00153,
+    "qqq_gap": -0.0048,
+    "pct_pinvalid": 0.39394,
+    "prior_session": "2026-12-08"
   },
   "inputs_missing": [],
   "card_counts_at_open": {
-    "zoned": 76,
-    "with_open": 76,
-    "stopped": 6,
-    "past_t1": 8,
+    "zoned": 66,
+    "with_open": 66,
+    "stopped": 12,
+    "past_t1": 5,
     "ran": 9,
-    "valid": 53
+    "valid": 40
   },
   "thresholds": {
     "tier2": {
@@ -63,5 +63,5 @@
   },
   "clusters": {},
   "settle": {},
-  "official_levels_source": "djlamms-Hub/predictive-patterns-production@07cc3b9:archive/trader-levels/results/user-levels/2026-12/open_watch_2026-12-08.xlsx"
+  "official_levels_source": "djlamms-Hub/predictive-patterns-production@e57a4c4:archive/trader-levels/results/user-levels/2026-12/open_watch_2026-12-09.xlsx"
 }
