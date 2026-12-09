@@ -1,0 +1,44 @@
+{
+  "schema": "desk-cluster-tags-v1",
+  "session_date": "2026-12-09",
+  "as_of_et": "2026-12-09T07:25:55-05:00",
+  "source": "MAS daily brief",
+  "display_only": true,
+  "clusters": {
+    "rideshare_arete_downgrade": {
+      "label": "Rideshare · Arete downgrade",
+      "size": 2,
+      "direction": "down",
+      "basis": "Arete downgrades Uber and Lyft to Sell, warns of autonomous vehicle disruption (TradingView/Yahoo Finance headline, 12/09); RH premarket LYFT -3.96%, UBER -1.97%.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTV9kUm13ZGVkYW9PRHZmbG1rNHY2dkRfeDJtb2ViVk5XM0xWXzZCR1ZBZ0xHa3YxYWdGc2k1aTdyOUVncU1GMUJRTjY4Q0Zya1R0N2NDYUhLS2dwdkRUbDlrWkdGZWZBeTFoQXM2ZVZoNzhvN05XdFI2TV9CZHJMSDNvM1J1YXFEbTFUM1Jkb3hkSmJhbmowZEN3VndiUWhBWVBNdXJYSkdnTzhCd3ZiR0laNmdpNkp4Zzc4X0RCcTZLZjZkMVF5R0s4M2dqVGltdW9sa2NhU2NXTEN6WWdmNUhpbU1pQnp4bVNLaWJJZkxaRUp0?oc=5"
+      ]
+    },
+    "tech_pressure_pre_fomc": {
+      "label": "AI/tech · pressure pre-FOMC",
+      "size": 3,
+      "direction": "down",
+      "basis": "WSJ 12/09: tech stocks sliding ahead of the conclusion of the Fed meeting; Nvidia, Anthropic and SpaceX fell in premarket trading. Other chip/tech names are lower premarket but are not named in the WSJ/TipRanks text, so they are left out.",
+      "source_urls": [
+        "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026"
+      ]
+    }
+  },
+  "symbols": {
+    "LYFT": {
+      "cluster_id": "rideshare_arete_downgrade"
+    },
+    "UBER": {
+      "cluster_id": "rideshare_arete_downgrade"
+    },
+    "NVDA": {
+      "cluster_id": "tech_pressure_pre_fomc"
+    },
+    "ANT": {
+      "cluster_id": "tech_pressure_pre_fomc"
+    },
+    "SPCX": {
+      "cluster_id": "tech_pressure_pre_fomc"
+    }
+  }
+}
