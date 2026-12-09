@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-08T21:33:53Z",
+  "capturedAt": "2026-12-09T15:11:11Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
   "pendingOrders": [],
   "accounts": [
@@ -9,29 +9,12 @@
       "accountNumberMasked": "••••9327",
       "tradable": true,
       "analysisOnly": false,
-      "totalValue": 13.09,
-      "cash": 5.09,
-      "buyingPower": 5.09,
-      "optionsValue": 8,
+      "totalValue": 22.06,
+      "cash": 22.06,
+      "buyingPower": 22.06,
+      "optionsValue": 0,
       "pendingDeposits": 0,
-      "positions": [
-        {
-          "optionId": "0894a198-c638-4261-b91b-011a0824693f",
-          "symbol": "MARA",
-          "right": "call",
-          "strike": 6,
-          "expiration": "2026-12-18",
-          "quantity": 1,
-          "side": "long",
-          "cost": 0.34,
-          "multiplier": 100,
-          "openedAt": "2026-12-04T14:44:46.670660Z",
-          "hardFloor": null,
-          "lastBid": 0.07,
-          "lastAsk": 0.08,
-          "lastMark": 0.075
-        }
-      ]
+      "positions": []
     },
     {
       "id": "individual",
@@ -39,10 +22,10 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 207.81,
+      "totalValue": 201.57,
       "cash": 50,
       "buyingPower": 50,
-      "optionsValue": 47,
+      "optionsValue": 39,
       "pendingDeposits": 0,
       "positions": [
         {
@@ -57,9 +40,9 @@
           "multiplier": 100,
           "openedAt": "2026-12-07T14:49:13.212438Z",
           "hardFloor": null,
-          "lastBid": 0.41,
-          "lastAsk": 0.52,
-          "lastMark": 0.465
+          "lastBid": 0.35,
+          "lastAsk": 0.43,
+          "lastMark": 0.39
         }
       ]
     }
