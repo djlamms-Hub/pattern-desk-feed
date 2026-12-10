@@ -1,44 +1,64 @@
 {
   "schema": "desk-cluster-tags-v1",
-  "session_date": "2026-12-09",
-  "as_of_et": "2026-12-09T07:25:55-05:00",
+  "session_date": "2026-12-10",
+  "as_of_et": "2026-12-10T07:31:12-05:00",
   "source": "MAS daily brief",
   "display_only": true,
   "clusters": {
-    "rideshare_arete_downgrade": {
-      "label": "Rideshare · Arete downgrade",
-      "size": 2,
-      "direction": "down",
-      "basis": "Arete downgrades Uber and Lyft to Sell, warns of autonomous vehicle disruption (TradingView/Yahoo Finance headline, 12/09); RH premarket LYFT -3.96%, UBER -1.97%.",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTV9kUm13ZGVkYW9PRHZmbG1rNHY2dkRfeDJtb2ViVk5XM0xWXzZCR1ZBZ0xHa3YxYWdGc2k1aTdyOUVncU1GMUJRTjY4Q0Zya1R0N2NDYUhLS2dwdkRUbDlrWkdGZWZBeTFoQXM2ZVZoNzhvN05XdFI2TV9CZHJMSDNvM1J1YXFEbTFUM1Jkb3hkSmJhbmowZEN3VndiUWhBWVBNdXJYSkdnTzhCd3ZiR0laNmdpNkp4Zzc4X0RCcTZLZjZkMVF5R0s4M2dqVGltdW9sa2NhU2NXTEN6WWdmNUhpbU1pQnp4bVNLaWJJZkxaRUp0?oc=5"
-      ]
-    },
-    "tech_pressure_pre_fomc": {
-      "label": "AI/tech · pressure pre-FOMC",
+    "ai_infra_nscale_delay": {
+      "label": "AI infra · Nscale project delay",
       "size": 3,
       "direction": "down",
-      "basis": "WSJ 12/09: tech stocks sliding ahead of the conclusion of the Fed meeting; Nvidia, Anthropic and SpaceX fell in premarket trading. Other chip/tech names are lower premarket but are not named in the WSJ/TipRanks text, so they are left out.",
+      "basis": "TradingView 12/10: CoreWeave, Oracle and Nebius stocks fall as Nscale delays $45B Anthropic project; Morningstar/Dow Jones: Nscale halted construction at a West Virginia data center. RH premarket CRWV -2.39%, NBIS ~-2.4%, ORCL -0.63%.",
       "source_urls": [
-        "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026"
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVnhtcFRwM2JZMUYydm9leE1WYWkzT1RScHlWTGZtSkI1OWZVaFNjY1VQc3FiR2luaW5hZmRoSmUtcm5GZVo2cnI5UjBpTGpEUzk4cElpTDBzUklnRF9VZlFkMFRWUE9pV0lrNVJ0Qng1My1ycDdFT1VpNUNHVVY2X2pvUUo1RTVXTS1NUjBTVUNYNUs0eXloUEpsRHM4eEFNQ0dPa1FYUUNaN1V3a1VfUlhHRTJuWGl5U1hYanEwTHRfeGhwNENnVlNDN3Bwek5tV3QzWXNvalhmZVJiVHc?oc=5",
+        "https://www.morningstar.com/news/dow-jones/202612102557/stock-futures-slide-as-ai-worries-hawkish-fed-drag-on-sentiment"
+      ]
+    },
+    "chips_ai_trade_fades": {
+      "label": "Chips · AI trade fades post-Fed",
+      "size": 3,
+      "direction": "down",
+      "basis": "Reuters 12/10: AI trade lost steam after two days of recovery; most chip stocks lower premarket: Intel -2.8%, Micron -2.3%, AMD -2.2%. Broadcom (+0.9% on raised AI forecast) is the named outlier and is excluded.",
+      "source_urls": [
+        "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+      ]
+    },
+    "crypto_stocks_btc_slide": {
+      "label": "Crypto miners/brokers · BTC slide",
+      "size": 2,
+      "direction": "down",
+      "basis": "TipRanks 12/10: crypto stocks COIN, MARA and RIOT falling in premarket trading; Morningstar/Dow Jones: bitcoin slid 4.8% to ~$47,600 on a stronger dollar after the Fed decision.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQzFOOHJaaFN5Z1doYk5JanU5dk9Yd0M2UjdwTS0wTndJa25ycGNaYUpyZDZSeVdlSWhjZ2pRVk5tQTRibmozdXR3Y3BrLVNyZl9PWERjN0xzV19LY3k4VzRpSFoyMjladXg3RHFVN1ZvdnNYY0hSSk8zbGVVZHpRSEhmc2hkY2ZZWHRBVEp4LXY2N2IwdXQ2WDZmWkxjVDFGbHBwNHFsLUhkUlVZNzAtNzZn?oc=5",
+        "https://www.morningstar.com/news/dow-jones/202612102557/stock-futures-slide-as-ai-worries-hawkish-fed-drag-on-sentiment"
       ]
     }
   },
   "symbols": {
-    "LYFT": {
-      "cluster_id": "rideshare_arete_downgrade"
+    "CRWV": {
+      "cluster_id": "ai_infra_nscale_delay"
     },
-    "UBER": {
-      "cluster_id": "rideshare_arete_downgrade"
+    "ORCL": {
+      "cluster_id": "ai_infra_nscale_delay"
     },
-    "NVDA": {
-      "cluster_id": "tech_pressure_pre_fomc"
+    "NBIS": {
+      "cluster_id": "ai_infra_nscale_delay"
     },
-    "ANT": {
-      "cluster_id": "tech_pressure_pre_fomc"
+    "INTC": {
+      "cluster_id": "chips_ai_trade_fades"
     },
-    "SPCX": {
-      "cluster_id": "tech_pressure_pre_fomc"
+    "MU": {
+      "cluster_id": "chips_ai_trade_fades"
+    },
+    "AMD": {
+      "cluster_id": "chips_ai_trade_fades"
+    },
+    "COIN": {
+      "cluster_id": "crypto_stocks_btc_slide"
+    },
+    "MARA": {
+      "cluster_id": "crypto_stocks_btc_slide"
     }
   }
 }
