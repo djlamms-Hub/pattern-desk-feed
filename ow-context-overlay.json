@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of_utc": "2026-12-10T14:45:50Z",
-  "as_of_et": "2026-12-10T09:45:50-05:00",
+  "as_of_utc": "2026-12-10T14:48:21Z",
+  "as_of_et": "2026-12-10T09:48:21-05:00",
   "session_date": "2026-12-10",
   "source": "yfinance 5m RTH via scripts/discovery/intraday_bars.py",
   "source_ok": true,
@@ -10,7 +10,7 @@
   "symbols": {
     "GLW": {
       "last": 107.33,
-      "vwap": 106.7823,
+      "vwap": 106.7853,
       "vwap_side": "above",
       "vwap_reclaim_time": "09:35",
       "vwap_loss_time": null,
@@ -46,7 +46,7 @@
     },
     "GLD": {
       "last": 344.79,
-      "vwap": 346.1274,
+      "vwap": 346.1215,
       "vwap_side": "below",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
@@ -123,7 +123,7 @@
     },
     "SLV": {
       "last": 40.68,
-      "vwap": 40.9071,
+      "vwap": 40.9064,
       "vwap_side": "below",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
@@ -195,7 +195,7 @@
     },
     "TSM": {
       "last": 338.79,
-      "vwap": 336.2429,
+      "vwap": 336.2893,
       "vwap_side": "above",
       "vwap_reclaim_time": "09:35",
       "vwap_loss_time": null,
@@ -231,7 +231,7 @@
     },
     "JPM": {
       "last": 313.48,
-      "vwap": 311.9154,
+      "vwap": 311.9592,
       "vwap_side": "above",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
@@ -267,12 +267,12 @@
     },
     "CRM": {
       "last": 173.66,
-      "vwap": 173.335,
+      "vwap": 173.3317,
       "vwap_side": "above",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
       "or_high": 174.43,
-      "or_low": 171.64,
+      "or_low": 171.62,
       "or_break": "inside",
       "session_return_pct": -0.635,
       "rs_vs_qqq": -0.904,
@@ -339,12 +339,12 @@
     },
     "IONQ": {
       "last": 31.94,
-      "vwap": 31.6757,
+      "vwap": 31.678,
       "vwap_side": "above",
       "vwap_reclaim_time": "09:35",
       "vwap_loss_time": null,
       "or_high": 32.38,
-      "or_low": 31.142,
+      "or_low": 31.14,
       "or_break": "inside",
       "session_return_pct": -0.715,
       "rs_vs_qqq": -0.984,
@@ -389,7 +389,7 @@
     },
     "SPY": {
       "last": 723.5,
-      "vwap": 721.3782,
+      "vwap": 721.4088,
       "vwap_side": "above",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
