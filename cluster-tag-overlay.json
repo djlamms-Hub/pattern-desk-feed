@@ -1,64 +1,59 @@
 {
   "schema": "desk-cluster-tags-v1",
-  "session_date": "2026-12-10",
-  "as_of_et": "2026-12-10T07:31:12-05:00",
+  "session_date": "2026-12-11",
+  "as_of_et": "2026-12-11T07:35:22-05:00",
   "source": "MAS daily brief",
   "display_only": true,
   "clusters": {
-    "ai_infra_nscale_delay": {
-      "label": "AI infra · Nscale project delay",
+    "chips_nvda_rebound": {
+      "label": "Chips · Nvidia-led rebound",
       "size": 3,
-      "direction": "down",
-      "basis": "TradingView 12/10: CoreWeave, Oracle and Nebius stocks fall as Nscale delays $45B Anthropic project; Morningstar/Dow Jones: Nscale halted construction at a West Virginia data center. RH premarket CRWV -2.39%, NBIS ~-2.4%, ORCL -0.63%.",
+      "direction": "up",
+      "basis": "Investing.com 12/11 06:26 ET: Nvidia rose premarket, supporting chipmakers including AMD and Micron, after Thursday's AI-financing selloff. RH premarket 07:26 ET: NVDA +0.12%, AMD +1.30%, MU +2.71%.",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVnhtcFRwM2JZMUYydm9leE1WYWkzT1RScHlWTGZtSkI1OWZVaFNjY1VQc3FiR2luaW5hZmRoSmUtcm5GZVo2cnI5UjBpTGpEUzk4cElpTDBzUklnRF9VZlFkMFRWUE9pV0lrNVJ0Qng1My1ycDdFT1VpNUNHVVY2X2pvUUo1RTVXTS1NUjBTVUNYNUs0eXloUEpsRHM4eEFNQ0dPa1FYUUNaN1V3a1VfUlhHRTJuWGl5U1hYanEwTHRfeGhwNENnVlNDN3Bwek5tV3QzWXNvalhmZVJiVHc?oc=5",
-        "https://www.morningstar.com/news/dow-jones/202612102557/stock-futures-slide-as-ai-worries-hawkish-fed-drag-on-sentiment"
+        "https://ca.investing.com/news/stock-market-news/premarket-movers-planet-labs-rh-slide-on-weak-outlooks-nvidia-rebounds-5009187"
       ]
     },
-    "chips_ai_trade_fades": {
-      "label": "Chips · AI trade fades post-Fed",
-      "size": 3,
-      "direction": "down",
-      "basis": "Reuters 12/10: AI trade lost steam after two days of recovery; most chip stocks lower premarket: Intel -2.8%, Micron -2.3%, AMD -2.2%. Broadcom (+0.9% on raised AI forecast) is the named outlier and is excluded.",
-      "source_urls": [
-        "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
-      ]
-    },
-    "crypto_stocks_btc_slide": {
-      "label": "Crypto miners/brokers · BTC slide",
+    "neocloud_ai_financing": {
+      "label": "Neoclouds · AI-financing worries",
       "size": 2,
-      "direction": "down",
-      "basis": "TipRanks 12/10: crypto stocks COIN, MARA and RIOT falling in premarket trading; Morningstar/Dow Jones: bitcoin slid 4.8% to ~$47,600 on a stronger dollar after the Fed decision.",
+      "direction": "mixed",
+      "basis": "Reuters 12/11: neoclouds CoreWeave, IREN and Nebius marginally lower premarket after Nscale paused a West Virginia data center for Anthropic and Nvidia flagged sector financing risk; later RH quotes 07:26 ET show CRWV +1.98%, NBIS +1.74% (direction mixed).",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQzFOOHJaaFN5Z1doYk5JanU5dk9Yd0M2UjdwTS0wTndJa25ycGNaYUpyZDZSeVdlSWhjZ2pRVk5tQTRibmozdXR3Y3BrLVNyZl9PWERjN0xzV19LY3k4VzRpSFoyMjladXg3RHFVN1ZvdnNYY0hSSk8zbGVVZHpRSEhmc2hkY2ZZWHRBVEp4LXY2N2IwdXQ2WDZmWkxjVDFGbHBwNHFsLUhkUlVZNzAtNzZn?oc=5",
-        "https://www.morningstar.com/news/dow-jones/202612102557/stock-futures-slide-as-ai-worries-hawkish-fed-drag-on-sentiment"
+        "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+      ]
+    },
+    "hyperscalers_ai_financing": {
+      "label": "Hyperscalers · AI-financing selloff",
+      "size": 2,
+      "direction": "mixed",
+      "basis": "Reuters 12/11: hyperscalers Meta and Alphabet lost over 1% each premarket after the AI-financing selloff; RH 07:26 ET: GOOGL -1.87%, META +1.79% (direction mixed).",
+      "source_urls": [
+        "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
       ]
     }
   },
   "symbols": {
-    "CRWV": {
-      "cluster_id": "ai_infra_nscale_delay"
-    },
-    "ORCL": {
-      "cluster_id": "ai_infra_nscale_delay"
-    },
-    "NBIS": {
-      "cluster_id": "ai_infra_nscale_delay"
-    },
-    "INTC": {
-      "cluster_id": "chips_ai_trade_fades"
-    },
-    "MU": {
-      "cluster_id": "chips_ai_trade_fades"
+    "NVDA": {
+      "cluster_id": "chips_nvda_rebound"
     },
     "AMD": {
-      "cluster_id": "chips_ai_trade_fades"
+      "cluster_id": "chips_nvda_rebound"
     },
-    "COIN": {
-      "cluster_id": "crypto_stocks_btc_slide"
+    "MU": {
+      "cluster_id": "chips_nvda_rebound"
     },
-    "MARA": {
-      "cluster_id": "crypto_stocks_btc_slide"
+    "CRWV": {
+      "cluster_id": "neocloud_ai_financing"
+    },
+    "NBIS": {
+      "cluster_id": "neocloud_ai_financing"
+    },
+    "GOOGL": {
+      "cluster_id": "hyperscalers_ai_financing"
+    },
+    "META": {
+      "cluster_id": "hyperscalers_ai_financing"
     }
   }
 }
