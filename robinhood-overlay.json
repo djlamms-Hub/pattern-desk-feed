@@ -1,33 +1,33 @@
 {
-  "capturedAt": "2026-12-11T15:11:41Z",
-  "note": "Live Robinhood overlay. This desk never places orders.",
-  "pendingOrders": [],
-  "accounts": [
-    {
-      "id": "agentic",
-      "label": "Agentic",
-      "accountNumberMasked": "••••9327",
-      "tradable": true,
-      "analysisOnly": false,
-      "totalValue": 22.06,
-      "cash": 22.06,
-      "buyingPower": 22.06,
-      "optionsValue": 0,
-      "pendingDeposits": 0,
-      "positions": []
-    },
-    {
-      "id": "individual",
-      "label": "Individual",
-      "accountNumberMasked": "••••3364",
-      "tradable": false,
-      "analysisOnly": true,
-      "totalValue": 200.28,
-      "cash": 89.97,
-      "buyingPower": 89.97,
-      "optionsValue": 0,
-      "pendingDeposits": 0,
-      "positions": []
-    }
-  ]
+ "capturedAt": "2026-12-11T15:40:32Z",
+ "note": "Live Robinhood overlay. This desk never places orders.",
+ "pendingOrders": [],
+ "accounts": [
+  {
+   "id": "agentic",
+   "label": "Agentic",
+   "accountNumberMasked": "••••9327",
+   "tradable": true,
+   "analysisOnly": false,
+   "totalValue": 22.06,
+   "cash": 22.06,
+   "buyingPower": 22.06,
+   "optionsValue": 0,
+   "pendingDeposits": 0,
+   "positions": []
+  },
+  {
+   "id": "individual",
+   "label": "Individual",
+   "accountNumberMasked": "••••3364",
+   "tradable": false,
+   "analysisOnly": true,
+   "totalValue": 200.74,
+   "cash": 89.97,
+   "buyingPower": 89.97,
+   "optionsValue": 0,
+   "pendingDeposits": 0,
+   "positions": []
+  }
+ ]
 }
