@@ -1,5 +1,5 @@
 {
- "capturedAt": "2026-12-11T19:37:28Z",
+ "capturedAt": "2026-12-11T20:06:48Z",
  "note": "Live Robinhood overlay. This desk never places orders.",
  "pendingOrders": [],
  "accounts": [
@@ -39,7 +39,7 @@
    "accountNumberMasked": "••••3364",
    "tradable": false,
    "analysisOnly": true,
-   "totalValue": 196.73,
+   "totalValue": 196,
    "cash": 30.95,
    "buyingPower": 30.95,
    "optionsValue": 56,
@@ -58,8 +58,8 @@
      "openedAt": "2026-12-11T19:00:19.454473Z",
      "hardFloor": null,
      "lastBid": 0.55,
-     "lastAsk": 0.57,
-     "lastMark": 0.56
+     "lastAsk": 0.56,
+     "lastMark": 0.555
     }
    ]
   }
