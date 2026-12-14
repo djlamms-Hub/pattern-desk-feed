@@ -1,23 +1,7 @@
 {
- "capturedAt": "2026-12-14T20:39:56Z",
+ "capturedAt": "2026-12-14T21:30:16Z",
  "note": "Live Robinhood overlay. This desk never places orders.",
- "pendingOrders": [
-  {
-   "id": "6b20336c-1a41-4e86-abe9-8c77224a508a",
-   "account": "individual",
-   "symbol": "MARA",
-   "right": "call",
-   "strike": 5,
-   "expiration": "2027-01-15",
-   "side": "buy",
-   "quantity": 1,
-   "limit": 0.3,
-   "state": "confirmed",
-   "optionId": "a5726798-6c88-4afd-a15d-0b825565d5e3",
-   "createdAt": "2026-12-14T18:20:28.123461Z",
-   "asset": "option"
-  }
- ],
+ "pendingOrders": [],
  "accounts": [
   {
    "id": "agentic",
@@ -55,10 +39,10 @@
    "accountNumberMasked": "••••3364",
    "tradable": false,
    "analysisOnly": true,
-   "totalValue": 173.68,
+   "totalValue": 171.34,
    "cash": 30.95,
-   "buyingPower": 0.93,
-   "optionsValue": 38,
+   "buyingPower": 30.95,
+   "optionsValue": 36,
    "pendingDeposits": 0,
    "positions": [
     {
@@ -73,9 +57,9 @@
      "multiplier": 100,
      "openedAt": "2026-12-11T19:00:19.454473Z",
      "hardFloor": null,
-     "lastBid": 0.37,
+     "lastBid": 0.34,
      "lastAsk": 0.38,
-     "lastMark": 0.375
+     "lastMark": 0.36
     }
    ]
   }
