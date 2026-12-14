@@ -1,59 +1,59 @@
 {
   "schema": "desk-cluster-tags-v1",
-  "session_date": "2026-12-11",
-  "as_of_et": "2026-12-11T07:35:22-05:00",
+  "session_date": "2026-12-14",
+  "as_of_et": "2026-12-14T07:37:30-05:00",
   "source": "MAS daily brief",
   "display_only": true,
   "clusters": {
-    "chips_nvda_rebound": {
-      "label": "Chips · Nvidia-led rebound",
-      "size": 3,
-      "direction": "up",
-      "basis": "Investing.com 12/11 06:26 ET: Nvidia rose premarket, supporting chipmakers including AMD and Micron, after Thursday's AI-financing selloff. RH premarket 07:26 ET: NVDA +0.12%, AMD +1.30%, MU +2.71%.",
-      "source_urls": [
-        "https://ca.investing.com/news/stock-market-news/premarket-movers-planet-labs-rh-slide-on-weak-outlooks-nvidia-rebounds-5009187"
-      ]
-    },
-    "neocloud_ai_financing": {
-      "label": "Neoclouds · AI-financing worries",
+    "chips_fri_rebound": {
+      "label": "Chips · Fri rebound leaders",
       "size": 2,
       "direction": "mixed",
-      "basis": "Reuters 12/11: neoclouds CoreWeave, IREN and Nebius marginally lower premarket after Nscale paused a West Virginia data center for Anthropic and Nvidia flagged sector financing risk; later RH quotes 07:26 ET show CRWV +1.98%, NBIS +1.74% (direction mixed).",
+      "basis": "stockinvest 12/14: Friday's Nasdaq +1.09% rebound included Broadcom +8.72% and Micron +6.62% (ahead of Thu earnings); Market Sunrise: chip-led rebound in Asia lifts US futures. RH premarket 07:26 ET: MU +1.06%, AVGO -0.30% (direction mixed).",
       "source_urls": [
-        "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        "https://stockinvest.us/digest/digest-us-premarket-2026-12-14",
+        "https://marketsunrise.com/premarket-briefing/"
       ]
     },
-    "hyperscalers_ai_financing": {
-      "label": "Hyperscalers · AI-financing selloff",
+    "btc_miners_keybanc": {
+      "label": "BTC miners · KeyBanc initiations",
       "size": 2,
       "direction": "mixed",
-      "basis": "Reuters 12/11: hyperscalers Meta and Alphabet lost over 1% each premarket after the AI-financing selloff; RH 07:26 ET: GOOGL -1.87%, META +1.79% (direction mixed).",
+      "basis": "GuruFocus via Google News: KeyBanc initiated Riot Platforms at Overweight ($33 PT) and MARA at Underweight ($3 PT). RH premarket 07:26 ET: RIOT +0.94%, MARA flat (direction mixed).",
       "source_urls": [
-        "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVp3bHg2ODhpR2txZG5ISndsbGhoXzNkQmhSWWJ1eFlKSFlrcXdkMEdtRFZvTndyYmpOQmZfV3ZIYXVYZGhDSlRmMlhuU0kweVVqeTFiTGhZZEFnTzFsa3ZXcXR5eTFhTXVST3pSalVYWmhfWW00SldDWmQyZHB3M002OTlOc1VqcDVRNVN2YXFqdw?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZGY4M1RVcjkzcXZ0RHdlb0s1N3FiZ0dtZGQyUERkMWhCOFVOUlNZdmJXRUlfalBUaGRsTmp6QzFIanoyeE9IRm5hMV9SUmR4TEx4UG5fdXkyQ3hVcHRGelo0aGoyVVlDbXExRzBRbnQ1d2pFVktZdTVfSExGTmxwY1NETVpjNTAwWDM5T3dWZHdoaW45SnVZOV93?oc=5"
+      ]
+    },
+    "azure_outage": {
+      "label": "Azure outage · MSFT/META",
+      "size": 2,
+      "direction": "mixed",
+      "basis": "TradingView: Microsoft fixed an Azure outage that disrupted Instagram, WhatsApp and flights in India; 24/7 Wall St.: whether Instagram/WhatsApp going down during the Azure outage should worry Meta investors. RH premarket 07:26 ET: MSFT -0.34%, META -0.34%.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNUpTX2lRaHlUam43LWxFZWx1Y2Y3UnN0VVlNdkl3QUY2QlZpb3B0VjNiYS01azVyLXJib3M5TmpMdUFCTEdnNUFoNVdWMnc2TTI4dHVZcExoTnFPaHFvR3U5T2JLcWFsN1B6QzN5ZGk2Mm9MTjJMblY2bjFXUVRYbVlrMTJoOHprSk9HNnpsNTl5RWxLSExoOGY1MUFldlc1WU5wUXRFNS0xSXdNQWhTalY2clVNRWJYd3hjY3cxbGg5emxnMXZFTzFOR0xiR0t3UmV6dXRHOGRMdHNG?oc=5",
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZHFFREltUWg4RlZNM2xiLWZpd2hWU3FMWXh2RFNlV3ZaRVFyRDQ3VldpUm9DOFl6TXgzZ0IxWDQ5T2xpR3c1a3had2xmUGZUSWh3eWpkRWk3WV81NEM1Y1RnMVdCbmNPUHFpZzNzTUI3MmFqTEFaMjZmc2VnWWFDWG9wNDZfR3RKYUFXUmNLQlNJTDh0bVdlQy1TUXlJaGV4ZktLNFlPbGU3bzNCbDBOelg4TFhHX2dYc2lEQXZLNjgwMlRGNnVOSGtwZEZwUVI0Tkdr?oc=5"
       ]
     }
   },
   "symbols": {
-    "NVDA": {
-      "cluster_id": "chips_nvda_rebound"
-    },
-    "AMD": {
-      "cluster_id": "chips_nvda_rebound"
+    "AVGO": {
+      "cluster_id": "chips_fri_rebound"
     },
     "MU": {
-      "cluster_id": "chips_nvda_rebound"
+      "cluster_id": "chips_fri_rebound"
     },
-    "CRWV": {
-      "cluster_id": "neocloud_ai_financing"
+    "RIOT": {
+      "cluster_id": "btc_miners_keybanc"
     },
-    "NBIS": {
-      "cluster_id": "neocloud_ai_financing"
+    "MARA": {
+      "cluster_id": "btc_miners_keybanc"
     },
-    "GOOGL": {
-      "cluster_id": "hyperscalers_ai_financing"
+    "MSFT": {
+      "cluster_id": "azure_outage"
     },
     "META": {
-      "cluster_id": "hyperscalers_ai_financing"
+      "cluster_id": "azure_outage"
     }
   }
 }
