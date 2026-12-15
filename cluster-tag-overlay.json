@@ -1,59 +1,48 @@
 {
   "schema": "desk-cluster-tags-v1",
-  "session_date": "2026-12-14",
-  "as_of_et": "2026-12-14T07:37:30-05:00",
+  "session_date": "2026-12-15",
+  "as_of_et": "2026-12-15T07:30:40-05:00",
   "source": "MAS daily brief",
   "display_only": true,
   "clusters": {
-    "chips_fri_rebound": {
-      "label": "Chips · Fri rebound leaders",
-      "size": 2,
-      "direction": "mixed",
-      "basis": "stockinvest 12/14: Friday's Nasdaq +1.09% rebound included Broadcom +8.72% and Micron +6.62% (ahead of Thu earnings); Market Sunrise: chip-led rebound in Asia lifts US futures. RH premarket 07:26 ET: MU +1.06%, AVGO -0.30% (direction mixed).",
+    "orcl_ai_readthrough": {
+      "label": "AI infra · Oracle beat read-through",
+      "size": 4,
+      "direction": "up",
+      "basis": "Reuters 12/15: Oracle gained premarket after FQ2 results eased AI-infrastructure spending worries; most chip stocks higher premarket incl. Micron +1.5%, Broadcom +1.2%, Intel +0.6%. WSJ: Oracle results helped push back on AI-bubble concerns; Intel and Micron jumped ahead of the bell. RH premarket 07:20 ET: ORCL +2.43%, MU +1.59%, AVGO +1.61%, INTC +0.93%.",
       "source_urls": [
-        "https://stockinvest.us/digest/digest-us-premarket-2026-12-14",
-        "https://marketsunrise.com/premarket-briefing/"
+        "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026"
       ]
     },
-    "btc_miners_keybanc": {
-      "label": "BTC miners · KeyBanc initiations",
+    "neocloud_overnight": {
+      "label": "Neoclouds · overnight rise",
       "size": 2,
-      "direction": "mixed",
-      "basis": "GuruFocus via Google News: KeyBanc initiated Riot Platforms at Overweight ($33 PT) and MARA at Underweight ($3 PT). RH premarket 07:26 ET: RIOT +0.94%, MARA flat (direction mixed).",
+      "direction": "up",
+      "basis": "TipRanks headline: 'Why Are Neocloud Stocks CoreWeave and Nebius Rising in Overnight Trading on December 14?'. RH premarket 07:20 ET: CRWV +0.91%, NBIS +1.27%.",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVp3bHg2ODhpR2txZG5ISndsbGhoXzNkQmhSWWJ1eFlKSFlrcXdkMEdtRFZvTndyYmpOQmZfV3ZIYXVYZGhDSlRmMlhuU0kweVVqeTFiTGhZZEFnTzFsa3ZXcXR5eTFhTXVST3pSalVYWmhfWW00SldDWmQyZHB3M002OTlOc1VqcDVRNVN2YXFqdw?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZGY4M1RVcjkzcXZ0RHdlb0s1N3FiZ0dtZGQyUERkMWhCOFVOUlNZdmJXRUlfalBUaGRsTmp6QzFIanoyeE9IRm5hMV9SUmR4TEx4UG5fdXkyQ3hVcHRGelo0aGoyVVlDbXExRzBRbnQ1d2pFVktZdTVfSExGTmxwY1NETVpjNTAwWDM5T3dWZHdoaW45SnVZOV93?oc=5"
-      ]
-    },
-    "azure_outage": {
-      "label": "Azure outage · MSFT/META",
-      "size": 2,
-      "direction": "mixed",
-      "basis": "TradingView: Microsoft fixed an Azure outage that disrupted Instagram, WhatsApp and flights in India; 24/7 Wall St.: whether Instagram/WhatsApp going down during the Azure outage should worry Meta investors. RH premarket 07:26 ET: MSFT -0.34%, META -0.34%.",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNUpTX2lRaHlUam43LWxFZWx1Y2Y3UnN0VVlNdkl3QUY2QlZpb3B0VjNiYS01azVyLXJib3M5TmpMdUFCTEdnNUFoNVdWMnc2TTI4dHVZcExoTnFPaHFvR3U5T2JLcWFsN1B6QzN5ZGk2Mm9MTjJMblY2bjFXUVRYbVlrMTJoOHprSk9HNnpsNTl5RWxLSExoOGY1MUFldlc1WU5wUXRFNS0xSXdNQWhTalY2clVNRWJYd3hjY3cxbGg5emxnMXZFTzFOR0xiR0t3UmV6dXRHOGRMdHNG?oc=5",
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZHFFREltUWg4RlZNM2xiLWZpd2hWU3FMWXh2RFNlV3ZaRVFyRDQ3VldpUm9DOFl6TXgzZ0IxWDQ5T2xpR3c1a3had2xmUGZUSWh3eWpkRWk3WV81NEM1Y1RnMVdCbmNPUHFpZzNzTUI3MmFqTEFaMjZmc2VnWWFDWG9wNDZfR3RKYUFXUmNLQlNJTDh0bVdlQy1TUXlJaGV4ZktLNFlPbGU3bzNCbDBOelg4TFhHX2dYc2lEQXZLNjgwMlRGNnVOSGtwZEZwUVI0Tkdr?oc=5"
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVDUtY1M4anBxcmN5dXpraUNxOHZ0eW1oZE1vbjdIUTlmZnpzTDFrRVpXV281OTBiZGR3UHFRM01tRmFvZUlUVEdZdGt2MHJGd2lBUEhlR2hTam90U1VQSEtMdnV0SW1SQUdHY0hYOThjdDlOclN4RTh6WHg3TkoxMnoxcThZS1luMmRsMXVnZDN3N0hOeG85N0RwMUVNcmZlVEw2N2ZLRFgtUERNMUQxZEJPWmt3eTIy?oc=5"
       ]
     }
   },
   "symbols": {
-    "AVGO": {
-      "cluster_id": "chips_fri_rebound"
+    "ORCL": {
+      "cluster_id": "orcl_ai_readthrough"
     },
     "MU": {
-      "cluster_id": "chips_fri_rebound"
+      "cluster_id": "orcl_ai_readthrough"
     },
-    "RIOT": {
-      "cluster_id": "btc_miners_keybanc"
+    "AVGO": {
+      "cluster_id": "orcl_ai_readthrough"
     },
-    "MARA": {
-      "cluster_id": "btc_miners_keybanc"
+    "INTC": {
+      "cluster_id": "orcl_ai_readthrough"
     },
-    "MSFT": {
-      "cluster_id": "azure_outage"
+    "CRWV": {
+      "cluster_id": "neocloud_overnight"
     },
-    "META": {
-      "cluster_id": "azure_outage"
+    "NBIS": {
+      "cluster_id": "neocloud_overnight"
     }
   }
 }
