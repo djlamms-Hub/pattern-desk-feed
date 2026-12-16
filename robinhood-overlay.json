@@ -1,67 +1,33 @@
 {
- "capturedAt": "2026-12-16T19:04:34Z",
- "note": "Live Robinhood overlay. This desk never places orders.",
- "pendingOrders": [
-  {
-   "id": "6b22c2fb-5440-440e-b901-403b2066a7f3",
-   "account": "agentic",
-   "symbol": "MARA",
-   "right": "call",
-   "strike": 5.5,
-   "expiration": "2026-12-24",
-   "side": "sell",
-   "quantity": 1,
-   "limit": 0.03,
-   "state": "confirmed",
-   "optionId": "bfe3ec75-5826-462c-b085-92496e9c1471",
-   "createdAt": "2026-12-16T16:57:31.688092Z",
-   "asset": "option"
-  }
- ],
- "accounts": [
-  {
-   "id": "agentic",
-   "label": "Agentic",
-   "accountNumberMasked": "••••9327",
-   "tradable": true,
-   "analysisOnly": false,
-   "totalValue": 7.04,
-   "cash": 4.04,
-   "buyingPower": 4.04,
-   "optionsValue": 3,
-   "pendingDeposits": 0,
-   "positions": [
+  "capturedAt": "2026-12-16T19:41:13Z",
+  "note": "Live Robinhood overlay. This desk never places orders.",
+  "pendingOrders": [],
+  "accounts": [
     {
-     "optionId": "bfe3ec75-5826-462c-b085-92496e9c1471",
-     "symbol": "MARA",
-     "right": "call",
-     "strike": 5.5,
-     "expiration": "2026-12-24",
-     "quantity": 1,
-     "side": "long",
-     "cost": 0.18,
-     "multiplier": 100,
-     "openedAt": "2026-12-11T18:59:04.605078Z",
-     "hardFloor": 0.054,
-     "cost_flag": "ok",
-     "lastBid": 0.02,
-     "lastAsk": 0.03,
-     "lastMark": 0.025
+      "id": "agentic",
+      "label": "Agentic",
+      "accountNumberMasked": "••••9327",
+      "tradable": true,
+      "analysisOnly": false,
+      "totalValue": 7.01,
+      "cash": 7.01,
+      "buyingPower": 7.01,
+      "optionsValue": 0,
+      "pendingDeposits": 0,
+      "positions": []
+    },
+    {
+      "id": "individual",
+      "label": "Individual",
+      "accountNumberMasked": "••••3364",
+      "tradable": false,
+      "analysisOnly": true,
+      "totalValue": 153.02,
+      "cash": 52.88,
+      "buyingPower": 52.88,
+      "optionsValue": 0,
+      "pendingDeposits": 0,
+      "positions": []
     }
-   ]
-  },
-  {
-   "id": "individual",
-   "label": "Individual",
-   "accountNumberMasked": "••••3364",
-   "tradable": false,
-   "analysisOnly": true,
-   "totalValue": 153.37,
-   "cash": 52.88,
-   "buyingPower": 52.88,
-   "optionsValue": 0,
-   "pendingDeposits": 0,
-   "positions": []
-  }
- ]
+  ]
 }
