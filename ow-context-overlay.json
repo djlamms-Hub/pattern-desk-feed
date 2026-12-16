@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of_utc": "2026-12-16T20:12:29Z",
-  "as_of_et": "2026-12-16T15:12:29-05:00",
+  "as_of_utc": "2026-12-16T20:12:58Z",
+  "as_of_et": "2026-12-16T15:12:58-05:00",
   "session_date": "2026-12-16",
   "source": "yfinance 5m RTH via scripts/discovery/intraday_bars.py",
   "source_ok": true,
@@ -267,7 +267,7 @@
     },
     "UBER": {
       "last": 57.605,
-      "vwap": 56.9439,
+      "vwap": 56.9445,
       "vwap_side": "above",
       "vwap_reclaim_time": "11:30",
       "vwap_loss_time": "11:25",
