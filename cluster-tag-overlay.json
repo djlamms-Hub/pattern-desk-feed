@@ -1,48 +1,49 @@
 {
   "schema": "desk-cluster-tags-v1",
-  "session_date": "2026-12-15",
-  "as_of_et": "2026-12-15T07:30:40-05:00",
+  "session_date": "2026-12-16",
+  "as_of_et": "2026-12-16T07:32:02-05:00",
   "source": "MAS daily brief",
   "display_only": true,
   "clusters": {
-    "orcl_ai_readthrough": {
-      "label": "AI infra · Oracle beat read-through",
+    "chips_china_export": {
+      "label": "Chips · China export report",
       "size": 4,
       "direction": "up",
-      "basis": "Reuters 12/15: Oracle gained premarket after FQ2 results eased AI-infrastructure spending worries; most chip stocks higher premarket incl. Micron +1.5%, Broadcom +1.2%, Intel +0.6%. WSJ: Oracle results helped push back on AI-bubble concerns; Intel and Micron jumped ahead of the bell. RH premarket 07:20 ET: ORCL +2.43%, MU +1.59%, AVGO +1.61%, INTC +0.93%.",
+      "basis": "Reuters 12/16: chip sector bounced, Nvidia +1.6%, Intel +2.5%, Micron +3.1% premarket. Market Sunrise: Xinhua says Trump told Xi the US is willing to export more chips to China; Nasdaq 100 futures +1.2%. Headline: 'Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Rising in Premarket on December 16'. RH premarket 07:23 ET: NVDA +1.33%, MU +3.78%, INTC +3.09%, AMD +3.37%.",
       "source_urls": [
-        "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
-        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026"
+        "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
+        "https://marketsunrise.com/premarket-briefing/",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMFN4am9KTG40RVhpcUhJd19yZkZqRGpVTXpwY0JtcTE0cVNwODVGdDRsV3dXcUJFaFFQT2ROdlhtaUVRM3dvWk9xLUVDNG9yM0VBbUd1VUZvZTFoakxFQWx6Q3dJRC1oX1BTcnhwQko2VnFLOURfQXB0RlhXZ0dVVV84eXRFTV9iNEtNZklxLWJQeGozS3FWelgyUUMxdGdkSXZYbnZzRDJfS0ZRUDlWWmZvak1FdkZvWFhXajV3?oc=5"
       ]
     },
-    "neocloud_overnight": {
-      "label": "Neoclouds · overnight rise",
+    "hyperscalers_ai_rebound": {
+      "label": "Hyperscalers · AI trade rebound",
       "size": 2,
       "direction": "up",
-      "basis": "TipRanks headline: 'Why Are Neocloud Stocks CoreWeave and Nebius Rising in Overnight Trading on December 14?'. RH premarket 07:20 ET: CRWV +0.91%, NBIS +1.27%.",
+      "basis": "Reuters 12/16: US futures rise as AI trade recovers; hyperscalers Meta and Microsoft up 1.4% and 0.6% premarket. RH premarket 07:23 ET: META +1.46%, MSFT +0.57%.",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVDUtY1M4anBxcmN5dXpraUNxOHZ0eW1oZE1vbjdIUTlmZnpzTDFrRVpXV281OTBiZGR3UHFRM01tRmFvZUlUVEdZdGt2MHJGd2lBUEhlR2hTam90U1VQSEtMdnV0SW1SQUdHY0hYOThjdDlOclN4RTh6WHg3TkoxMnoxcThZS1luMmRsMXVnZDN3N0hOeG85N0RwMUVNcmZlVEw2N2ZLRFgtUERNMUQxZEJPWmt3eTIy?oc=5"
+        "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
       ]
     }
   },
   "symbols": {
-    "ORCL": {
-      "cluster_id": "orcl_ai_readthrough"
+    "NVDA": {
+      "cluster_id": "chips_china_export"
     },
     "MU": {
-      "cluster_id": "orcl_ai_readthrough"
-    },
-    "AVGO": {
-      "cluster_id": "orcl_ai_readthrough"
+      "cluster_id": "chips_china_export"
     },
     "INTC": {
-      "cluster_id": "orcl_ai_readthrough"
+      "cluster_id": "chips_china_export"
     },
-    "CRWV": {
-      "cluster_id": "neocloud_overnight"
+    "AMD": {
+      "cluster_id": "chips_china_export"
     },
-    "NBIS": {
-      "cluster_id": "neocloud_overnight"
+    "META": {
+      "cluster_id": "hyperscalers_ai_rebound"
+    },
+    "MSFT": {
+      "cluster_id": "hyperscalers_ai_rebound"
     }
   }
 }
