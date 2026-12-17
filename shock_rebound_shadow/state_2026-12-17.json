@@ -35,6 +35,16 @@
       ],
       "shock_tier": 2,
       "slot": "12:35"
+    },
+    {
+      "at_et": "2026-12-17T14:36:56-05:00",
+      "errors": [],
+      "flag_source": "official",
+      "notes": [
+        "every driver already resolved (no settle / not applicable / unsupported); nothing to evaluate"
+      ],
+      "shock_tier": 2,
+      "slot": "14:35"
     }
   ],
   "drivers": {
@@ -60,6 +70,6 @@
   "settle_rule": "rth-60m-no-new-extreme+higher-low-v1",
   "shadow_only": true,
   "shock_tier": 2,
-  "updated_et": "2026-12-17T12:36:39-05:00",
+  "updated_et": "2026-12-17T14:36:56-05:00",
   "version": "shock_rebound_shadow_v1"
 }
