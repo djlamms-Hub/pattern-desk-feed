@@ -4,39 +4,41 @@
   "detector_version": "shock-monitor-v1",
   "display_only": true,
   "settle_rule": "rth-60m-no-new-extreme+higher-low-v1",
-  "session_date": "2026-12-16",
-  "as_of_utc": "2026-12-16T15:48:55Z",
-  "as_of_et": "2026-12-16T10:48:55-05:00",
+  "session_date": "2026-12-17",
+  "as_of_utc": "2026-12-17T15:48:10Z",
+  "as_of_et": "2026-12-17T10:48:10-05:00",
   "detected_at_et": "10:48",
-  "tier": 1,
-  "tier_label": "Shock watch",
-  "banner": "Shock watch: crypto (BTC -4.5%, basket -0.5%)",
-  "drivers": [],
+  "tier": 2,
+  "tier_label": "Shock",
+  "banner": "Shock mode: index (SPY +1.3%, QQQ +1.8%) — cards below were built before the move",
+  "drivers": [
+    "index"
+  ],
   "fired_rules": {
     "factor": false,
-    "index": false,
+    "index": true,
     "tier1": true
   },
   "suppressed_prior_tier2": false,
   "inputs": {
-    "btc_ovn": -0.04452,
-    "btc_ref": 45359.17,
-    "btc_0925": 43339.75,
-    "crypto_gap": -0.00472,
+    "btc_ovn": 0.03304,
+    "btc_ref": 43761.28,
+    "btc_0925": 45206.97,
+    "crypto_gap": 0.0542,
     "crypto_basket_n": 7,
-    "spy_gap": 0.00484,
-    "qqq_gap": 0.01417,
-    "pct_pinvalid": 0.60526,
-    "prior_session": "2026-12-15"
+    "spy_gap": 0.01258,
+    "qqq_gap": 0.01846,
+    "pct_pinvalid": 0.68493,
+    "prior_session": "2026-12-16"
   },
   "inputs_missing": [],
   "card_counts_at_open": {
-    "zoned": 76,
-    "with_open": 76,
-    "stopped": 14,
-    "past_t1": 21,
-    "ran": 11,
-    "valid": 30
+    "zoned": 73,
+    "with_open": 73,
+    "stopped": 22,
+    "past_t1": 20,
+    "ran": 8,
+    "valid": 23
   },
   "thresholds": {
     "tier2": {
@@ -61,7 +63,123 @@
       "BTDR"
     ]
   },
-  "clusters": {},
-  "settle": {},
-  "official_levels_source": "djlamms-Hub/predictive-patterns-production@dd6b2a0:archive/trader-levels/results/user-levels/2026-12/open_watch_2026-12-16.xlsx"
+  "clusters": {
+    "index": [
+      "AI",
+      "AMD",
+      "ANET",
+      "BAC",
+      "BE",
+      "BTDR",
+      "CLF",
+      "COIN",
+      "CRCL",
+      "CRM",
+      "CSCO",
+      "CVNA",
+      "DKS",
+      "DVN",
+      "FSLR",
+      "FSLY",
+      "GLW",
+      "GLXY",
+      "GNRC",
+      "GOOGL",
+      "HOOD",
+      "IBIT",
+      "IBM",
+      "ISRG",
+      "MARA",
+      "META",
+      "MRNA",
+      "MSTR",
+      "NBIS",
+      "NET",
+      "PANW",
+      "PLTR",
+      "QCOM",
+      "QQQ",
+      "RDDT",
+      "RGTI",
+      "RH",
+      "RIOT",
+      "SE",
+      "SHOP",
+      "SMCI",
+      "SMH",
+      "SOFI",
+      "SOLS",
+      "SOUN",
+      "SPY",
+      "TSLA",
+      "TSM",
+      "UNH",
+      "WMT"
+    ]
+  },
+  "settle": {
+    "index": {
+      "status": "pending",
+      "earliest_et": "10:30",
+      "last_check_et": "14:35",
+      "shock_sign": 1,
+      "settle_time": null,
+      "checks": [
+        {
+          "at_et": "10:48",
+          "settled": false,
+          "driver_settled": false,
+          "cluster_settled": false,
+          "stale": false,
+          "new_extreme": [],
+          "decision": "failed",
+          "checks": {
+            "SPY": {
+              "bars": 15,
+              "stale": false,
+              "last_bar_age_min": 3.2,
+              "last_bar_end": "2026-12-17T10:45:00-05:00",
+              "session_extreme": 712.859985,
+              "extreme_ts": "10:10",
+              "extreme_age_min": 35.0,
+              "held_bars": 6,
+              "bounce": null,
+              "bounce_ts": null,
+              "swing": null,
+              "swing_ts": null,
+              "swing_held_bars": 0,
+              "higher_low": null,
+              "ok": false,
+              "why": "session extreme held only 6/12 bars"
+            },
+            "QQQ": {
+              "bars": 15,
+              "stale": false,
+              "last_bar_age_min": 3.2,
+              "last_bar_end": "2026-12-17T10:45:00-05:00",
+              "session_extreme": 660.0,
+              "extreme_ts": "10:10",
+              "extreme_age_min": 35.0,
+              "held_bars": 6,
+              "bounce": null,
+              "bounce_ts": null,
+              "swing": null,
+              "swing_ts": null,
+              "swing_held_bars": 0,
+              "higher_low": null,
+              "ok": false,
+              "why": "session extreme held only 6/12 bars"
+            }
+          },
+          "cluster": {
+            "settled": false,
+            "passed": 0,
+            "usable": 50,
+            "share": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "official_levels_source": "djlamms-Hub/predictive-patterns-production@88f7fd6:archive/trader-levels/results/user-levels/2026-12/open_watch_2026-12-17.xlsx"
 }
