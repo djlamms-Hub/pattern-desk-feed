@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of_utc": "2026-12-17T20:31:08Z",
-  "as_of_et": "2026-12-17T15:31:08-05:00",
+  "as_of_utc": "2026-12-17T20:31:23Z",
+  "as_of_et": "2026-12-17T15:31:23-05:00",
   "session_date": "2026-12-17",
   "source": "yfinance 5m RTH via scripts/discovery/intraday_bars.py",
   "source_ok": true,
@@ -231,7 +231,7 @@
     },
     "RDDT": {
       "last": 101.64,
-      "vwap": 100.8641,
+      "vwap": 100.8644,
       "vwap_side": "above",
       "vwap_reclaim_time": "10:40",
       "vwap_loss_time": "10:25",
