@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of_utc": "2026-12-17T15:06:14Z",
-  "as_of_et": "2026-12-17T10:06:14-05:00",
+  "as_of_utc": "2026-12-17T15:08:02Z",
+  "as_of_et": "2026-12-17T10:08:02-05:00",
   "session_date": "2026-12-17",
   "source": "yfinance 5m RTH via scripts/discovery/intraday_bars.py",
   "source_ok": true,
@@ -10,7 +10,7 @@
   "symbols": {
     "ANET": {
       "last": 212.678,
-      "vwap": 211.0956,
+      "vwap": 211.1214,
       "vwap_side": "above",
       "vwap_reclaim_time": "09:45",
       "vwap_loss_time": null,
@@ -46,7 +46,7 @@
     },
     "HD": {
       "last": 324.84,
-      "vwap": 325.3424,
+      "vwap": 325.3281,
       "vwap_side": "below",
       "vwap_reclaim_time": null,
       "vwap_loss_time": "09:40",
@@ -87,7 +87,7 @@
     },
     "CRM": {
       "last": 157.815,
-      "vwap": 157.1374,
+      "vwap": 157.1406,
       "vwap_side": "above",
       "vwap_reclaim_time": "09:35",
       "vwap_loss_time": null,
@@ -123,7 +123,7 @@
     },
     "CVNA": {
       "last": 78.88,
-      "vwap": 78.811,
+      "vwap": 78.8083,
       "vwap_side": "above",
       "vwap_reclaim_time": "09:45",
       "vwap_loss_time": "09:40",
@@ -195,7 +195,7 @@
     },
     "GNRC": {
       "last": 225.335,
-      "vwap": 224.3104,
+      "vwap": 224.3387,
       "vwap_side": "above",
       "vwap_reclaim_time": "09:55",
       "vwap_loss_time": null,
@@ -231,7 +231,7 @@
     },
     "RDDT": {
       "last": 99.715,
-      "vwap": 99.2327,
+      "vwap": 99.2326,
       "vwap_side": "above",
       "vwap_reclaim_time": "09:35",
       "vwap_loss_time": null,
@@ -303,7 +303,7 @@
     },
     "SNOW": {
       "last": 288.41,
-      "vwap": 286.3107,
+      "vwap": 286.3542,
       "vwap_side": "above",
       "vwap_reclaim_time": "09:40",
       "vwap_loss_time": "09:35",
@@ -389,7 +389,7 @@
     },
     "SPY": {
       "last": 711.17,
-      "vwap": 708.0528,
+      "vwap": 708.0446,
       "vwap_side": "above",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
