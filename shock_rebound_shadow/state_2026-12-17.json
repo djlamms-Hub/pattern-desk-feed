@@ -1,0 +1,45 @@
+{
+  "checks": [
+    {
+      "at_et": "2026-12-17T10:36:53-05:00",
+      "errors": [],
+      "fallback_inputs": {
+        "btc_ovn": 0.0387,
+        "crypto_gap": 0.05419804091528989,
+        "pct_pinvalid": 0.684931506849315,
+        "qqq_gap": 0.018455554735096413,
+        "spy_gap": 0.012583420847886773
+      },
+      "flag_problem": "stale: flag session_date '2026-12-16' != 2026-12-17",
+      "flag_source": "fallback",
+      "notes": [],
+      "shock_tier": 2,
+      "slot": "10:35"
+    }
+  ],
+  "drivers": {
+    "index": {
+      "cluster_n": 41,
+      "symbols": [
+        "SPY",
+        "QQQ"
+      ]
+    }
+  },
+  "flag_source": "fallback",
+  "names": {},
+  "schema": "shock-rebound-shadow-state-v1",
+  "session_date": "2026-12-17",
+  "settle": {
+    "index": {
+      "settle_time_et": null,
+      "status": "not_applicable",
+      "why": "up shock; the rebound log is down-shock only"
+    }
+  },
+  "settle_rule": "rth-60m-no-new-extreme+higher-low-v1",
+  "shadow_only": true,
+  "shock_tier": 2,
+  "updated_et": "2026-12-17T10:36:53-05:00",
+  "version": "shock_rebound_shadow_v1"
+}
