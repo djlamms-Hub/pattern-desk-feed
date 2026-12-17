@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-17T16:55:26Z",
+  "capturedAt": "2026-12-17T17:36:44Z",
   "note": "Live Tradier overlay. Display only. This desk never places orders.",
   "accounts": [
     {
@@ -23,7 +23,7 @@
           "side": "long",
           "cost": 0.09,
           "multiplier": 100,
-          "quoteAt": "2026-12-17T16:55:06Z",
+          "quoteAt": "2026-12-17T17:35:38Z",
           "lastBid": 0.03,
           "lastAsk": 0.04,
           "lastMark": 0.035
