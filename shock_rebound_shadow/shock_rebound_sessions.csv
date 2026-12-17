@@ -1,2 +1,2 @@
 session_date,flag_source,shock_tier,cluster,driver,driver_symbols,settle_status,settle_time_et,last_check_et,checks_done,rows_logged,rows_triggered,note,version
-2026-12-17,fallback,2,index,index,SPY/QQQ,not_applicable,index=not_applicable,10:35,1,0,0,,shock_rebound_shadow_v1
+2026-12-17,official,2,index,index,SPY/QQQ,not_applicable,index=not_applicable,11:35,2,0,0,every driver already resolved (no settle / not applicable / unsupported); nothing to evaluate,shock_rebound_shadow_v1
