@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-17T14:37:07Z",
+  "capturedAt": "2026-12-17T14:55:45Z",
   "note": "Live Tradier overlay. Display only. This desk never places orders.",
   "accounts": [
     {
@@ -11,8 +11,8 @@
       "analysisOnly": true,
       "cash": 2.47,
       "buyingPower": 2.47,
-      "totalValue": 5.47,
-      "optionsValue": 3,
+      "totalValue": 6.97,
+      "optionsValue": 4.5,
       "positions": [
         {
           "symbol": "MARA",
@@ -23,10 +23,10 @@
           "side": "long",
           "cost": 0.09,
           "multiplier": 100,
-          "quoteAt": "2026-12-17T14:37:06Z",
-          "lastBid": 0.02,
-          "lastAsk": 0.04,
-          "lastMark": 0.03
+          "quoteAt": "2026-12-17T14:55:44Z",
+          "lastBid": 0.04,
+          "lastAsk": 0.05,
+          "lastMark": 0.045
         }
       ]
     }
