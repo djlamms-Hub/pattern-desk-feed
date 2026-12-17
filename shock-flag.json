@@ -5,8 +5,8 @@
   "display_only": true,
   "settle_rule": "rth-60m-no-new-extreme+higher-low-v1",
   "session_date": "2026-12-17",
-  "as_of_utc": "2026-12-17T15:48:10Z",
-  "as_of_et": "2026-12-17T10:48:10-05:00",
+  "as_of_utc": "2026-12-17T16:54:11Z",
+  "as_of_et": "2026-12-17T11:54:11-05:00",
   "detected_at_et": "10:48",
   "tier": 2,
   "tier_label": "Shock",
@@ -176,6 +176,59 @@
             "passed": 0,
             "usable": 50,
             "share": 0.0
+          }
+        },
+        {
+          "at_et": "11:54",
+          "settled": false,
+          "driver_settled": false,
+          "cluster_settled": false,
+          "stale": false,
+          "new_extreme": [],
+          "decision": "failed",
+          "checks": {
+            "SPY": {
+              "bars": 28,
+              "stale": false,
+              "last_bar_age_min": 4.2,
+              "last_bar_end": "2026-12-17T11:50:00-05:00",
+              "session_extreme": 715.940002,
+              "extreme_ts": "11:45",
+              "extreme_age_min": 5.0,
+              "held_bars": 0,
+              "bounce": null,
+              "bounce_ts": null,
+              "swing": null,
+              "swing_ts": null,
+              "swing_held_bars": 0,
+              "higher_low": null,
+              "ok": false,
+              "why": "session extreme held only 0/12 bars"
+            },
+            "QQQ": {
+              "bars": 28,
+              "stale": false,
+              "last_bar_age_min": 4.2,
+              "last_bar_end": "2026-12-17T11:50:00-05:00",
+              "session_extreme": 663.669983,
+              "extreme_ts": "11:45",
+              "extreme_age_min": 5.0,
+              "held_bars": 0,
+              "bounce": null,
+              "bounce_ts": null,
+              "swing": null,
+              "swing_ts": null,
+              "swing_held_bars": 0,
+              "higher_low": null,
+              "ok": false,
+              "why": "session extreme held only 0/12 bars"
+            }
+          },
+          "cluster": {
+            "settled": false,
+            "passed": 2,
+            "usable": 50,
+            "share": 0.04
           }
         }
       ]
