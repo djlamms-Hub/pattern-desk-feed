@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of_utc": "2026-12-18T20:40:36Z",
-  "as_of_et": "2026-12-18T15:40:36-05:00",
+  "as_of_utc": "2026-12-18T20:42:32Z",
+  "as_of_et": "2026-12-18T15:42:32-05:00",
   "session_date": "2026-12-18",
   "source": "yfinance 5m RTH via scripts/discovery/intraday_bars.py",
   "source_ok": true,
@@ -10,7 +10,7 @@
   "symbols": {
     "IWM": {
       "last": 267.13,
-      "vwap": 266.778,
+      "vwap": 266.7776,
       "vwap_side": "above",
       "vwap_reclaim_time": "14:50",
       "vwap_loss_time": "14:15",
@@ -231,7 +231,7 @@
     },
     "UBER": {
       "last": 59.9087,
-      "vwap": 59.6522,
+      "vwap": 59.6519,
       "vwap_side": "above",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
@@ -267,7 +267,7 @@
     },
     "NKE": {
       "last": 32.065,
-      "vwap": 32.4283,
+      "vwap": 32.4284,
       "vwap_side": "below",
       "vwap_reclaim_time": "13:45",
       "vwap_loss_time": "14:10",
@@ -389,7 +389,7 @@
     },
     "SPY": {
       "last": 726.95,
-      "vwap": 725.8605,
+      "vwap": 725.8604,
       "vwap_side": "above",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
