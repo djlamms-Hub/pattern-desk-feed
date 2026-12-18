@@ -1,23 +1,7 @@
 {
-  "capturedAt": "2026-12-18T20:39:56Z",
+  "capturedAt": "2026-12-18T21:32:27Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
-  "pendingOrders": [
-    {
-      "id": "6b256012-8619-4330-ba35-cf331bb81a28",
-      "account": "individual",
-      "symbol": "IBIT",
-      "right": "call",
-      "strike": 25.5,
-      "expiration": "2026-12-31",
-      "side": "sell",
-      "quantity": 1,
-      "limit": 1.6,
-      "state": "confirmed",
-      "optionId": "5834e66c-fafa-4479-a3c5-065239ea3b66",
-      "createdAt": "2026-12-18T16:32:18.606844Z",
-      "asset": "option"
-    }
-  ],
+  "pendingOrders": [],
   "accounts": [
     {
       "id": "agentic",
@@ -55,9 +39,9 @@
           "cost": 1.27,
           "multiplier": 100,
           "openedAt": "2026-12-18T15:06:24.004124Z",
-          "lastBid": 1.44,
+          "lastBid": 1.43,
           "lastAsk": 1.46,
-          "lastMark": 1.45,
+          "lastMark": 1.445,
           "hardFloor": 0.381,
           "cost_flag": "ok"
         }
