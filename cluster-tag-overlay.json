@@ -1,35 +1,33 @@
 {
   "schema": "desk-cluster-tags-v1",
-  "session_date": "2026-12-17",
-  "as_of_et": "2026-12-17T07:28:35-05:00",
+  "session_date": "2026-12-18",
+  "as_of_et": "2026-12-18T07:30:50-05:00",
   "source": "MAS daily brief",
   "display_only": true,
   "clusters": {
-    "chips_rally_day2": {
-      "label": "Chips · rally extends pre-MU",
-      "size": 5,
-      "direction": "up",
-      "basis": "Reuters 12/17 04:50 ET: chip stocks sharply higher premarket - Broadcom +1.9%, Intel +3.4%, AMD +4.1%, Micron +3.6% ahead of results, Nvidia +5% - after China chip-export reports and the $8.5B Micron-Apple deal revived the AI trade. RH premarket 07:20 ET: NVDA +4.68%, AMD +4.10%, MU +2.62%, INTC +2.96%, AVGO +2.21%.",
+    "chips_micron_pause": {
+      "label": "Chips · Micron post-earnings pause",
+      "size": 4,
+      "direction": "down",
+      "basis": "Reuters 12/18 05:26 ET: chipmakers trading lower premarket as Micron (-5.4%) slides after Q1 update citing export controls, weak China demand, and data-center regulation — AMD -2.1%, Intel -2.8%, Broadcom -1% — pausing Thursday's SOX +8.6% rally. RH premarket 07:22 ET: MU -5.21%, INTC -2.53%, AMD -0.27%, AVGO -0.75%.",
       "source_urls": [
-        "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+        "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
+        "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html"
       ]
     }
   },
   "symbols": {
-    "NVDA": {
-      "cluster_id": "chips_rally_day2"
+    "MU": {
+      "cluster_id": "chips_micron_pause"
     },
     "AMD": {
-      "cluster_id": "chips_rally_day2"
-    },
-    "MU": {
-      "cluster_id": "chips_rally_day2"
+      "cluster_id": "chips_micron_pause"
     },
     "INTC": {
-      "cluster_id": "chips_rally_day2"
+      "cluster_id": "chips_micron_pause"
     },
     "AVGO": {
-      "cluster_id": "chips_rally_day2"
+      "cluster_id": "chips_micron_pause"
     }
   }
 }
