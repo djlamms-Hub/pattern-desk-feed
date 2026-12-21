@@ -1,33 +1,45 @@
 {
   "schema": "desk-cluster-tags-v1",
-  "session_date": "2026-12-18",
-  "as_of_et": "2026-12-18T07:30:50-05:00",
+  "session_date": "2026-12-21",
+  "as_of_et": "2026-12-21T07:33:23-05:00",
   "source": "MAS daily brief",
   "display_only": true,
   "clusters": {
-    "chips_micron_pause": {
-      "label": "Chips · Micron post-earnings pause",
-      "size": 4,
-      "direction": "down",
-      "basis": "Reuters 12/18 05:26 ET: chipmakers trading lower premarket as Micron (-5.4%) slides after Q1 update citing export controls, weak China demand, and data-center regulation — AMD -2.1%, Intel -2.8%, Broadcom -1% — pausing Thursday's SOX +8.6% rally. RH premarket 07:22 ET: MU -5.21%, INTC -2.53%, AMD -0.27%, AVGO -0.75%.",
+    "chips_senate_export_controls": {
+      "label": "Chips · Senate export-control bill",
+      "size": 3,
+      "direction": "mixed",
+      "basis": "Kotak Neo 12/21: 'AI Stocks: Nvidia, AMD and Broadcom in Focus After US Senate Backs Stricter China Chip Export Controls' (names NVDA, AMD, AVGO). Yahoo Finance 12/21: Senate voted Sunday to strengthen export controls on advanced semiconductors to China; package heads to House. RH premarket ~07:22 ET: NVDA +1.37%, AMD -0.72%, AVGO -0.28%.",
       "source_urls": [
-        "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
-        "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html"
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNal9ka2lLSHp4c2U4a0tEckdyLXp5V3gtUmgzay13VHE1VUZqSmZ3bzZINnlDZllpZktRam41aS1VRUlVaTJHUFgyUXRqcmhQRmcxX1ZxTlBpRWI4Q0wxNjU5QW5WaGJOXzBLS0N6blE3MTF2ZVBUY3RTM1ZPUC02ejNaeFpNc2JrV1dpUDFsbTNISzloUF9FQ0N6LUFISEJYRlM0ZVpORmlPTVZUajVSbFZqUjN0WG9COE1kYmRndWZ4MlY2cDNZV0hZOHF3ZUJRS2l0UXBuRE1CTVZ6OUhj?oc=5",
+        "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html"
+      ]
+    },
+    "cyber_openai_scare": {
+      "label": "Cybersecurity · OpenAI scare surge",
+      "size": 2,
+      "direction": "up",
+      "basis": "Invezz 12/21 06:24 ET: 'Why are CrowdStrike and Palo Alto stocks surging after OpenAI's latest AI scare?' (names CRWD and PANW). RH premarket ~07:22 ET: CRWD +1.71%, PANW +1.82%.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc3dzOXBhZlUtdTZzZ25KMWFvaHFkMDhIbzdkMndhcTI0OVFvSlJXSGNDY3JPOUwwbkZXdDZONU1tSlB4WTU0SkM4NUphTmF1ZDdOUGFCdWhhRDAweVlwNVJ1V0pMNTlCak8yaXFnbDlrN09uQWhucV9nR180OXJUdy1IUFBFZThjX1BLS1FLU0ZXSmRnLTVSaG1xZWVnak55YzhqX2c5Z3o5eUJMR0thd0RyaU8?oc=5"
       ]
     }
   },
   "symbols": {
-    "MU": {
-      "cluster_id": "chips_micron_pause"
+    "NVDA": {
+      "cluster_id": "chips_senate_export_controls"
     },
     "AMD": {
-      "cluster_id": "chips_micron_pause"
-    },
-    "INTC": {
-      "cluster_id": "chips_micron_pause"
+      "cluster_id": "chips_senate_export_controls"
     },
     "AVGO": {
-      "cluster_id": "chips_micron_pause"
+      "cluster_id": "chips_senate_export_controls"
+    },
+    "CRWD": {
+      "cluster_id": "cyber_openai_scare"
+    },
+    "PANW": {
+      "cluster_id": "cyber_openai_scare"
     }
   }
 }
