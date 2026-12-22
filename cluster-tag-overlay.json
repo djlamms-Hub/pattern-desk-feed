@@ -1,45 +1,48 @@
 {
   "schema": "desk-cluster-tags-v1",
-  "session_date": "2026-12-21",
-  "as_of_et": "2026-12-21T07:33:23-05:00",
+  "session_date": "2026-12-22",
+  "as_of_et": "2026-12-22T07:26:55-05:00",
   "source": "MAS daily brief",
   "display_only": true,
   "clusters": {
-    "chips_senate_export_controls": {
-      "label": "Chips · Senate export-control bill",
-      "size": 3,
-      "direction": "mixed",
-      "basis": "Kotak Neo 12/21: 'AI Stocks: Nvidia, AMD and Broadcom in Focus After US Senate Backs Stricter China Chip Export Controls' (names NVDA, AMD, AVGO). Yahoo Finance 12/21: Senate voted Sunday to strengthen export controls on advanced semiconductors to China; package heads to House. RH premarket ~07:22 ET: NVDA +1.37%, AMD -0.72%, AVGO -0.28%.",
+    "chips_congress_export_curbs": {
+      "label": "Chips · Congress export curbs",
+      "size": 9,
+      "direction": "down",
+      "basis": "StockAnalysis 12/22 5:45 AM ET: 'Nvidia falls 4.7% premarket and AMD drops 4.8% as House sends chip export curbs to Trump'; premarket table lists MRVL -6.4%, ARM -5.5%, AMD -4.8%, NVDA -4.7%, TSM -4.1%, MU -3.9%, AVGO -3.8%, INTC -2.8%, SMH -4.2%. Yahoo/Stocktwits 12/22 1:45 AM ET: NVDA, MU slid overnight as China weighed pushback on US chip bill. RH premarket ~07:19 ET: MRVL -6.47%, ARM -5.76%, AMD -5.53%, NVDA -5.27%, SMH -4.62%, TSM -4.54%, MU -4.26%, AVGO -3.94%, INTC -3.67%.",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNal9ka2lLSHp4c2U4a0tEckdyLXp5V3gtUmgzay13VHE1VUZqSmZ3bzZINnlDZllpZktRam41aS1VRUlVaTJHUFgyUXRqcmhQRmcxX1ZxTlBpRWI4Q0wxNjU5QW5WaGJOXzBLS0N6blE3MTF2ZVBUY3RTM1ZPUC02ejNaeFpNc2JrV1dpUDFsbTNISzloUF9FQ0N6LUFISEJYRlM0ZVpORmlPTVZUajVSbFZqUjN0WG9COE1kYmRndWZ4MlY2cDNZV0hZOHF3ZUJRS2l0UXBuRE1CTVZ6OUhj?oc=5",
-        "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html"
-      ]
-    },
-    "cyber_openai_scare": {
-      "label": "Cybersecurity · OpenAI scare surge",
-      "size": 2,
-      "direction": "up",
-      "basis": "Invezz 12/21 06:24 ET: 'Why are CrowdStrike and Palo Alto stocks surging after OpenAI's latest AI scare?' (names CRWD and PANW). RH premarket ~07:22 ET: CRWD +1.71%, PANW +1.82%.",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc3dzOXBhZlUtdTZzZ25KMWFvaHFkMDhIbzdkMndhcTI0OVFvSlJXSGNDY3JPOUwwbkZXdDZONU1tSlB4WTU0SkM4NUphTmF1ZDdOUGFCdWhhRDAweVlwNVJ1V0pMNTlCak8yaXFnbDlrN09uQWhucV9nR180OXJUdy1IUFBFZThjX1BLS1FLU0ZXSmRnLTVSaG1xZWVnak55YzhqX2c5Z3o5eUJMR0thd0RyaU8?oc=5"
+        "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/",
+        "https://finance.yahoo.com/technology/articles/nvda-mu-sndk-apld-slide-064507667.html"
       ]
     }
   },
   "symbols": {
     "NVDA": {
-      "cluster_id": "chips_senate_export_controls"
+      "cluster_id": "chips_congress_export_curbs"
     },
     "AMD": {
-      "cluster_id": "chips_senate_export_controls"
+      "cluster_id": "chips_congress_export_curbs"
     },
     "AVGO": {
-      "cluster_id": "chips_senate_export_controls"
+      "cluster_id": "chips_congress_export_curbs"
     },
-    "CRWD": {
-      "cluster_id": "cyber_openai_scare"
+    "MU": {
+      "cluster_id": "chips_congress_export_curbs"
     },
-    "PANW": {
-      "cluster_id": "cyber_openai_scare"
+    "SMH": {
+      "cluster_id": "chips_congress_export_curbs"
+    },
+    "INTC": {
+      "cluster_id": "chips_congress_export_curbs"
+    },
+    "TSM": {
+      "cluster_id": "chips_congress_export_curbs"
+    },
+    "ARM": {
+      "cluster_id": "chips_congress_export_curbs"
+    },
+    "MRVL": {
+      "cluster_id": "chips_congress_export_curbs"
     }
   }
 }
