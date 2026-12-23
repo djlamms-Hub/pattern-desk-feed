@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of_utc": "2026-12-23T16:29:54Z",
-  "as_of_et": "2026-12-23T11:29:54-05:00",
+  "as_of_utc": "2026-12-23T16:36:59Z",
+  "as_of_et": "2026-12-23T11:36:59-05:00",
   "session_date": "2026-12-23",
   "source": "yfinance 5m RTH via scripts/discovery/intraday_bars.py",
   "source_ok": false,
@@ -9,8 +9,8 @@
   "bar_interval": "5m",
   "symbols": {
     "SPCX": {
-      "last": 158.68,
-      "vwap": 157.6914,
+      "last": 158.925,
+      "vwap": 157.7023,
       "vwap_side": "above",
       "vwap_reclaim_time": "09:40",
       "vwap_loss_time": null,
@@ -20,7 +20,7 @@
       "session_return_pct": null,
       "rs_vs_qqq": null,
       "rs_vs_spy": null,
-      "bars_used": 23,
+      "bars_used": 25,
       "entry_state": {
         "state": "expired",
         "reason": "t1_tag",
@@ -33,7 +33,7 @@
         "expires_at": null,
         "expiry_reason": "t1_tag",
         "state_bar_ts": "2026-12-23T09:30:00-05:00",
-        "asof_bar_ts": "2026-12-23T11:20:00-05:00",
+        "asof_bar_ts": "2026-12-23T11:30:00-05:00",
         "confirmations": [],
         "zone_lo": 147.07,
         "zone_hi": 148.51,
@@ -45,8 +45,8 @@
       }
     },
     "FSLY": {
-      "last": 20.73,
-      "vwap": 20.5432,
+      "last": 20.685,
+      "vwap": 20.5522,
       "vwap_side": "above",
       "vwap_reclaim_time": "10:30",
       "vwap_loss_time": "09:45",
@@ -56,7 +56,7 @@
       "session_return_pct": null,
       "rs_vs_qqq": null,
       "rs_vs_spy": null,
-      "bars_used": 23,
+      "bars_used": 25,
       "entry_state": {
         "state": "expired",
         "reason": "t1_tag",
@@ -69,7 +69,7 @@
         "expires_at": null,
         "expiry_reason": "t1_tag",
         "state_bar_ts": "2026-12-23T09:30:00-05:00",
-        "asof_bar_ts": "2026-12-23T11:20:00-05:00",
+        "asof_bar_ts": "2026-12-23T11:30:00-05:00",
         "confirmations": [],
         "zone_lo": 20.0,
         "zone_hi": 20.11,
@@ -81,8 +81,8 @@
       }
     },
     "CRM": {
-      "last": 153.77,
-      "vwap": 153.6442,
+      "last": 153.76,
+      "vwap": 153.6477,
       "vwap_side": "above",
       "vwap_reclaim_time": "11:20",
       "vwap_loss_time": "10:00",
@@ -92,7 +92,7 @@
       "session_return_pct": null,
       "rs_vs_qqq": null,
       "rs_vs_spy": null,
-      "bars_used": 23,
+      "bars_used": 25,
       "entry_state": {
         "state": "expired",
         "reason": "t1_tag",
@@ -105,7 +105,7 @@
         "expires_at": null,
         "expiry_reason": "t1_tag",
         "state_bar_ts": "2026-12-23T09:30:00-05:00",
-        "asof_bar_ts": "2026-12-23T11:20:00-05:00",
+        "asof_bar_ts": "2026-12-23T11:30:00-05:00",
         "confirmations": [],
         "zone_lo": 156.63,
         "zone_hi": 158.55,
@@ -117,8 +117,8 @@
       }
     },
     "BAC": {
-      "last": 46.635,
-      "vwap": 46.6499,
+      "last": 46.67,
+      "vwap": 46.6501,
       "vwap_side": "at",
       "vwap_reclaim_time": "10:45",
       "vwap_loss_time": "11:00",
@@ -128,7 +128,7 @@
       "session_return_pct": null,
       "rs_vs_qqq": null,
       "rs_vs_spy": null,
-      "bars_used": 23,
+      "bars_used": 25,
       "entry_state": {
         "state": "amber",
         "reason": "near_zone",
@@ -141,7 +141,7 @@
         "expires_at": null,
         "expiry_reason": null,
         "state_bar_ts": "2026-12-23T09:45:00-05:00",
-        "asof_bar_ts": "2026-12-23T11:20:00-05:00",
+        "asof_bar_ts": "2026-12-23T11:30:00-05:00",
         "confirmations": [],
         "zone_lo": 47.1,
         "zone_hi": 47.79,
@@ -153,8 +153,8 @@
       }
     },
     "ISRG": {
-      "last": 432.58,
-      "vwap": 432.6601,
+      "last": 432.71,
+      "vwap": 432.6593,
       "vwap_side": "at",
       "vwap_reclaim_time": "10:40",
       "vwap_loss_time": "11:10",
@@ -164,7 +164,7 @@
       "session_return_pct": null,
       "rs_vs_qqq": null,
       "rs_vs_spy": null,
-      "bars_used": 23,
+      "bars_used": 25,
       "entry_state": {
         "state": "amber",
         "reason": "near_zone",
@@ -177,7 +177,7 @@
         "expires_at": null,
         "expiry_reason": null,
         "state_bar_ts": "2026-12-23T09:30:00-05:00",
-        "asof_bar_ts": "2026-12-23T11:20:00-05:00",
+        "asof_bar_ts": "2026-12-23T11:30:00-05:00",
         "confirmations": [],
         "zone_lo": 425.61,
         "zone_hi": 431.38,
@@ -189,8 +189,8 @@
       }
     },
     "NFLX": {
-      "last": 64.45,
-      "vwap": 64.266,
+      "last": 64.4399,
+      "vwap": 64.2706,
       "vwap_side": "above",
       "vwap_reclaim_time": "09:40",
       "vwap_loss_time": null,
@@ -200,7 +200,7 @@
       "session_return_pct": null,
       "rs_vs_qqq": null,
       "rs_vs_spy": null,
-      "bars_used": 23,
+      "bars_used": 25,
       "entry_state": {
         "state": "expired",
         "reason": "t1_tag",
@@ -213,7 +213,7 @@
         "expires_at": null,
         "expiry_reason": "t1_tag",
         "state_bar_ts": "2026-12-23T09:30:00-05:00",
-        "asof_bar_ts": "2026-12-23T11:20:00-05:00",
+        "asof_bar_ts": "2026-12-23T11:30:00-05:00",
         "confirmations": [],
         "zone_lo": 61.27,
         "zone_hi": 62.27,
@@ -225,8 +225,8 @@
       }
     },
     "GOOGL": {
-      "last": 287.99,
-      "vwap": 288.4854,
+      "last": 288.101,
+      "vwap": 288.4711,
       "vwap_side": "below",
       "vwap_reclaim_time": null,
       "vwap_loss_time": "10:15",
@@ -236,7 +236,7 @@
       "session_return_pct": null,
       "rs_vs_qqq": null,
       "rs_vs_spy": null,
-      "bars_used": 23,
+      "bars_used": 25,
       "entry_state": {
         "state": "expired",
         "reason": "stop_close",
@@ -249,7 +249,7 @@
         "expires_at": null,
         "expiry_reason": "stop_close",
         "state_bar_ts": "2026-12-23T09:30:00-05:00",
-        "asof_bar_ts": "2026-12-23T11:20:00-05:00",
+        "asof_bar_ts": "2026-12-23T11:30:00-05:00",
         "confirmations": [],
         "zone_lo": 292.81,
         "zone_hi": 293.84,
@@ -261,8 +261,8 @@
       }
     },
     "COIN": {
-      "last": 97.28,
-      "vwap": 96.6362,
+      "last": 97.45,
+      "vwap": 96.6643,
       "vwap_side": "above",
       "vwap_reclaim_time": "10:45",
       "vwap_loss_time": "10:00",
@@ -272,7 +272,7 @@
       "session_return_pct": null,
       "rs_vs_qqq": null,
       "rs_vs_spy": null,
-      "bars_used": 23,
+      "bars_used": 25,
       "entry_state": {
         "state": "expired",
         "reason": "stop_close",
@@ -285,7 +285,7 @@
         "expires_at": null,
         "expiry_reason": "stop_close",
         "state_bar_ts": "2026-12-23T09:30:00-05:00",
-        "asof_bar_ts": "2026-12-23T11:20:00-05:00",
+        "asof_bar_ts": "2026-12-23T11:30:00-05:00",
         "confirmations": [],
         "zone_lo": 97.25,
         "zone_hi": 97.59,
@@ -297,9 +297,9 @@
       }
     },
     "CVNA": {
-      "last": 81.51,
-      "vwap": 81.4737,
-      "vwap_side": "at",
+      "last": 81.345,
+      "vwap": 81.4704,
+      "vwap_side": "below",
       "vwap_reclaim_time": "09:40",
       "vwap_loss_time": "11:05",
       "or_high": 81.51,
@@ -308,7 +308,7 @@
       "session_return_pct": null,
       "rs_vs_qqq": null,
       "rs_vs_spy": null,
-      "bars_used": 23,
+      "bars_used": 25,
       "entry_state": {
         "state": "expired",
         "reason": "window",
@@ -321,7 +321,7 @@
         "expires_at": "2026-12-23T10:05:00-05:00",
         "expiry_reason": "window",
         "state_bar_ts": "2026-12-23T09:45:00-05:00",
-        "asof_bar_ts": "2026-12-23T11:20:00-05:00",
+        "asof_bar_ts": "2026-12-23T11:30:00-05:00",
         "confirmations": [
           {
             "kind": "breakout_first_close",
@@ -338,8 +338,8 @@
       }
     },
     "MSTR": {
-      "last": 59.8,
-      "vwap": 59.49,
+      "last": 60.045,
+      "vwap": 59.5005,
       "vwap_side": "above",
       "vwap_reclaim_time": "11:00",
       "vwap_loss_time": "10:05",
@@ -349,7 +349,7 @@
       "session_return_pct": null,
       "rs_vs_qqq": null,
       "rs_vs_spy": null,
-      "bars_used": 23,
+      "bars_used": 25,
       "entry_state": {
         "state": "expired",
         "reason": "stop_close",
@@ -362,7 +362,7 @@
         "expires_at": null,
         "expiry_reason": "stop_close",
         "state_bar_ts": "2026-12-23T09:30:00-05:00",
-        "asof_bar_ts": "2026-12-23T11:20:00-05:00",
+        "asof_bar_ts": "2026-12-23T11:30:00-05:00",
         "confirmations": [],
         "zone_lo": 60.15,
         "zone_hi": 61.38,
@@ -374,8 +374,8 @@
       }
     },
     "QQQ": {
-      "last": 671.76,
-      "vwap": 671.1029,
+      "last": 672.39,
+      "vwap": 671.2826,
       "vwap_side": "above",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
@@ -385,12 +385,12 @@
       "session_return_pct": null,
       "rs_vs_qqq": null,
       "rs_vs_spy": null,
-      "bars_used": 23
+      "bars_used": 25
     },
     "SPY": {
-      "last": 729.35,
-      "vwap": 729.7732,
-      "vwap_side": "below",
+      "last": 729.83,
+      "vwap": 729.7697,
+      "vwap_side": "at",
       "vwap_reclaim_time": null,
       "vwap_loss_time": "10:15",
       "or_high": 731.57,
@@ -399,7 +399,7 @@
       "session_return_pct": null,
       "rs_vs_qqq": null,
       "rs_vs_spy": null,
-      "bars_used": 23
+      "bars_used": 25
     }
   },
   "entry_state_version": "pp-entry-state-v1 (port of PaT buy_signal v2, Dave 12/5 defaults)",
