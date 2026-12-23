@@ -1,48 +1,39 @@
 {
   "schema": "desk-cluster-tags-v1",
-  "session_date": "2026-12-22",
-  "as_of_et": "2026-12-22T07:26:55-05:00",
+  "session_date": "2026-12-23",
+  "as_of_et": "2026-12-23T07:29:32-05:00",
   "source": "MAS daily brief",
   "display_only": true,
   "clusters": {
-    "chips_congress_export_curbs": {
-      "label": "Chips · Congress export curbs",
-      "size": 9,
+    "chips_china_export_overhang": {
+      "label": "Chips · China export curb overhang",
+      "size": 6,
       "direction": "down",
-      "basis": "StockAnalysis 12/22 5:45 AM ET: 'Nvidia falls 4.7% premarket and AMD drops 4.8% as House sends chip export curbs to Trump'; premarket table lists MRVL -6.4%, ARM -5.5%, AMD -4.8%, NVDA -4.7%, TSM -4.1%, MU -3.9%, AVGO -3.8%, INTC -2.8%, SMH -4.2%. Yahoo/Stocktwits 12/22 1:45 AM ET: NVDA, MU slid overnight as China weighed pushback on US chip bill. RH premarket ~07:19 ET: MRVL -6.47%, ARM -5.76%, AMD -5.53%, NVDA -5.27%, SMH -4.62%, TSM -4.54%, MU -4.26%, AVGO -3.94%, INTC -3.67%.",
+      "basis": "Reuters 12/23: 'Fresh AI trade doubts were also in focus. The US House of Representatives passed chip export-control legislation on Monday to restrict Chinese access to advanced US technology.' Cited AMD/NVDA headline: 'Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets AI Chip Exports'. Premarket 12/23 ~07:23 ET: TSM -2.04%, MRVL -1.36%, AMD -1.25%, QCOM -1.18%, INTC -1.09%.",
       "source_urls": [
-        "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/",
-        "https://finance.yahoo.com/technology/articles/nvda-mu-sndk-apld-slide-064507667.html"
+        "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNekNjeUFsSG9qd1phMHhKX0dOaW1XX1VIVVM1XzFMMm1yR2JQV3doSlcyWHIxeU1Vd0tPeHVRYXctYlZGclRLYklyN2FLR1otWU9IRmE4YnM0Qjd0Nzc0WkRYUk9rQ01NTHc5RWRXc096WHBJbnNMaXBBekM0TFZyTHdHc0RzTTdMTXpMTUdDNXMtUQ?oc=5"
       ]
     }
   },
   "symbols": {
     "NVDA": {
-      "cluster_id": "chips_congress_export_curbs"
+      "cluster_id": "chips_china_export_overhang"
     },
     "AMD": {
-      "cluster_id": "chips_congress_export_curbs"
-    },
-    "AVGO": {
-      "cluster_id": "chips_congress_export_curbs"
-    },
-    "MU": {
-      "cluster_id": "chips_congress_export_curbs"
-    },
-    "SMH": {
-      "cluster_id": "chips_congress_export_curbs"
-    },
-    "INTC": {
-      "cluster_id": "chips_congress_export_curbs"
+      "cluster_id": "chips_china_export_overhang"
     },
     "TSM": {
-      "cluster_id": "chips_congress_export_curbs"
-    },
-    "ARM": {
-      "cluster_id": "chips_congress_export_curbs"
+      "cluster_id": "chips_china_export_overhang"
     },
     "MRVL": {
-      "cluster_id": "chips_congress_export_curbs"
+      "cluster_id": "chips_china_export_overhang"
+    },
+    "QCOM": {
+      "cluster_id": "chips_china_export_overhang"
+    },
+    "INTC": {
+      "cluster_id": "chips_china_export_overhang"
     }
   }
 }
