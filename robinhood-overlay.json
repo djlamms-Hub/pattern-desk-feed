@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T15:38:38Z",
+  "capturedAt": "2026-12-23T16:10:33Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
   "pendingOrders": [
     {
@@ -38,12 +38,29 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 179.18,
-      "cash": 132.17,
-      "buyingPower": 132.17,
-      "optionsValue": 47,
+      "totalValue": 187.16,
+      "cash": 62.15,
+      "buyingPower": 62.15,
+      "optionsValue": 125,
       "pendingDeposits": 0,
       "positions": [
+        {
+          "optionId": "7f74404a-7565-41fd-b843-3b527cb0c7bf",
+          "symbol": "RGTI",
+          "right": "call",
+          "strike": 11,
+          "expiration": "2027-01-08",
+          "quantity": 1,
+          "side": "long",
+          "cost": 0.7,
+          "multiplier": 100,
+          "openedAt": "2026-12-23T15:54:26.790509Z",
+          "lastBid": 0.72,
+          "lastAsk": 0.79,
+          "lastMark": 0.755,
+          "hardFloor": 0.21,
+          "cost_flag": "ok"
+        },
         {
           "optionId": "b8e9401a-60c1-4535-a1aa-a666c1dcf5b8",
           "symbol": "MARA",
@@ -55,9 +72,9 @@
           "cost": 0.49,
           "multiplier": 100,
           "openedAt": "2026-12-22T20:43:33.520028Z",
-          "lastBid": 0.45,
-          "lastAsk": 0.49,
-          "lastMark": 0.47,
+          "lastBid": 0.48,
+          "lastAsk": 0.5,
+          "lastMark": 0.49,
           "hardFloor": 0.147,
           "cost_flag": "ok"
         }
