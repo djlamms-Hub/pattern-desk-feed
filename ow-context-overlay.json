@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of_utc": "2026-12-23T18:46:22Z",
-  "as_of_et": "2026-12-23T13:46:22-05:00",
+  "as_of_utc": "2026-12-23T18:48:18Z",
+  "as_of_et": "2026-12-23T13:48:18-05:00",
   "session_date": "2026-12-23",
   "source": "yfinance 5m RTH via scripts/discovery/intraday_bars.py",
   "source_ok": false,
@@ -118,7 +118,7 @@
     },
     "BAC": {
       "last": 46.89,
-      "vwap": 46.6962,
+      "vwap": 46.6951,
       "vwap_side": "above",
       "vwap_reclaim_time": "11:35",
       "vwap_loss_time": "11:00",
@@ -298,7 +298,7 @@
     },
     "CVNA": {
       "last": 82.05,
-      "vwap": 81.6699,
+      "vwap": 81.67,
       "vwap_side": "above",
       "vwap_reclaim_time": "11:40",
       "vwap_loss_time": "11:25",
@@ -389,7 +389,7 @@
     },
     "SPY": {
       "last": 732.79,
-      "vwap": 730.166,
+      "vwap": 730.208,
       "vwap_side": "above",
       "vwap_reclaim_time": "12:00",
       "vwap_loss_time": "10:15",
