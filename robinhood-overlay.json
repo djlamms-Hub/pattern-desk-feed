@@ -1,23 +1,7 @@
 {
-  "capturedAt": "2026-12-23T20:35:51Z",
+  "capturedAt": "2026-12-23T21:30:57Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
-  "pendingOrders": [
-    {
-      "id": "6b2bdfe0-4e76-4b7c-b6d8-48dff38167fc",
-      "account": "individual",
-      "symbol": "MARA",
-      "right": "call",
-      "strike": 4.5,
-      "expiration": "2027-01-15",
-      "side": "sell",
-      "quantity": 1,
-      "limit": 0.62,
-      "state": "confirmed",
-      "optionId": "b8e9401a-60c1-4535-a1aa-a666c1dcf5b8",
-      "createdAt": "2026-12-23T14:51:12.601000Z",
-      "asset": "option"
-    }
-  ],
+  "pendingOrders": [],
   "accounts": [
     {
       "id": "agentic",
@@ -38,10 +22,10 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 171.14,
-      "cash": 4.13,
-      "buyingPower": 4.13,
-      "optionsValue": 167,
+      "totalValue": 180.11,
+      "cash": 66.1,
+      "buyingPower": 66.1,
+      "optionsValue": 114,
       "pendingDeposits": 0,
       "positions": [
         {
@@ -55,27 +39,10 @@
           "cost": 0.64,
           "multiplier": 100,
           "openedAt": "2026-12-23T15:54:26.790509Z",
-          "lastBid": 0.53,
-          "lastAsk": 0.61,
-          "lastMark": 0.57,
-          "hardFloor": 0.192,
-          "cost_flag": "ok"
-        },
-        {
-          "optionId": "b8e9401a-60c1-4535-a1aa-a666c1dcf5b8",
-          "symbol": "MARA",
-          "right": "call",
-          "strike": 4.5,
-          "expiration": "2027-01-15",
-          "quantity": 1,
-          "side": "long",
-          "cost": 0.49,
-          "multiplier": 100,
-          "openedAt": "2026-12-22T20:43:33.520028Z",
           "lastBid": 0.51,
-          "lastAsk": 0.55,
-          "lastMark": 0.53,
-          "hardFloor": 0.147,
+          "lastAsk": 0.62,
+          "lastMark": 0.565,
+          "hardFloor": 0.192,
           "cost_flag": "ok"
         }
       ]
