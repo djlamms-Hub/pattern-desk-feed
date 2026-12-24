@@ -1,23 +1,7 @@
 {
-  "capturedAt": "2026-12-24T18:10:44Z",
+  "capturedAt": "2026-12-24T18:38:54Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
-  "pendingOrders": [
-    {
-      "id": "6b2d5297-151e-4326-81d9-a63fd94698d6",
-      "account": "individual",
-      "symbol": "RGTI",
-      "right": "call",
-      "strike": 11,
-      "expiration": "2027-01-08",
-      "side": "sell",
-      "quantity": 2,
-      "limit": 0.65,
-      "state": "confirmed",
-      "optionId": "7f74404a-7565-41fd-b843-3b527cb0c7bf",
-      "createdAt": "2026-12-24T17:12:55.147614Z",
-      "asset": "option"
-    }
-  ],
+  "pendingOrders": [],
   "accounts": [
     {
       "id": "agentic",
