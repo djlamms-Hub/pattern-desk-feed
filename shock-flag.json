@@ -4,10 +4,10 @@
   "detector_version": "shock-monitor-v1",
   "display_only": true,
   "settle_rule": "rth-60m-no-new-extreme+higher-low-v1",
-  "session_date": "2026-12-23",
-  "as_of_utc": "2026-12-23T15:48:34Z",
-  "as_of_et": "2026-12-23T10:48:34-05:00",
-  "detected_at_et": "10:48",
+  "session_date": "2026-12-24",
+  "as_of_utc": "2026-12-24T15:49:02Z",
+  "as_of_et": "2026-12-24T10:49:02-05:00",
+  "detected_at_et": "10:49",
   "tier": 0,
   "tier_label": "Normal",
   "banner": null,
@@ -19,24 +19,24 @@
   },
   "suppressed_prior_tier2": false,
   "inputs": {
-    "btc_ovn": -0.00706,
-    "btc_ref": 47009.95,
-    "btc_0925": 46678.02,
-    "crypto_gap": -0.00205,
-    "crypto_basket_n": 5,
-    "spy_gap": -0.00026,
-    "qqq_gap": -0.00181,
-    "pct_pinvalid": 0.41176,
-    "prior_session": "2026-12-22"
+    "btc_ovn": 0.02717,
+    "btc_ref": 47134.23,
+    "btc_0925": 48414.95,
+    "crypto_gap": 0.02654,
+    "crypto_basket_n": 7,
+    "spy_gap": 0.00297,
+    "qqq_gap": 0.00263,
+    "pct_pinvalid": 0.40789,
+    "prior_session": "2026-12-23"
   },
   "inputs_missing": [],
   "card_counts_at_open": {
-    "zoned": 68,
-    "with_open": 68,
-    "stopped": 11,
-    "past_t1": 10,
-    "ran": 7,
-    "valid": 40
+    "zoned": 76,
+    "with_open": 76,
+    "stopped": 3,
+    "past_t1": 11,
+    "ran": 17,
+    "valid": 45
   },
   "thresholds": {
     "tier2": {
@@ -63,5 +63,5 @@
   },
   "clusters": {},
   "settle": {},
-  "official_levels_source": "djlamms-Hub/predictive-patterns-production@d79f286:archive/trader-levels/results/user-levels/2026-12/open_watch_2026-12-23.xlsx"
+  "official_levels_source": "djlamms-Hub/predictive-patterns-production@727103e:archive/trader-levels/results/user-levels/2026-12/open_watch_2026-12-24.xlsx"
 }
