@@ -1,39 +1,30 @@
 {
   "schema": "desk-cluster-tags-v1",
-  "session_date": "2026-12-23",
-  "as_of_et": "2026-12-23T07:29:32-05:00",
+  "session_date": "2026-12-24",
+  "as_of_et": "2026-12-24T07:34:26-05:00",
   "source": "MAS daily brief",
   "display_only": true,
   "clusters": {
-    "chips_china_export_overhang": {
-      "label": "Chips · China export curb overhang",
-      "size": 6,
-      "direction": "down",
-      "basis": "Reuters 12/23: 'Fresh AI trade doubts were also in focus. The US House of Representatives passed chip export-control legislation on Monday to restrict Chinese access to advanced US technology.' Cited AMD/NVDA headline: 'Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets AI Chip Exports'. Premarket 12/23 ~07:23 ET: TSM -2.04%, MRVL -1.36%, AMD -1.25%, QCOM -1.18%, INTC -1.09%.",
+    "ai_chips_truce_export_curbs": {
+      "label": "AI chips · Truce & export curbs",
+      "size": 3,
+      "direction": "mixed",
+      "basis": "Reuters 12/24: US and China agreed to extend trade truce by 6 months while Beijing weighs retaliation against new US AI-chip export-control legislation; Philadelphia chips index (.SOX) down >3% WTD. Yahoo News 12/24 directly pairs Nvidia (NVDA) and Broadcom (AVGO) in AI-chip positioning; AMD tied via Reuters/AI-chip export-curb coverage.",
       "source_urls": [
-        "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNekNjeUFsSG9qd1phMHhKX0dOaW1XX1VIVVM1XzFMMm1yR2JQV3doSlcyWHIxeU1Vd0tPeHVRYXctYlZGclRLYklyN2FLR1otWU9IRmE4YnM0Qjd0Nzc0WkRYUk9rQ01NTHc5RWRXc096WHBJbnNMaXBBekM0TFZyTHdHc0RzTTdMTXpMTUdDNXMtUQ?oc=5"
+        "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+        "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-broadcom-exiting-114059054.html"
       ]
     }
   },
   "symbols": {
     "NVDA": {
-      "cluster_id": "chips_china_export_overhang"
+      "cluster_id": "ai_chips_truce_export_curbs"
+    },
+    "AVGO": {
+      "cluster_id": "ai_chips_truce_export_curbs"
     },
     "AMD": {
-      "cluster_id": "chips_china_export_overhang"
-    },
-    "TSM": {
-      "cluster_id": "chips_china_export_overhang"
-    },
-    "MRVL": {
-      "cluster_id": "chips_china_export_overhang"
-    },
-    "QCOM": {
-      "cluster_id": "chips_china_export_overhang"
-    },
-    "INTC": {
-      "cluster_id": "chips_china_export_overhang"
+      "cluster_id": "ai_chips_truce_export_curbs"
     }
   }
 }
