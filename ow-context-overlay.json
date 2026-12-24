@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of_utc": "2026-12-24T16:51:20Z",
-  "as_of_et": "2026-12-24T11:51:20-05:00",
+  "as_of_utc": "2026-12-24T16:53:31Z",
+  "as_of_et": "2026-12-24T11:53:31-05:00",
   "session_date": "2026-12-24",
   "source": "yfinance 5m RTH via scripts/discovery/intraday_bars.py",
   "source_ok": true,
@@ -118,7 +118,7 @@
     },
     "SLV": {
       "last": 38.38,
-      "vwap": 38.3696,
+      "vwap": 38.3695,
       "vwap_side": "at",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
@@ -231,7 +231,7 @@
     },
     "BE": {
       "last": 215.685,
-      "vwap": 217.1277,
+      "vwap": 217.1249,
       "vwap_side": "below",
       "vwap_reclaim_time": "09:35",
       "vwap_loss_time": "09:45",
@@ -303,7 +303,7 @@
     },
     "DELL": {
       "last": 369.83,
-      "vwap": 370.2561,
+      "vwap": 370.2562,
       "vwap_side": "below",
       "vwap_reclaim_time": null,
       "vwap_loss_time": "11:35",
@@ -394,7 +394,7 @@
     },
     "SPY": {
       "last": 739.38,
-      "vwap": 739.0335,
+      "vwap": 739.0328,
       "vwap_side": "at",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
