@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of_utc": "2026-12-24T19:10:57Z",
-  "as_of_et": "2026-12-24T14:10:57-05:00",
+  "as_of_utc": "2026-12-24T19:29:03Z",
+  "as_of_et": "2026-12-24T14:29:03-05:00",
   "session_date": "2026-12-24",
   "source": "yfinance 5m RTH via scripts/discovery/intraday_bars.py",
   "source_ok": true,
