@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of_utc": "2026-12-28T19:00:45Z",
-  "as_of_et": "2026-12-28T14:00:45-05:00",
+  "as_of_utc": "2026-12-28T19:01:49Z",
+  "as_of_et": "2026-12-28T14:01:49-05:00",
   "session_date": "2026-12-28",
   "source": "yfinance 5m RTH via scripts/discovery/intraday_bars.py",
   "source_ok": true,
@@ -10,10 +10,10 @@
   "symbols": {
     "QQQ": {
       "last": 677.34,
-      "vwap": 675.5756,
+      "vwap": 675.5686,
       "vwap_side": "above",
       "vwap_reclaim_time": "11:30",
-      "vwap_loss_time": "10:40",
+      "vwap_loss_time": "10:35",
       "or_high": 676.44,
       "or_low": 672.19,
       "or_break": "above",
@@ -87,7 +87,7 @@
     },
     "XLF": {
       "last": 56.0199,
-      "vwap": 56.0155,
+      "vwap": 56.0153,
       "vwap_side": "at",
       "vwap_reclaim_time": "10:20",
       "vwap_loss_time": "09:55",
@@ -123,7 +123,7 @@
     },
     "AAPL": {
       "last": 344.3603,
-      "vwap": 344.4661,
+      "vwap": 344.4662,
       "vwap_side": "at",
       "vwap_reclaim_time": "13:30",
       "vwap_loss_time": "13:05",
@@ -159,7 +159,7 @@
     },
     "ANET": {
       "last": 234.94,
-      "vwap": 233.8047,
+      "vwap": 233.8043,
       "vwap_side": "above",
       "vwap_reclaim_time": "11:55",
       "vwap_loss_time": "11:50",
@@ -195,10 +195,10 @@
     },
     "ARM": {
       "last": 184.91,
-      "vwap": 183.3003,
+      "vwap": 183.8351,
       "vwap_side": "above",
-      "vwap_reclaim_time": null,
-      "vwap_loss_time": null,
+      "vwap_reclaim_time": "13:20",
+      "vwap_loss_time": "12:40",
       "or_high": 183.38,
       "or_low": 179.3,
       "or_break": "above",
@@ -231,7 +231,7 @@
     },
     "CSCO": {
       "last": 132.755,
-      "vwap": 132.4802,
+      "vwap": 132.4803,
       "vwap_side": "above",
       "vwap_reclaim_time": "13:35",
       "vwap_loss_time": "10:30",
@@ -267,9 +267,9 @@
     },
     "DELL": {
       "last": 355.33,
-      "vwap": 355.3671,
-      "vwap_side": "at",
-      "vwap_reclaim_time": "09:50",
+      "vwap": 354.8011,
+      "vwap_side": "above",
+      "vwap_reclaim_time": "13:40",
       "vwap_loss_time": "10:15",
       "or_high": 364.0,
       "or_low": 354.8,
@@ -303,7 +303,7 @@
     },
     "DVN": {
       "last": 43.34,
-      "vwap": 43.5405,
+      "vwap": 43.5404,
       "vwap_side": "below",
       "vwap_reclaim_time": null,
       "vwap_loss_time": "09:45",
@@ -339,7 +339,7 @@
     },
     "ELF": {
       "last": 94.86,
-      "vwap": 95.0378,
+      "vwap": 95.0735,
       "vwap_side": "below",
       "vwap_reclaim_time": "12:20",
       "vwap_loss_time": "12:35",
@@ -375,9 +375,9 @@
     },
     "SPY": {
       "last": 738.095,
-      "vwap": 737.0332,
+      "vwap": 736.9231,
       "vwap_side": "above",
-      "vwap_reclaim_time": "11:30",
+      "vwap_reclaim_time": "11:45",
       "vwap_loss_time": "10:40",
       "or_high": 737.34,
       "or_low": 734.78,
