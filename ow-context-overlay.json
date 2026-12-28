@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "as_of_utc": "2026-12-28T18:40:49Z",
-  "as_of_et": "2026-12-28T13:40:49-05:00",
+  "as_of_utc": "2026-12-28T18:42:11Z",
+  "as_of_et": "2026-12-28T13:42:11-05:00",
   "session_date": "2026-12-28",
   "source": "yfinance 5m RTH via scripts/discovery/intraday_bars.py",
   "source_ok": false,
-  "error": "no 5m bars for: QQQ",
+  "error": "no prior close for: XLF",
   "bar_interval": "5m",
   "symbols": {
     "QQQ": {
@@ -59,7 +59,7 @@
       "or_low": 37.55,
       "or_break": "inside",
       "session_return_pct": -1.828,
-      "rs_vs_qqq": null,
+      "rs_vs_qqq": -1.323,
       "rs_vs_spy": -1.567,
       "bars_used": 50,
       "entry_state": {
@@ -94,9 +94,9 @@
       "or_high": 56.065,
       "or_low": 55.895,
       "or_break": "inside",
-      "session_return_pct": -0.142,
+      "session_return_pct": null,
       "rs_vs_qqq": null,
-      "rs_vs_spy": 0.118,
+      "rs_vs_spy": null,
       "bars_used": 50,
       "entry_state": {
         "state": "expired",
@@ -131,7 +131,7 @@
       "or_low": 343.2618,
       "or_break": "inside",
       "session_return_pct": -0.33,
-      "rs_vs_qqq": null,
+      "rs_vs_qqq": 0.175,
       "rs_vs_spy": -0.069,
       "bars_used": 50,
       "entry_state": {
@@ -159,7 +159,7 @@
     },
     "ANET": {
       "last": 234.62,
-      "vwap": 233.77,
+      "vwap": 233.7683,
       "vwap_side": "above",
       "vwap_reclaim_time": "11:55",
       "vwap_loss_time": "11:50",
@@ -167,7 +167,7 @@
       "or_low": 232.5,
       "or_break": "inside",
       "session_return_pct": 0.034,
-      "rs_vs_qqq": null,
+      "rs_vs_qqq": 0.539,
       "rs_vs_spy": 0.295,
       "bars_used": 50,
       "entry_state": {
@@ -203,7 +203,7 @@
       "or_low": 179.3,
       "or_break": "above",
       "session_return_pct": 0.032,
-      "rs_vs_qqq": null,
+      "rs_vs_qqq": 0.537,
       "rs_vs_spy": 0.293,
       "bars_used": 50,
       "entry_state": {
@@ -239,7 +239,7 @@
       "or_low": 132.01,
       "or_break": "inside",
       "session_return_pct": -0.443,
-      "rs_vs_qqq": null,
+      "rs_vs_qqq": 0.062,
       "rs_vs_spy": -0.182,
       "bars_used": 50,
       "entry_state": {
@@ -267,7 +267,7 @@
     },
     "DELL": {
       "last": 354.795,
-      "vwap": 355.3776,
+      "vwap": 355.3767,
       "vwap_side": "below",
       "vwap_reclaim_time": "09:50",
       "vwap_loss_time": "10:15",
@@ -275,7 +275,7 @@
       "or_low": 354.8,
       "or_break": "below",
       "session_return_pct": -4.034,
-      "rs_vs_qqq": null,
+      "rs_vs_qqq": -3.53,
       "rs_vs_spy": -3.774,
       "bars_used": 50,
       "entry_state": {
@@ -311,7 +311,7 @@
       "or_low": 43.71,
       "or_break": "below",
       "session_return_pct": -0.596,
-      "rs_vs_qqq": null,
+      "rs_vs_qqq": -0.092,
       "rs_vs_spy": -0.336,
       "bars_used": 50,
       "entry_state": {
@@ -339,7 +339,7 @@
     },
     "ELF": {
       "last": 94.74,
-      "vwap": 95.0453,
+      "vwap": 95.0454,
       "vwap_side": "below",
       "vwap_reclaim_time": "12:20",
       "vwap_loss_time": "12:35",
@@ -347,7 +347,7 @@
       "or_low": 94.2401,
       "or_break": "inside",
       "session_return_pct": -1.456,
-      "rs_vs_qqq": null,
+      "rs_vs_qqq": -0.952,
       "rs_vs_spy": -1.195,
       "bars_used": 50,
       "entry_state": {
@@ -375,7 +375,7 @@
     },
     "SPY": {
       "last": 738.3,
-      "vwap": 736.5231,
+      "vwap": 736.5229,
       "vwap_side": "above",
       "vwap_reclaim_time": "11:30",
       "vwap_loss_time": "10:40",
@@ -383,7 +383,7 @@
       "or_low": 734.78,
       "or_break": "above",
       "session_return_pct": -0.261,
-      "rs_vs_qqq": null,
+      "rs_vs_qqq": 0.244,
       "rs_vs_spy": 0.0,
       "bars_used": 50
     }
