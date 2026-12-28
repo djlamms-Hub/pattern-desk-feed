@@ -1,30 +1,47 @@
 {
   "schema": "desk-cluster-tags-v1",
-  "session_date": "2026-12-24",
-  "as_of_et": "2026-12-24T07:34:26-05:00",
+  "session_date": "2026-12-28",
+  "as_of_et": "2026-12-28T07:30:08-05:00",
   "source": "MAS daily brief",
   "display_only": true,
   "clusters": {
-    "ai_chips_truce_export_curbs": {
-      "label": "AI chips · Truce & export curbs",
+    "ai_chips_china_curbs": {
+      "label": "AI chips · China export curbs",
       "size": 3,
-      "direction": "mixed",
-      "basis": "Reuters 12/24: US and China agreed to extend trade truce by 6 months while Beijing weighs retaliation against new US AI-chip export-control legislation; Philadelphia chips index (.SOX) down >3% WTD. Yahoo News 12/24 directly pairs Nvidia (NVDA) and Broadcom (AVGO) in AI-chip positioning; AMD tied via Reuters/AI-chip export-curb coverage.",
+      "direction": "down",
+      "basis": "Reuters 12/28: Nvidia, Intel and Micron declined premarket after Trump said he would allow the bill curbing China's access to advanced AI chips to become law.",
       "source_urls": [
-        "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
-        "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-broadcom-exiting-114059054.html"
+        "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+      ]
+    },
+    "crypto_cuba_bitcoin_slide": {
+      "label": "Crypto · Bitcoin slide on Cuba strike",
+      "size": 3,
+      "direction": "down",
+      "basis": "Asian headline 12/28: Coinbase, Robinhood and Circle stocks gave back Christmas gains as Bitcoin slid below $50K amid US strikes on Cuba.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihgJBVV95cUxQYkk2Z2dYSk9YdE9SajI1R0tVTmpFTVBKT1Y4c0g3TnRIVFlNQ2o1WTVXSUx3dTlDOTR3SzRBN2hMZnltX0JFdUV5N1lOMmJ4anJxOXlKckVBRHdneVlmTURDMFFzbmQ2cE9tbFZ5eHFLN3liWXp2UWtVVXpCOEs3eUtBemZ5M1JMMUNpX2t2NUU5WnZqcjRkdTJoenRTXzF3dGtVaUkwNFVhbDRucEJlSWpWR04xV0oyT1ZXRHV0TXhqOV9lQjNkcTc4UmtCaXBFWkRlemJCNFg3MTF5RzB6SW5zV0pSVnEzNVIyYnJqaGpWWjlSWndDdHg4ZV9QZXJKSi1rWExR0gGLAkFVX3lxTE5haFBfU0hvaFQwa3ZmazNpVmROZ1ZESEwya3E5ekN5cmd6QUt6aldlMFk5VXpSdFZ3dDFrN2o3U0Q2LVAtaE5oZG5mLURLNkZ2V3hqeFZITTRZQUgyWF9naGQtZjFtRnhvLV8zbUdyNlg4cWFSeXc1WC1aRGt3a016dmFZQzRDci1DTnNiU183MmZwZ1hvS2JGUEt6MjJCZHIzMEgyaXRLWG9DM2JaRW1kSzkzaVZxazBtdnV0TENKamxyeEF2NnlUMVVFTW1ER1JoNnlIZE5WcGJodGFqanhVeGtvR3NBM3UtQlpFT0Z4dW40QmladktWdWMtUnRPdXRQc2VjbVBHS196TQ?oc=5"
       ]
     }
   },
   "symbols": {
     "NVDA": {
-      "cluster_id": "ai_chips_truce_export_curbs"
+      "cluster_id": "ai_chips_china_curbs"
     },
-    "AVGO": {
-      "cluster_id": "ai_chips_truce_export_curbs"
+    "INTC": {
+      "cluster_id": "ai_chips_china_curbs"
     },
-    "AMD": {
-      "cluster_id": "ai_chips_truce_export_curbs"
+    "MU": {
+      "cluster_id": "ai_chips_china_curbs"
+    },
+    "COIN": {
+      "cluster_id": "crypto_cuba_bitcoin_slide"
+    },
+    "HOOD": {
+      "cluster_id": "crypto_cuba_bitcoin_slide"
+    },
+    "CRCL": {
+      "cluster_id": "crypto_cuba_bitcoin_slide"
     }
   }
 }
