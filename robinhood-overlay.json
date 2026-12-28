@@ -1,23 +1,7 @@
 {
-  "capturedAt": "2026-12-28T20:33:49Z",
+  "capturedAt": "2026-12-28T21:31:07Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
-  "pendingOrders": [
-    {
-      "id": "6b327c06-7523-49ca-b226-2bae3b3acb88",
-      "account": "individual",
-      "symbol": "RGTI",
-      "right": "call",
-      "strike": 11,
-      "expiration": "2027-01-08",
-      "side": "sell",
-      "quantity": 2,
-      "limit": 0.32,
-      "state": "confirmed",
-      "optionId": "7f74404a-7565-41fd-b843-3b527cb0c7bf",
-      "createdAt": "2026-12-28T15:11:02.489459Z",
-      "asset": "option"
-    }
-  ],
+  "pendingOrders": [],
   "accounts": [
     {
       "id": "agentic",
@@ -38,10 +22,10 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 224.11,
+      "totalValue": 226.11,
       "cash": 166.1,
       "buyingPower": 166.1,
-      "optionsValue": 58,
+      "optionsValue": 60,
       "pendingDeposits": 100,
       "positions": [
         {
@@ -56,8 +40,8 @@
           "multiplier": 100,
           "openedAt": "2026-12-23T15:54:26.790509Z",
           "lastBid": 0.27,
-          "lastAsk": 0.31,
-          "lastMark": 0.29,
+          "lastAsk": 0.32,
+          "lastMark": 0.295,
           "hardFloor": 0.192,
           "cost_flag": "ok"
         }
