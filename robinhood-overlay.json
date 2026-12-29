@@ -1,23 +1,7 @@
 {
-  "capturedAt": "2026-12-29T15:12:48Z",
+  "capturedAt": "2026-12-29T15:40:16Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
-  "pendingOrders": [
-    {
-      "id": "6b33cd10-c5c4-4cb7-9f71-cbd9aa79eec4",
-      "account": "individual",
-      "symbol": "SE",
-      "right": "call",
-      "strike": 80,
-      "expiration": "2027-01-08",
-      "side": "buy",
-      "quantity": 1,
-      "limit": 0.35,
-      "state": "confirmed",
-      "optionId": "8ad0cb15-b05c-4ba9-8f3c-b2618ab7a751",
-      "createdAt": "2026-12-29T15:09:04.772866Z",
-      "asset": "option"
-    }
-  ],
+  "pendingOrders": [],
   "accounts": [
     {
       "id": "agentic",
@@ -38,27 +22,44 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 303.04,
-      "cash": 260.03,
-      "buyingPower": 225.01,
-      "optionsValue": 43,
+      "totalValue": 295,
+      "cash": 200.99,
+      "buyingPower": 200.99,
+      "optionsValue": 94,
       "pendingDeposits": 100,
       "positions": [
+        {
+          "optionId": "c10306f5-d5d6-4553-8f41-7f3101bc6721",
+          "symbol": "PTON",
+          "right": "call",
+          "strike": 6,
+          "expiration": "2027-01-29",
+          "quantity": 1,
+          "side": "long",
+          "cost": 0.22,
+          "multiplier": 100,
+          "openedAt": "2026-12-29T15:20:57.762376Z",
+          "lastBid": 0.18,
+          "lastAsk": 0.29,
+          "lastMark": 0.235,
+          "hardFloor": 0.066,
+          "cost_flag": "ok"
+        },
         {
           "optionId": "8ad0cb15-b05c-4ba9-8f3c-b2618ab7a751",
           "symbol": "SE",
           "right": "call",
           "strike": 80,
           "expiration": "2027-01-08",
-          "quantity": 1,
+          "quantity": 2,
           "side": "long",
-          "cost": 0.46,
+          "cost": 0.415,
           "multiplier": 100,
           "openedAt": "2026-12-29T15:03:01.242474Z",
-          "lastBid": 0.35,
-          "lastAsk": 0.51,
-          "lastMark": 0.43,
-          "hardFloor": 0.138,
+          "lastBid": 0.24,
+          "lastAsk": 0.45,
+          "lastMark": 0.345,
+          "hardFloor": 0.1245,
           "cost_flag": "ok"
         }
       ]
