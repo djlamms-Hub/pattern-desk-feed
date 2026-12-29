@@ -1,23 +1,7 @@
 {
-  "capturedAt": "2026-12-29T17:08:32Z",
+  "capturedAt": "2026-12-29T17:41:10Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
-  "pendingOrders": [
-    {
-      "id": "6b33e2af-7d00-4863-9bc2-bb341a17f3c9",
-      "account": "individual",
-      "symbol": "SE",
-      "right": "call",
-      "strike": 80,
-      "expiration": "2027-01-08",
-      "side": "buy",
-      "quantity": 1,
-      "limit": 0.28,
-      "state": "confirmed",
-      "optionId": "8ad0cb15-b05c-4ba9-8f3c-b2618ab7a751",
-      "createdAt": "2026-12-29T16:41:19.374164Z",
-      "asset": "option"
-    }
-  ],
+  "pendingOrders": [],
   "accounts": [
     {
       "id": "agentic",
@@ -38,10 +22,10 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 280,
-      "cash": 200.99,
+      "totalValue": 278.98,
+      "cash": 172.97,
       "buyingPower": 172.97,
-      "optionsValue": 79,
+      "optionsValue": 106,
       "pendingDeposits": 100,
       "positions": [
         {
@@ -67,15 +51,15 @@
           "right": "call",
           "strike": 80,
           "expiration": "2027-01-08",
-          "quantity": 2,
+          "quantity": 3,
           "side": "long",
-          "cost": 0.415,
+          "cost": 0.37,
           "multiplier": 100,
           "openedAt": "2026-12-29T15:03:01.242474Z",
-          "lastBid": 0.28,
-          "lastAsk": 0.31,
-          "lastMark": 0.295,
-          "hardFloor": 0.1245,
+          "lastBid": 0.25,
+          "lastAsk": 0.32,
+          "lastMark": 0.285,
+          "hardFloor": 0.111,
           "cost_flag": "ok"
         }
       ]
