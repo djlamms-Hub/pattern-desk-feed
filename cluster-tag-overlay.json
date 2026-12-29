@@ -1,47 +1,52 @@
 {
   "schema": "desk-cluster-tags-v1",
-  "session_date": "2026-12-28",
-  "as_of_et": "2026-12-28T07:30:08-05:00",
+  "session_date": "2026-12-29",
+  "as_of_et": "2026-12-29T07:24:45-05:00",
   "source": "MAS daily brief",
   "display_only": true,
   "clusters": {
     "ai_chips_china_curbs": {
       "label": "AI chips · China export curbs",
-      "size": 3,
+      "size": 5,
       "direction": "down",
-      "basis": "Reuters 12/28: Nvidia, Intel and Micron declined premarket after Trump said he would allow the bill curbing China's access to advanced AI chips to become law.",
+      "basis": "Reuters 12/29: Intel, AMD and Broadcom were lower premarket amid looming curbs on chip exports to China. Separate 12/28 headlines tied Marvell and Super Micro declines to Trump letting the chip export bill become law.",
       "source_urls": [
-        "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+        "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+        "https://www.tikr.com/blog/marvell-falls-1-as-trump-lets-chip-export-bill-that-can-cause-lots-of-problems-become-law?ref=yahoofinance&tlnk=yf-261228-q3q3m8p2&.tsrc=rss",
+        "https://www.tikr.com/blog/super-micro-falls-4-as-trump-lets-chip-bill-become-law-bad-and-dangerous?ref=yahoofinance&tlnk=yf-261228-pq9q44xm&.tsrc=rss"
       ]
     },
-    "crypto_cuba_bitcoin_slide": {
-      "label": "Crypto · Bitcoin slide on Cuba strike",
-      "size": 3,
+    "ai_infra_openai_miss": {
+      "label": "AI infrastructure · OpenAI miss",
+      "size": 2,
       "direction": "down",
-      "basis": "Asian headline 12/28: Coinbase, Robinhood and Circle stocks gave back Christmas gains as Bitcoin slid below $50K amid US strikes on Cuba.",
+      "basis": "24/7 Wall St. 12/28: Nebius and CoreWeave fell 4% as OpenAI reportedly missed its internal fourth-quarter target and burned billions in cash.",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMihgJBVV95cUxQYkk2Z2dYSk9YdE9SajI1R0tVTmpFTVBKT1Y4c0g3TnRIVFlNQ2o1WTVXSUx3dTlDOTR3SzRBN2hMZnltX0JFdUV5N1lOMmJ4anJxOXlKckVBRHdneVlmTURDMFFzbmQ2cE9tbFZ5eHFLN3liWXp2UWtVVXpCOEs3eUtBemZ5M1JMMUNpX2t2NUU5WnZqcjRkdTJoenRTXzF3dGtVaUkwNFVhbDRucEJlSWpWR04xV0oyT1ZXRHV0TXhqOV9lQjNkcTc4UmtCaXBFWkRlemJCNFg3MTF5RzB6SW5zV0pSVnEzNVIyYnJqaGpWWjlSWndDdHg4ZV9QZXJKSi1rWExR0gGLAkFVX3lxTE5haFBfU0hvaFQwa3ZmazNpVmROZ1ZESEwya3E5ekN5cmd6QUt6aldlMFk5VXpSdFZ3dDFrN2o3U0Q2LVAtaE5oZG5mLURLNkZ2V3hqeFZITTRZQUgyWF9naGQtZjFtRnhvLV8zbUdyNlg4cWFSeXc1WC1aRGt3a016dmFZQzRDci1DTnNiU183MmZwZ1hvS2JGUEt6MjJCZHIzMEgyaXRLWG9DM2JaRW1kSzkzaVZxazBtdnV0TENKamxyeEF2NnlUMVVFTW1ER1JoNnlIZE5WcGJodGFqanhVeGtvR3NBM3UtQlpFT0Z4dW40QmladktWdWMtUnRPdXRQc2VjbVBHS196TQ?oc=5"
+        "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/?.tsrc=rss"
       ]
     }
   },
   "symbols": {
-    "NVDA": {
-      "cluster_id": "ai_chips_china_curbs"
-    },
     "INTC": {
       "cluster_id": "ai_chips_china_curbs"
     },
-    "MU": {
+    "AMD": {
       "cluster_id": "ai_chips_china_curbs"
     },
-    "COIN": {
-      "cluster_id": "crypto_cuba_bitcoin_slide"
+    "AVGO": {
+      "cluster_id": "ai_chips_china_curbs"
     },
-    "HOOD": {
-      "cluster_id": "crypto_cuba_bitcoin_slide"
+    "MRVL": {
+      "cluster_id": "ai_chips_china_curbs"
     },
-    "CRCL": {
-      "cluster_id": "crypto_cuba_bitcoin_slide"
+    "SMCI": {
+      "cluster_id": "ai_chips_china_curbs"
+    },
+    "NBIS": {
+      "cluster_id": "ai_infra_openai_miss"
+    },
+    "CRWV": {
+      "cluster_id": "ai_infra_openai_miss"
     }
   }
 }
