@@ -1,7 +1,23 @@
 {
-  "capturedAt": "2026-12-29T19:38:48Z",
+  "capturedAt": "2026-12-29T20:04:47Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
-  "pendingOrders": [],
+  "pendingOrders": [
+    {
+      "id": "6b341079-2d79-4f7e-b378-08177ed28ab5",
+      "account": "individual",
+      "symbol": "PTON",
+      "right": "call",
+      "strike": 6,
+      "expiration": "2027-01-29",
+      "side": "buy",
+      "quantity": 1,
+      "limit": 0.18,
+      "state": "confirmed",
+      "optionId": "c10306f5-d5d6-4553-8f41-7f3101bc6721",
+      "createdAt": "2026-12-29T19:56:41.045484Z",
+      "asset": "option"
+    }
+  ],
   "accounts": [
     {
       "id": "agentic",
@@ -22,10 +38,10 @@
       "accountNumberMasked": "••••3364",
       "tradable": false,
       "analysisOnly": true,
-      "totalValue": 308.98,
+      "totalValue": 305.98,
       "cash": 172.97,
-      "buyingPower": 172.97,
-      "optionsValue": 136,
+      "buyingPower": 154.95,
+      "optionsValue": 133,
       "pendingDeposits": 100,
       "positions": [
         {
@@ -39,9 +55,9 @@
           "cost": 0.22,
           "multiplier": 100,
           "openedAt": "2026-12-29T15:20:57.762376Z",
-          "lastBid": 0.17,
+          "lastBid": 0.18,
           "lastAsk": 0.2,
-          "lastMark": 0.185,
+          "lastMark": 0.19,
           "hardFloor": 0.066,
           "cost_flag": "ok"
         },
@@ -56,9 +72,9 @@
           "cost": 0.37,
           "multiplier": 100,
           "openedAt": "2026-12-29T15:03:01.242474Z",
-          "lastBid": 0.27,
+          "lastBid": 0.25,
           "lastAsk": 0.5,
-          "lastMark": 0.385,
+          "lastMark": 0.375,
           "hardFloor": 0.111,
           "cost_flag": "ok"
         }
