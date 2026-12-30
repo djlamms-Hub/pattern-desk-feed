@@ -421,7 +421,16 @@
         "gap_pct_vs_prev_close": 0.081,
         "gap_vs_trigger_atr": 0.4677,
         "dist_to_t1_atr": 0.2704,
-        "dist_to_inv_atr": 0.8551
+        "dist_to_inv_atr": 0.8551,
+        "session_last": 37.185,
+        "session_high": 37.29,
+        "session_low": 37.03,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "triggered"
       },
       {
         "rank": 2,
@@ -666,7 +675,16 @@
         "gap_pct_vs_prev_close": 3.371,
         "gap_vs_trigger_atr": 0.705,
         "dist_to_t1_atr": 0.0,
-        "dist_to_inv_atr": 0.9363
+        "dist_to_inv_atr": 0.9363,
+        "session_last": 276.3,
+        "session_high": 279.499,
+        "session_low": 269.85,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "at_spot",
+        "session_tag": "triggered"
       },
       {
         "rank": 3,
@@ -843,7 +861,16 @@
         "gap_pct_vs_prev_close": 0.963,
         "gap_vs_trigger_atr": 0.2988,
         "dist_to_t1_atr": 0.0,
-        "dist_to_inv_atr": 0.545
+        "dist_to_inv_atr": 0.545,
+        "session_last": 138.39,
+        "session_high": 138.42,
+        "session_low": 136.22,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "triggered"
       },
       {
         "rank": 4,
@@ -1020,7 +1047,16 @@
         "gap_pct_vs_prev_close": -0.816,
         "gap_vs_trigger_atr": -0.5902,
         "dist_to_t1_atr": 1.1119,
-        "dist_to_inv_atr": 0.0
+        "dist_to_inv_atr": 0.0,
+        "session_last": 43.91,
+        "session_high": 43.99,
+        "session_low": 43.68,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "below",
+        "session_vs_inv": "reclaimed",
+        "trigger_state_session": "waiting",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "reclaimed"
       },
       {
         "rank": 5,
@@ -1273,7 +1309,16 @@
         "gap_pct_vs_prev_close": 1.919,
         "gap_vs_trigger_atr": 0.7142,
         "dist_to_t1_atr": 0.0,
-        "dist_to_inv_atr": 1.0117
+        "dist_to_inv_atr": 1.0117,
+        "session_last": 214.525,
+        "session_high": 216.395,
+        "session_low": 211.3,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "triggered"
       },
       {
         "rank": 6,
@@ -1450,7 +1495,16 @@
         "gap_pct_vs_prev_close": -0.179,
         "gap_vs_trigger_atr": -0.2234,
         "dist_to_t1_atr": 1.0394,
-        "dist_to_inv_atr": 0.2121
+        "dist_to_inv_atr": 0.2121,
+        "session_last": 286.975,
+        "session_high": 288.5799,
+        "session_low": 283.99,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "triggered"
       },
       {
         "rank": 7,
@@ -1627,7 +1681,16 @@
         "gap_pct_vs_prev_close": -0.243,
         "gap_vs_trigger_atr": -0.0719,
         "dist_to_t1_atr": 0.5042,
-        "dist_to_inv_atr": 0.4179
+        "dist_to_inv_atr": 0.4179,
+        "session_last": 464.66,
+        "session_high": 465.3,
+        "session_low": 459.64,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "at_spot",
+        "session_tag": "triggered"
       },
       {
         "rank": 8,
@@ -1804,7 +1867,16 @@
         "gap_pct_vs_prev_close": -0.23,
         "gap_vs_trigger_atr": -0.0136,
         "dist_to_t1_atr": 0.5243,
-        "dist_to_inv_atr": 0.4374
+        "dist_to_inv_atr": 0.4374,
+        "session_last": 62.605,
+        "session_high": 62.985,
+        "session_low": 62.27,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "triggered"
       },
       {
         "rank": 9,
@@ -2057,7 +2129,16 @@
         "gap_pct_vs_prev_close": 0.2,
         "gap_vs_trigger_atr": 0.0488,
         "dist_to_t1_atr": 0.1603,
-        "dist_to_inv_atr": 0.1603
+        "dist_to_inv_atr": 0.1603,
+        "session_last": 138.7,
+        "session_high": 140.4799,
+        "session_low": 136.79,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "through",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "at_spot",
+        "session_tag": "triggered"
       },
       {
         "rank": 10,
@@ -2310,7 +2391,16 @@
         "gap_pct_vs_prev_close": 1.8,
         "gap_vs_trigger_atr": 0.4729,
         "dist_to_t1_atr": 0.0195,
-        "dist_to_inv_atr": 0.8454
+        "dist_to_inv_atr": 0.8454,
+        "session_last": 530.9799,
+        "session_high": 535.85,
+        "session_low": 516.09,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "triggered"
       }
     ]
   },
@@ -2561,7 +2651,16 @@
       "gap_pct_vs_prev_close": 0.081,
       "gap_vs_trigger_atr": 0.4677,
       "dist_to_t1_atr": 0.2704,
-      "dist_to_inv_atr": 0.8551
+      "dist_to_inv_atr": 0.8551,
+      "session_last": 37.185,
+      "session_high": 37.29,
+      "session_low": 37.03,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "rank": 2,
@@ -2806,7 +2905,16 @@
       "gap_pct_vs_prev_close": 3.371,
       "gap_vs_trigger_atr": 0.705,
       "dist_to_t1_atr": 0.0,
-      "dist_to_inv_atr": 0.9363
+      "dist_to_inv_atr": 0.9363,
+      "session_last": 276.3,
+      "session_high": 279.499,
+      "session_low": 269.85,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "at_spot",
+      "session_tag": "triggered"
     },
     {
       "rank": 3,
@@ -2983,7 +3091,16 @@
       "gap_pct_vs_prev_close": 0.963,
       "gap_vs_trigger_atr": 0.2988,
       "dist_to_t1_atr": 0.0,
-      "dist_to_inv_atr": 0.545
+      "dist_to_inv_atr": 0.545,
+      "session_last": 138.39,
+      "session_high": 138.42,
+      "session_low": 136.22,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "rank": 4,
@@ -3160,7 +3277,16 @@
       "gap_pct_vs_prev_close": -0.816,
       "gap_vs_trigger_atr": -0.5902,
       "dist_to_t1_atr": 1.1119,
-      "dist_to_inv_atr": 0.0
+      "dist_to_inv_atr": 0.0,
+      "session_last": 43.91,
+      "session_high": 43.99,
+      "session_low": 43.68,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "reclaimed"
     },
     {
       "rank": 5,
@@ -3413,7 +3539,16 @@
       "gap_pct_vs_prev_close": 1.919,
       "gap_vs_trigger_atr": 0.7142,
       "dist_to_t1_atr": 0.0,
-      "dist_to_inv_atr": 1.0117
+      "dist_to_inv_atr": 1.0117,
+      "session_last": 214.525,
+      "session_high": 216.395,
+      "session_low": 211.3,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "rank": 6,
@@ -3590,7 +3725,16 @@
       "gap_pct_vs_prev_close": -0.179,
       "gap_vs_trigger_atr": -0.2234,
       "dist_to_t1_atr": 1.0394,
-      "dist_to_inv_atr": 0.2121
+      "dist_to_inv_atr": 0.2121,
+      "session_last": 286.975,
+      "session_high": 288.5799,
+      "session_low": 283.99,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "rank": 7,
@@ -3767,7 +3911,16 @@
       "gap_pct_vs_prev_close": -0.243,
       "gap_vs_trigger_atr": -0.0719,
       "dist_to_t1_atr": 0.5042,
-      "dist_to_inv_atr": 0.4179
+      "dist_to_inv_atr": 0.4179,
+      "session_last": 464.66,
+      "session_high": 465.3,
+      "session_low": 459.64,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "at_spot",
+      "session_tag": "triggered"
     },
     {
       "rank": 8,
@@ -3944,7 +4097,16 @@
       "gap_pct_vs_prev_close": -0.23,
       "gap_vs_trigger_atr": -0.0136,
       "dist_to_t1_atr": 0.5243,
-      "dist_to_inv_atr": 0.4374
+      "dist_to_inv_atr": 0.4374,
+      "session_last": 62.605,
+      "session_high": 62.985,
+      "session_low": 62.27,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "rank": 9,
@@ -4197,7 +4359,16 @@
       "gap_pct_vs_prev_close": 0.2,
       "gap_vs_trigger_atr": 0.0488,
       "dist_to_t1_atr": 0.1603,
-      "dist_to_inv_atr": 0.1603
+      "dist_to_inv_atr": 0.1603,
+      "session_last": 138.7,
+      "session_high": 140.4799,
+      "session_low": 136.79,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "through",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "at_spot",
+      "session_tag": "triggered"
     },
     {
       "rank": 10,
@@ -4450,7 +4621,16 @@
       "gap_pct_vs_prev_close": 1.8,
       "gap_vs_trigger_atr": 0.4729,
       "dist_to_t1_atr": 0.0195,
-      "dist_to_inv_atr": 0.8454
+      "dist_to_inv_atr": 0.8454,
+      "session_last": 530.9799,
+      "session_high": 535.85,
+      "session_low": 516.09,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     }
   ],
   "quickscan": [
@@ -4607,7 +4787,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 342.25,
+      "session_high": 343.18,
+      "session_low": 341.01,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -4834,7 +5023,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 2.8484,
+      "session_high": 2.88,
+      "session_low": 2.81,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -5057,7 +5255,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 4.865,
+      "session_high": 4.92,
+      "session_low": 4.83,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -5280,7 +5487,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 485.87,
+      "session_high": 487.99,
+      "session_low": 478.4106,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -5503,7 +5719,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 236.84,
+      "session_high": 237.2,
+      "session_low": 232.02,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -5734,7 +5959,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 179.08,
+      "session_high": 181.3895,
+      "session_low": 178.0181,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -5889,7 +6123,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "B",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 82.53,
+      "session_high": 83.14,
+      "session_low": 82.18,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "above",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -6044,7 +6287,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 46.925,
+      "session_high": 47.1673,
+      "session_low": 46.895,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -6275,7 +6527,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 214.24,
+      "session_high": 218.25,
+      "session_low": 209.48,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -6502,7 +6763,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "not_ranked"
+      "gates_failed": "not_ranked",
+      "session_last": 3.33,
+      "session_high": 3.49,
+      "session_low": 3.29,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -6729,7 +6999,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "poor_rr|not_ranked"
+      "gates_failed": "poor_rr|not_ranked",
+      "session_last": 14.005,
+      "session_high": 14.015,
+      "session_low": 13.8101,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "through",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -6960,7 +7239,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 95.94,
+      "session_high": 98.5599,
+      "session_low": 95.1,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -7191,7 +7479,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 44.71,
+      "session_high": 46.0,
+      "session_low": 44.44,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "through",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -7354,7 +7651,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 157.64,
+      "session_high": 158.7,
+      "session_low": 156.11,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -7577,7 +7883,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "poor_rr|not_ranked"
+      "gates_failed": "poor_rr|not_ranked",
+      "session_last": 276.3,
+      "session_high": 279.499,
+      "session_low": 269.85,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "at_spot",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -7804,7 +8119,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 56.195,
+      "session_high": 57.46,
+      "session_low": 55.22,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -7959,7 +8283,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "poor_rr|not_ranked"
+      "gates_failed": "poor_rr|not_ranked",
+      "session_last": 138.39,
+      "session_high": 138.42,
+      "session_low": 136.22,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -8114,7 +8447,16 @@
       "blocked_now": true,
       "block_kind": "risk_gate",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|poor_rr|not_ranked",
+      "session_last": 78.67,
+      "session_high": 80.22,
+      "session_low": 78.42,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "through",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -8265,7 +8607,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "A",
-      "gates_failed": "poor_rr|not_ranked"
+      "gates_failed": "poor_rr|not_ranked",
+      "session_last": 213.44,
+      "session_high": 214.45,
+      "session_low": 212.78,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -8496,7 +8847,16 @@
       "blocked_now": true,
       "block_kind": "risk_gate",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 365.695,
+      "session_high": 366.9999,
+      "session_low": 358.55,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -8651,7 +9011,16 @@
       "blocked_now": true,
       "block_kind": "risk_gate",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 135.4362,
+      "session_high": 136.12,
+      "session_low": 135.2537,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "above",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -8806,7 +9175,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 122.7275,
+      "session_high": 124.45,
+      "session_low": 122.61,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -9037,7 +9415,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 38.425,
+      "session_high": 38.76,
+      "session_low": 38.23,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -9192,7 +9579,16 @@
       "blocked_now": true,
       "block_kind": null,
       "sqs_tier": "B",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 43.91,
+      "session_high": 43.99,
+      "session_low": 43.68,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "reclaimed"
     },
     {
       "as_of_date": "2026-12-30",
@@ -9423,7 +9819,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 96.99,
+      "session_high": 99.45,
+      "session_low": 96.655,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -9654,7 +10059,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 22.115,
+      "session_high": 22.56,
+      "session_low": 21.785,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -9877,7 +10291,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 148.03,
+      "session_high": 150.054,
+      "session_low": 147.08,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -10108,7 +10531,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 21.82,
+      "session_high": 22.03,
+      "session_low": 20.8925,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -10339,7 +10771,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "poor_rr|not_ranked"
+      "gates_failed": "poor_rr|not_ranked",
+      "session_last": 214.525,
+      "session_high": 216.395,
+      "session_low": 211.3,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -10490,7 +10931,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 325.45,
+      "session_high": 325.73,
+      "session_low": 324.03,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -10713,7 +11163,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 106.27,
+      "session_high": 107.1,
+      "session_low": 105.4504,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -10944,7 +11403,16 @@
       "blocked_now": true,
       "block_kind": "risk_gate",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 9.7058,
+      "session_high": 10.12,
+      "session_low": 9.68,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -11167,7 +11635,16 @@
       "blocked_now": true,
       "block_kind": "risk_gate",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 238.435,
+      "session_high": 241.9869,
+      "session_low": 237.625,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -11322,7 +11799,16 @@
       "blocked_now": true,
       "block_kind": "risk_gate",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 283.69,
+      "session_high": 285.19,
+      "session_low": 282.93,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "through",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "faded"
     },
     {
       "as_of_date": "2026-12-30",
@@ -11477,7 +11963,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 327.72,
+      "session_high": 330.49,
+      "session_low": 326.86,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -11708,7 +12203,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 12.465,
+      "session_high": 12.73,
+      "session_low": 12.43,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -11939,7 +12443,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 71.86,
+      "session_high": 73.07,
+      "session_low": 71.23,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -12166,7 +12679,16 @@
       "blocked_now": true,
       "block_kind": "risk_gate",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|poor_rr|not_ranked",
+      "session_last": 27.765,
+      "session_high": 27.835,
+      "session_low": 27.4616,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "through",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "still_invalidated"
     },
     {
       "as_of_date": "2026-12-30",
@@ -12321,7 +12843,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "A",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 286.975,
+      "session_high": 288.5799,
+      "session_low": 283.99,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -12552,7 +13083,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 57.7715,
+      "session_high": 58.18,
+      "session_low": 57.22,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -12783,7 +13323,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 33.325,
+      "session_high": 33.53,
+      "session_low": 31.4512,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -12938,7 +13487,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 430.4,
+      "session_high": 435.8429,
+      "session_low": 428.88,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -13089,7 +13647,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 265.085,
+      "session_high": 266.84,
+      "session_low": 265.06,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -13244,7 +13811,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 310.4099,
+      "session_high": 311.5,
+      "session_low": 310.0,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -13467,7 +14043,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "A",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 15.415,
+      "session_high": 15.655,
+      "session_low": 15.3701,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "through",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -13698,7 +14283,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 4.6556,
+      "session_high": 4.81,
+      "session_low": 4.62,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -13853,7 +14447,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 712.285,
+      "session_high": 721.4,
+      "session_low": 711.78,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -14080,7 +14683,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 42.0338,
+      "session_high": 42.81,
+      "session_low": 41.44,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "through",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "faded"
     },
     {
       "as_of_date": "2026-12-30",
@@ -14307,7 +14919,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 260.32,
+      "session_high": 265.6199,
+      "session_low": 251.0,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -14462,7 +15083,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "B",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 464.66,
+      "session_high": 465.3,
+      "session_low": 459.64,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "at_spot",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -14693,7 +15323,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 64.35,
+      "session_high": 65.46,
+      "session_low": 62.995,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -14924,7 +15563,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 91.24,
+      "session_high": 92.55,
+      "session_low": 89.33,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -15155,7 +15803,16 @@
       "blocked_now": true,
       "block_kind": "risk_gate",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 420.82,
+      "session_high": 422.76,
+      "session_low": 406.295,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -15310,7 +15967,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "B",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 62.605,
+      "session_high": 62.985,
+      "session_low": 62.27,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -15465,7 +16131,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 33.09,
+      "session_high": 33.42,
+      "session_low": 32.98,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -15696,7 +16371,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "poor_rr|not_ranked"
+      "gates_failed": "poor_rr|not_ranked",
+      "session_last": 138.7,
+      "session_high": 140.4799,
+      "session_low": 136.79,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "through",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "at_spot",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -15927,7 +16611,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "poor_rr|not_ranked"
+      "gates_failed": "poor_rr|not_ranked",
+      "session_last": 530.9799,
+      "session_high": 535.85,
+      "session_low": 516.09,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -16082,7 +16775,16 @@
       "blocked_now": true,
       "block_kind": "risk_gate",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|poor_rr|not_ranked",
+      "session_last": 213.9,
+      "session_high": 216.18,
+      "session_low": 209.433,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -16313,7 +17015,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "A",
-      "gates_failed": "poor_rr|not_ranked"
+      "gates_failed": "poor_rr|not_ranked",
+      "session_last": 5.5935,
+      "session_high": 5.69,
+      "session_low": 5.585,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -16536,7 +17247,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 162.61,
+      "session_high": 164.49,
+      "session_low": 162.09,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -16691,7 +17411,16 @@
       "blocked_now": true,
       "block_kind": "risk_gate",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|poor_rr|not_ranked",
+      "session_last": 676.5408,
+      "session_high": 677.92,
+      "session_low": 674.95,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -16918,7 +17647,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 107.36,
+      "session_high": 108.1,
+      "session_low": 106.25,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "at_spot",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -17149,7 +17887,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 10.7394,
+      "session_high": 10.84,
+      "session_low": 10.23,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -17380,7 +18127,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 53.6641,
+      "session_high": 54.2,
+      "session_low": 53.07,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -17611,7 +18367,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 17.435,
+      "session_high": 17.92,
+      "session_low": 17.41,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -17826,7 +18591,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 12.685,
+      "session_high": 12.8977,
+      "session_low": 12.67,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -18057,7 +18831,16 @@
       "blocked_now": true,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 54.235,
+      "session_high": 54.74,
+      "session_low": 52.821,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -18276,7 +19059,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 73.7,
+      "session_high": 74.17,
+      "session_low": 73.1,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -18503,7 +19295,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "poor_rr|not_ranked"
+      "gates_failed": "poor_rr|not_ranked",
+      "session_last": 179.07,
+      "session_high": 179.855,
+      "session_low": 177.16,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -18734,7 +19535,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "B",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 37.185,
+      "session_high": 37.29,
+      "session_low": 37.03,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -18965,7 +19775,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 26.515,
+      "session_high": 26.6499,
+      "session_low": 26.12,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -19184,7 +20003,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 444.2107,
+      "session_high": 447.64,
+      "session_low": 441.5023,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -19403,7 +20231,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "Watch",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 313.845,
+      "session_high": 317.99,
+      "session_low": 307.42,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -19634,7 +20471,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 12.745,
+      "session_high": 12.85,
+      "session_low": 12.68,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -19789,7 +20635,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 70.33,
+      "session_high": 70.9825,
+      "session_low": 70.06,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -20020,7 +20875,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "A",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 2.595,
+      "session_high": 2.69,
+      "session_low": 2.58,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -20243,7 +21107,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 154.57,
+      "session_high": 155.24,
+      "session_low": 153.42,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -20386,7 +21259,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 735.765,
+      "session_high": 736.9763,
+      "session_low": 735.59,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "through",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -20609,7 +21491,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "A",
-      "gates_failed": "poor_rr|not_ranked"
+      "gates_failed": "poor_rr|not_ranked",
+      "session_last": 388.05,
+      "session_high": 390.5,
+      "session_low": 385.62,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -20840,7 +21731,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": 346.09,
+      "session_high": 349.74,
+      "session_low": 345.58,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     {
       "as_of_date": "2026-12-30",
@@ -20995,7 +21895,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "A",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 58.95,
+      "session_high": 59.1,
+      "session_low": 58.45,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "through",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -21150,7 +22059,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "A",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 352.23,
+      "session_high": 354.87,
+      "session_low": 352.05,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "above",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "faded"
     },
     {
       "as_of_date": "2026-12-30",
@@ -21381,7 +22299,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|not_ranked",
+      "session_last": null,
+      "session_high": null,
+      "session_low": null,
+      "session_ts_et": null,
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": null
     },
     {
       "as_of_date": "2026-12-30",
@@ -21608,7 +22535,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 95.13,
+      "session_high": 96.25,
+      "session_low": 94.79,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "through",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -21763,7 +22699,16 @@
       "blocked_now": true,
       "block_kind": null,
       "sqs_tier": "A",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 169.32,
+      "session_high": 170.23,
+      "session_low": 167.22,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "through",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "still_invalidated"
     },
     {
       "as_of_date": "2026-12-30",
@@ -21918,7 +22863,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|low_confidence|poor_rr|not_ranked",
+      "session_last": 123.92,
+      "session_high": 124.48,
+      "session_low": 123.6353,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -22073,7 +23027,16 @@
       "blocked_now": true,
       "block_kind": "coverage",
       "sqs_tier": "Blocked",
-      "gates_failed": "no_side|no_contract|pin_dte|poor_rr|not_ranked"
+      "gates_failed": "no_side|no_contract|pin_dte|poor_rr|not_ranked",
+      "session_last": 55.8,
+      "session_high": 55.9799,
+      "session_low": 55.7743,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     {
       "as_of_date": "2026-12-30",
@@ -22228,7 +23191,16 @@
       "blocked_now": false,
       "block_kind": null,
       "sqs_tier": "A",
-      "gates_failed": "low_confidence|poor_rr|not_ranked"
+      "gates_failed": "low_confidence|poor_rr|not_ranked",
+      "session_last": 161.9801,
+      "session_high": 162.4,
+      "session_low": 161.32,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     }
   ],
   "structure": {
@@ -22652,7 +23624,16 @@
           "price": 206.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 342.25,
+      "session_high": 343.18,
+      "session_low": 341.01,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "ACHR": {
       "spot_open": 2.83,
@@ -23333,7 +24314,16 @@
           "price": 0.7,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 2.8484,
+      "session_high": 2.88,
+      "session_low": 2.81,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "AI": {
       "spot_open": 4.76,
@@ -23997,7 +24987,16 @@
           "price": 1.993692,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 4.865,
+      "session_high": 4.92,
+      "session_low": 4.83,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "AMD": {
       "spot_open": 477.390015,
@@ -24655,7 +25654,16 @@
           "price": 215.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 485.87,
+      "session_high": 487.99,
+      "session_low": 478.4106,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "AMZN": {
       "spot_open": 273.290009,
@@ -25057,7 +26065,16 @@
           "price": 192.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 274.0101,
+      "session_high": 275.14,
+      "session_low": 273.34,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "ANET": {
       "spot_open": 234.179993,
@@ -25714,7 +26731,16 @@
           "price": 22.287033,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 236.84,
+      "session_high": 237.2,
+      "session_low": 232.02,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "ANT": {
       "spot_open": 155.220001,
@@ -26403,7 +27429,16 @@
           "price": 49.908559,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 153.57,
+      "session_high": 154.88,
+      "session_low": 150.57,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "ARM": {
       "spot_open": 184.279999,
@@ -27085,7 +28120,16 @@
           "price": 66.172002,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 179.08,
+      "session_high": 181.3895,
+      "session_low": 178.0181,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "AVGO": {
       "spot_open": 400.0,
@@ -27770,7 +28814,16 @@
           "price": 159.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 399.78,
+      "session_high": 402.04,
+      "session_low": 398.3,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "BA": {
       "spot_open": 161.5,
@@ -28194,7 +29247,16 @@
           "price": 113.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 161.14,
+      "session_high": 161.29,
+      "session_low": 160.5,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "BABA": {
       "spot_open": 83.010002,
@@ -28623,7 +29685,16 @@
           "price": 65.394153,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 82.53,
+      "session_high": 83.14,
+      "session_low": 82.18,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "above",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "n/a"
     },
     "BAC": {
       "spot_open": 47.259998,
@@ -29051,7 +30122,16 @@
           "price": 23.5,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 46.925,
+      "session_high": 47.1673,
+      "session_low": 46.895,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "BE": {
       "spot_open": 213.0,
@@ -29737,7 +30817,16 @@
           "price": 88.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 214.24,
+      "session_high": 218.25,
+      "session_low": 209.48,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "BTDR": {
       "spot_open": 3.57,
@@ -30397,7 +31486,16 @@
           "price": 0.3,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 3.33,
+      "session_high": 3.49,
+      "session_low": 3.29,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "CLF": {
       "spot_open": 13.7,
@@ -31068,7 +32166,16 @@
           "price": 5.5,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 14.005,
+      "session_high": 14.015,
+      "session_low": 13.8101,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "through",
+      "session_tag": "triggered"
     },
     "COIN": {
       "spot_open": 97.25,
@@ -31755,7 +32862,16 @@
           "price": 53.243194,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 95.94,
+      "session_high": 98.5599,
+      "session_low": 95.1,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "CRCL": {
       "spot_open": 46.029999,
@@ -32442,7 +33558,16 @@
           "price": 6.180844,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 44.71,
+      "session_high": 46.0,
+      "session_low": 44.44,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "through",
+      "session_tag": "triggered"
     },
     "CRM": {
       "spot_open": 157.300003,
@@ -32905,7 +34030,16 @@
           "price": 105.720855,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 157.64,
+      "session_high": 158.7,
+      "session_low": 156.11,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "CRWD": {
       "spot_open": 263.915009,
@@ -33572,7 +34706,16 @@
           "price": 66.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 276.3,
+      "session_high": 279.499,
+      "session_low": 269.85,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "at_spot",
+      "session_tag": "triggered"
     },
     "CRWV": {
       "spot_open": 59.080002,
@@ -34240,7 +35383,16 @@
           "price": 22.606764,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 56.195,
+      "session_high": 57.46,
+      "session_low": 55.22,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "CSCO": {
       "spot_open": 131.860001,
@@ -34661,7 +35813,16 @@
           "price": 89.989998,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 138.39,
+      "session_high": 138.42,
+      "session_low": 136.22,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "CVNA": {
       "spot_open": 79.599998,
@@ -35090,7 +36251,16 @@
           "price": 54.229046,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 78.67,
+      "session_high": 80.22,
+      "session_low": 78.42,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "through",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "CVX": {
       "spot_open": 213.949997,
@@ -35504,7 +36674,16 @@
           "price": 54.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 213.44,
+      "session_high": 214.45,
+      "session_low": 212.78,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "DELL": {
       "spot_open": 358.26001,
@@ -36196,7 +37375,16 @@
           "price": 52.897421,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 365.695,
+      "session_high": 366.9999,
+      "session_low": 358.55,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "DIS": {
       "spot_open": 135.059998,
@@ -36624,7 +37812,16 @@
           "price": 81.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 135.4362,
+      "session_high": 136.12,
+      "session_low": 135.2537,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "above",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "n/a"
     },
     "DKS": {
       "spot_open": 125.0,
@@ -37067,7 +38264,16 @@
           "price": 87.110001,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 122.7275,
+      "session_high": 124.45,
+      "session_low": 122.61,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "DRAM": {
       "spot_open": 39.869999,
@@ -37747,7 +38953,16 @@
           "price": 13.015381,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 38.425,
+      "session_high": 38.76,
+      "session_low": 38.23,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "DVN": {
       "spot_open": 43.57,
@@ -38180,7 +39395,16 @@
           "price": 22.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 43.91,
+      "session_high": 43.99,
+      "session_low": 43.68,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "reclaimed"
     },
     "ELF": {
       "spot_open": 95.669998,
@@ -38870,7 +40094,16 @@
           "price": 36.444387,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 96.99,
+      "session_high": 99.45,
+      "session_low": 96.655,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "ENPH": {
       "spot_open": 22.27,
@@ -39564,7 +40797,16 @@
           "price": 10.56644,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 22.115,
+      "session_high": 22.56,
+      "session_low": 21.785,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "FSLR": {
       "spot_open": 149.410004,
@@ -40237,7 +41479,16 @@
           "price": 60.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 148.03,
+      "session_high": 150.054,
+      "session_low": 147.08,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "FSLY": {
       "spot_open": 20.940001,
@@ -40924,7 +42175,16 @@
           "price": 3.23485,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 21.82,
+      "session_high": 22.03,
+      "session_low": 20.8925,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "FTNT": {
       "spot_open": 204.0,
@@ -41600,7 +42860,16 @@
           "price": 32.740005,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 214.525,
+      "session_high": 216.395,
+      "session_low": 211.3,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "GLD": {
       "spot_open": 328.799988,
@@ -42014,7 +43283,16 @@
           "price": 242.699982,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 325.45,
+      "session_high": 325.73,
+      "session_low": 324.03,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "GLW": {
       "spot_open": 105.910004,
@@ -42673,7 +43951,16 @@
           "price": 44.668695,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 106.27,
+      "session_high": 107.1,
+      "session_low": 105.4504,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "GLXY": {
       "spot_open": 10.68,
@@ -43358,7 +44645,16 @@
           "price": 1.896461,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 9.7058,
+      "session_high": 10.12,
+      "session_low": 9.68,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "GNRC": {
       "spot_open": 242.0,
@@ -44018,7 +45314,16 @@
           "price": 60.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 238.435,
+      "session_high": 241.9869,
+      "session_low": 237.625,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "GOOGL": {
       "spot_open": 289.369995,
@@ -44436,7 +45741,16 @@
           "price": 198.017576,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 283.69,
+      "session_high": 285.19,
+      "session_low": 282.93,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "through",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "faded"
     },
     "HD": {
       "spot_open": 330.320007,
@@ -44870,7 +46184,16 @@
           "price": 132.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 327.72,
+      "session_high": 330.49,
+      "session_low": 326.86,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "HIMS": {
       "spot_open": 12.77,
@@ -45563,7 +46886,16 @@
           "price": 6.13376,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 12.465,
+      "session_high": 12.73,
+      "session_low": 12.43,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "HOOD": {
       "spot_open": 73.480003,
@@ -46256,7 +47588,16 @@
           "price": 36.429521,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 71.86,
+      "session_high": 73.07,
+      "session_low": 71.23,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "IBIT": {
       "spot_open": 27.34,
@@ -46909,7 +48250,16 @@
           "price": 6.788304,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 27.765,
+      "session_high": 27.835,
+      "session_low": 27.4616,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "through",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "still_invalidated"
     },
     "IBM": {
       "spot_open": 282.309998,
@@ -47340,7 +48690,16 @@
           "price": 114.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 286.975,
+      "session_high": 288.5799,
+      "session_low": 283.99,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "INTC": {
       "spot_open": 57.639999,
@@ -48035,7 +49394,16 @@
           "price": 23.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 57.7715,
+      "session_high": 58.18,
+      "session_low": 57.22,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "IONQ": {
       "spot_open": 31.99,
@@ -48708,7 +50076,16 @@
           "price": 1.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 33.325,
+      "session_high": 33.53,
+      "session_low": 31.4512,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "ISRG": {
       "spot_open": 435.100006,
@@ -49136,7 +50513,16 @@
           "price": 260.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 430.4,
+      "session_high": 435.8429,
+      "session_low": 428.88,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "IWM": {
       "spot_open": 266.829987,
@@ -49556,7 +50942,16 @@
           "price": 160.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 265.085,
+      "session_high": 266.84,
+      "session_low": 265.06,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "JPM": {
       "spot_open": 310.959991,
@@ -49978,7 +51373,16 @@
           "price": 187.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 310.4099,
+      "session_high": 311.5,
+      "session_low": 310.0,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "LYFT": {
       "spot_open": 15.97,
@@ -50635,7 +52039,16 @@
           "price": 3.9,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 15.415,
+      "session_high": 15.655,
+      "session_low": 15.3701,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "through",
+      "session_tag": "triggered"
     },
     "MARA": {
       "spot_open": 4.91,
@@ -51322,7 +52735,16 @@
           "price": 1.395819,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 4.6556,
+      "session_high": 4.81,
+      "session_low": 4.62,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "META": {
       "spot_open": 726.440002,
@@ -51760,7 +53182,16 @@
           "price": 500.855505,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 712.285,
+      "session_high": 721.4,
+      "session_low": 711.78,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "MP": {
       "spot_open": 42.5,
@@ -52419,7 +53850,16 @@
           "price": 4.091635,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 42.0338,
+      "session_high": 42.81,
+      "session_low": 41.44,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "through",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "faded"
     },
     "MRNA": {
       "spot_open": 235.300003,
@@ -53089,7 +54529,16 @@
           "price": 50.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 260.32,
+      "session_high": 265.6199,
+      "session_low": 251.0,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "MRVL": {
       "spot_open": 160.410004,
@@ -53780,7 +55229,16 @@
           "price": 39.616909,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 160.5812,
+      "session_high": 161.455,
+      "session_low": 159.1401,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "MSFT": {
       "spot_open": 465.299988,
@@ -54208,7 +55666,16 @@
           "price": 340.474982,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 464.66,
+      "session_high": 465.3,
+      "session_low": 459.64,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "at_spot",
+      "session_tag": "triggered"
     },
     "MSTR": {
       "spot_open": 63.310001,
@@ -54889,7 +56356,16 @@
           "price": 13.217761,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 64.35,
+      "session_high": 65.46,
+      "session_low": 62.995,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "MU": {
       "spot_open": 739.080017,
@@ -55583,7 +57059,16 @@
           "price": 178.083028,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 713.0,
+      "session_high": 720.25,
+      "session_low": 708.7,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "NBIS": {
       "spot_open": 93.675003,
@@ -56274,7 +57759,16 @@
           "price": 45.571166,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 91.24,
+      "session_high": 92.55,
+      "session_low": 89.33,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "NET": {
       "spot_open": 397.100006,
@@ -56962,7 +58456,16 @@
           "price": 99.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 420.82,
+      "session_high": 422.76,
+      "session_low": 406.295,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "NFLX": {
       "spot_open": 64.309998,
@@ -57394,7 +58897,16 @@
           "price": 44.07193,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 62.605,
+      "session_high": 62.985,
+      "session_low": 62.27,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "NKE": {
       "spot_open": 33.580002,
@@ -57817,7 +59329,16 @@
           "price": 20.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 33.09,
+      "session_high": 33.42,
+      "session_low": 32.98,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "NVDA": {
       "spot_open": 141.860001,
@@ -58498,7 +60019,16 @@
           "price": 56.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 138.7,
+      "session_high": 140.4799,
+      "session_low": 136.79,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "through",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "at_spot",
+      "session_tag": "triggered"
     },
     "ORCL": {
       "spot_open": 118.150002,
@@ -59181,7 +60711,16 @@
           "price": 36.059998,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 116.205,
+      "session_high": 117.1,
+      "session_low": 114.93,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "PANW": {
       "spot_open": 502.950012,
@@ -59867,7 +61406,16 @@
           "price": 40.549826,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 530.9799,
+      "session_high": 535.85,
+      "session_low": 516.09,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "PLTR": {
       "spot_open": 207.0,
@@ -60299,7 +61847,16 @@
           "price": 136.32658,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 213.9,
+      "session_high": 216.18,
+      "session_low": 209.433,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "PTON": {
       "spot_open": 5.76,
@@ -60976,7 +62533,16 @@
           "price": 1.398959,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 5.5935,
+      "session_high": 5.69,
+      "session_low": 5.585,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "QCOM": {
       "spot_open": 162.5,
@@ -61641,7 +63207,16 @@
           "price": 65.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 162.61,
+      "session_high": 164.49,
+      "session_low": 162.09,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "QQQ": {
       "spot_open": 676.469971,
@@ -62078,7 +63653,16 @@
           "price": 270.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 676.5408,
+      "session_high": 677.92,
+      "session_low": 674.95,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "RDDT": {
       "spot_open": 111.099998,
@@ -62754,7 +64338,16 @@
           "price": 27.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 107.36,
+      "session_high": 108.1,
+      "session_low": 106.25,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "at_spot",
+      "session_tag": "triggered"
     },
     "RGTI": {
       "spot_open": 10.61,
@@ -63442,7 +65035,16 @@
           "price": 3.279999,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 10.7394,
+      "session_high": 10.84,
+      "session_low": 10.23,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "RH": {
       "spot_open": 54.630001,
@@ -64126,7 +65728,16 @@
           "price": 26.689878,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 53.6641,
+      "session_high": 54.2,
+      "session_low": 53.07,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "RIOT": {
       "spot_open": 18.1,
@@ -64815,7 +66426,16 @@
           "price": 6.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 17.435,
+      "session_high": 17.92,
+      "session_low": 17.41,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "RIVN": {
       "spot_open": 12.8,
@@ -65465,7 +67085,16 @@
           "price": 2.071034,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 12.685,
+      "session_high": 12.8977,
+      "session_low": 12.67,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "RKLB": {
       "spot_open": 54.240002,
@@ -66147,7 +67776,16 @@
           "price": 12.166306,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 54.235,
+      "session_high": 54.74,
+      "session_low": 52.821,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "reclaimed",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "SE": {
       "spot_open": 75.720001,
@@ -66793,7 +68431,16 @@
           "price": 18.5,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 73.7,
+      "session_high": 74.17,
+      "session_low": 73.1,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "SHOP": {
       "spot_open": 174.449997,
@@ -67462,7 +69109,16 @@
           "price": 46.65181,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 179.07,
+      "session_high": 179.855,
+      "session_low": 177.16,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "SLV": {
       "spot_open": 38.119999,
@@ -68138,7 +69794,16 @@
           "price": 18.5,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 37.185,
+      "session_high": 37.29,
+      "session_low": 37.03,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "SMCI": {
       "spot_open": 26.700001,
@@ -68801,7 +70466,16 @@
           "price": 2.10568,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 26.515,
+      "session_high": 26.6499,
+      "session_low": 26.12,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "SMH": {
       "spot_open": 447.549988,
@@ -69445,7 +71119,16 @@
           "price": 247.931783,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 444.2107,
+      "session_high": 447.64,
+      "session_low": 441.5023,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "SNOW": {
       "spot_open": 303.815002,
@@ -70094,7 +71777,16 @@
           "price": 76.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 313.845,
+      "session_high": 317.99,
+      "session_low": 307.42,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "SOFI": {
       "spot_open": 13.135,
@@ -70778,7 +72470,16 @@
           "price": 7.832979,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 12.745,
+      "session_high": 12.85,
+      "session_low": 12.68,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "SOLS": {
       "spot_open": 71.300003,
@@ -71210,7 +72911,16 @@
           "price": 49.404439,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 70.33,
+      "session_high": 70.9825,
+      "session_low": 70.06,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "SOUN": {
       "spot_open": 2.56,
@@ -71885,7 +73595,16 @@
           "price": 0.32886,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 2.595,
+      "session_high": 2.69,
+      "session_low": 2.58,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "SPCX": {
       "spot_open": 154.479996,
@@ -72541,7 +74260,16 @@
           "price": 40.433646,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 154.57,
+      "session_high": 155.24,
+      "session_low": 153.42,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "SPY": {
       "spot_open": 737.669983,
@@ -72930,7 +74658,16 @@
           "price": 515.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 735.765,
+      "session_high": 736.9763,
+      "session_low": 735.59,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "through",
+      "session_tag": "triggered"
     },
     "TSLA": {
       "spot_open": 385.589996,
@@ -73587,7 +75324,16 @@
           "price": 96.377678,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 388.05,
+      "session_high": 390.5,
+      "session_low": 385.62,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "TSM": {
       "spot_open": 346.5,
@@ -74272,7 +76018,16 @@
           "price": 86.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 346.09,
+      "session_high": 349.74,
+      "session_low": 345.58,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": "n/a"
     },
     "UBER": {
       "spot_open": 60.68,
@@ -74701,7 +76456,16 @@
           "price": 41.299039,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 58.95,
+      "session_high": 59.1,
+      "session_low": 58.45,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "through",
+      "session_tag": "triggered"
     },
     "UNH": {
       "spot_open": 355.390015,
@@ -75138,7 +76902,16 @@
           "price": 211.710022,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 352.23,
+      "session_high": 354.87,
+      "session_low": 352.05,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "above",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "faded"
     },
     "VIX": {
       "spot_open": 15.78,
@@ -75816,7 +77589,16 @@
           "price": 4.365713,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": null,
+      "session_high": null,
+      "session_low": null,
+      "session_ts_et": null,
+      "session_vs_trigger": null,
+      "session_vs_inv": null,
+      "trigger_state_session": null,
+      "trigger_state_premarket": null,
+      "session_tag": null
     },
     "W": {
       "spot_open": 96.099998,
@@ -76496,7 +78278,16 @@
           "price": 38.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 95.13,
+      "session_high": 96.25,
+      "session_low": 94.79,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "through",
+      "session_tag": "triggered"
     },
     "WDAY": {
       "spot_open": 166.080002,
@@ -76923,7 +78714,16 @@
           "price": 84.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 169.32,
+      "session_high": 170.23,
+      "session_low": 167.22,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "below",
+      "session_vs_inv": "through",
+      "trigger_state_session": "waiting",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "still_invalidated"
     },
     "WMT": {
       "spot_open": 124.080002,
@@ -77366,7 +79166,16 @@
           "price": 50.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 123.92,
+      "session_high": 124.48,
+      "session_low": 123.6353,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "XLF": {
       "spot_open": 56.060001,
@@ -77792,7 +79601,16 @@
           "price": 22.5,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 55.8,
+      "session_high": 55.9799,
+      "session_low": 55.7743,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     },
     "XOM": {
       "spot_open": 162.020004,
@@ -78222,7 +80040,16 @@
           "price": 65.0,
           "side": "below"
         }
-      ]
+      ],
+      "session_last": 161.9801,
+      "session_high": 162.4,
+      "session_low": 161.32,
+      "session_ts_et": "2026-12-30 10:00 ET",
+      "session_vs_trigger": "through",
+      "session_vs_inv": "above",
+      "trigger_state_session": "through",
+      "trigger_state_premarket": "waiting",
+      "session_tag": "triggered"
     }
   },
   "accumulation": {
@@ -88314,7 +90141,16 @@
         "time_stop_et": "11:00",
         "premarket_tag_pending": "N",
         "style_reason_ow": "High vol + intraday trigger (Breakout); no option data (P3)",
-        "lane3_setup_label": "Opening-Range Retest"
+        "lane3_setup_label": "Opening-Range Retest",
+        "session_last": 64.35,
+        "session_high": 65.46,
+        "session_low": 62.995,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "triggered"
       },
       {
         "as_of_date": "2026-12-30",
@@ -88354,7 +90190,16 @@
         "time_stop_et": "11:00",
         "premarket_tag_pending": "N",
         "style_reason_ow": "High vol, stop 0.14 ATR < 1; later-date T1 2026-12-31 stays Swing (P4 flag)",
-        "lane3_setup_label": "Flush-Reclaim"
+        "lane3_setup_label": "Flush-Reclaim",
+        "session_last": 138.7,
+        "session_high": 140.4799,
+        "session_low": 136.79,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "through",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "at_spot",
+        "session_tag": "triggered"
       },
       {
         "as_of_date": "2026-12-30",
@@ -88394,7 +90239,16 @@
         "time_stop_et": null,
         "premarket_tag_pending": "N",
         "style_reason_ow": "default Swing: Med vol, stop 0.40 ATR (P5)",
-        "lane3_setup_label": null
+        "lane3_setup_label": null,
+        "session_last": 213.9,
+        "session_high": 216.18,
+        "session_low": 209.433,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "triggered"
       },
       {
         "as_of_date": "2026-12-30",
@@ -88434,7 +90288,16 @@
         "time_stop_et": "11:00",
         "premarket_tag_pending": "N",
         "style_reason_ow": "High vol, stop 0.46 ATR < 1; later-date T1 2026-12-31 stays Swing (P4 flag)",
-        "lane3_setup_label": "Flush-Reclaim"
+        "lane3_setup_label": "Flush-Reclaim",
+        "session_last": 388.05,
+        "session_high": 390.5,
+        "session_low": 385.62,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "triggered"
       },
       {
         "as_of_date": "2026-12-30",
@@ -88474,7 +90337,16 @@
         "time_stop_et": "11:00",
         "premarket_tag_pending": "N",
         "style_reason_ow": "High vol, stop 0.25 ATR < 1; later-date T1 2026-12-31 stays Swing (P4 flag)",
-        "lane3_setup_label": "Flush-Reclaim"
+        "lane3_setup_label": "Flush-Reclaim",
+        "session_last": 12.685,
+        "session_high": 12.8977,
+        "session_low": 12.67,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "triggered"
       },
       {
         "as_of_date": "2026-12-30",
@@ -88514,7 +90386,16 @@
         "time_stop_et": null,
         "premarket_tag_pending": "N",
         "style_reason_ow": "High vol, stop 0.27 ATR < 1; later-date T1 2026-12-31 stays Swing (P4 flag)",
-        "lane3_setup_label": "Flush-Reclaim"
+        "lane3_setup_label": "Flush-Reclaim",
+        "session_last": 276.3,
+        "session_high": 279.499,
+        "session_low": 269.85,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "at_spot",
+        "session_tag": "triggered"
       },
       {
         "as_of_date": "2026-12-30",
@@ -88554,7 +90435,16 @@
         "time_stop_et": null,
         "premarket_tag_pending": "N",
         "style_reason_ow": "High vol + intraday trigger (Breakout); no option data (P3)",
-        "lane3_setup_label": null
+        "lane3_setup_label": null,
+        "session_last": 420.82,
+        "session_high": 422.76,
+        "session_low": 406.295,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "triggered"
       },
       {
         "as_of_date": "2026-12-30",
@@ -88594,7 +90484,16 @@
         "time_stop_et": null,
         "premarket_tag_pending": "N",
         "style_reason_ow": "High vol, stop 0.18 ATR < 1; later-date T1 2026-12-31 stays Swing (P4 flag)",
-        "lane3_setup_label": null
+        "lane3_setup_label": null,
+        "session_last": 179.08,
+        "session_high": 181.3895,
+        "session_low": 178.0181,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "triggered"
       },
       {
         "as_of_date": "2026-12-30",
@@ -88634,7 +90533,16 @@
         "time_stop_et": null,
         "premarket_tag_pending": "N",
         "style_reason_ow": "High vol, stop 0.13 ATR < 1; later-date T1 2026-12-31 stays Swing (P4 flag)",
-        "lane3_setup_label": "Flush-Reclaim"
+        "lane3_setup_label": "Flush-Reclaim",
+        "session_last": 95.94,
+        "session_high": 98.5599,
+        "session_low": 95.1,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "triggered"
       },
       {
         "as_of_date": "2026-12-30",
@@ -88674,7 +90582,16 @@
         "time_stop_et": null,
         "premarket_tag_pending": "N",
         "style_reason_ow": "High vol, stop 0.36 ATR < 1; later-date T1 2026-12-31 stays Swing (P4 flag)",
-        "lane3_setup_label": null
+        "lane3_setup_label": null,
+        "session_last": 485.87,
+        "session_high": 487.99,
+        "session_low": 478.4106,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": "through",
+        "session_vs_inv": "above",
+        "trigger_state_session": "through",
+        "trigger_state_premarket": "waiting",
+        "session_tag": "triggered"
       },
       {
         "as_of_date": "2026-12-30",
@@ -88714,7 +90631,16 @@
         "time_stop_et": null,
         "premarket_tag_pending": "N",
         "style_reason_ow": "blank: missing entry/stop",
-        "lane3_setup_label": null
+        "lane3_setup_label": null,
+        "session_last": 346.09,
+        "session_high": 349.74,
+        "session_low": 345.58,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": null,
+        "session_vs_inv": null,
+        "trigger_state_session": null,
+        "trigger_state_premarket": null,
+        "session_tag": "n/a"
       },
       {
         "as_of_date": "2026-12-30",
@@ -88754,7 +90680,16 @@
         "time_stop_et": null,
         "premarket_tag_pending": "N",
         "style_reason_ow": "blank: missing entry/stop",
-        "lane3_setup_label": null
+        "lane3_setup_label": null,
+        "session_last": 153.57,
+        "session_high": 154.88,
+        "session_low": 150.57,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": null,
+        "session_vs_inv": null,
+        "trigger_state_session": null,
+        "trigger_state_premarket": null,
+        "session_tag": "n/a"
       },
       {
         "as_of_date": "2026-12-30",
@@ -88794,7 +90729,16 @@
         "time_stop_et": null,
         "premarket_tag_pending": "N",
         "style_reason_ow": "blank: missing entry/stop",
-        "lane3_setup_label": null
+        "lane3_setup_label": null,
+        "session_last": 26.515,
+        "session_high": 26.6499,
+        "session_low": 26.12,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": null,
+        "session_vs_inv": null,
+        "trigger_state_session": null,
+        "trigger_state_premarket": null,
+        "session_tag": "n/a"
       },
       {
         "as_of_date": "2026-12-30",
@@ -88834,7 +90778,16 @@
         "time_stop_et": null,
         "premarket_tag_pending": "N",
         "style_reason_ow": "blank: missing entry/stop",
-        "lane3_setup_label": null
+        "lane3_setup_label": null,
+        "session_last": 71.86,
+        "session_high": 73.07,
+        "session_low": 71.23,
+        "session_ts_et": "2026-12-30 10:00 ET",
+        "session_vs_trigger": null,
+        "session_vs_inv": null,
+        "trigger_state_session": null,
+        "trigger_state_premarket": null,
+        "session_tag": "n/a"
       }
     ]
   },
@@ -137130,5 +139083,8 @@
     "stock_reaction": "No stock_reaction column. Null unless that name's notes or catalyst_notes already contain RH pre \u00b1% or \u00b1% pre.",
     "market_reaction": "No market_reaction column. Null unless same-day calendar event_name or notes already print QQQ, SPY, NQ, ES, IWM, Nasdaq, S&P, or Dow with a percent.",
     "sector_reaction": "No sector_reaction column. Null unless same-day calendar event_name or notes already print SMH, XLF, XLE, XLK, XLY, XOP, USO, XLB, or XLI with a percent."
-  }
+  },
+  "session_refresh_at_utc": "2026-12-30T15:13:09.320060Z",
+  "session_refresh_et": "2026-12-30T10:13:09.320060-05:00",
+  "session_bar_last_et": "2026-12-30 10:00 ET"
 }
