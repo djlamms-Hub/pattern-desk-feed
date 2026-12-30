@@ -1,52 +1,46 @@
 {
   "schema": "desk-cluster-tags-v1",
-  "session_date": "2026-12-29",
-  "as_of_et": "2026-12-29T07:24:45-05:00",
+  "session_date": "2026-12-30",
+  "as_of_et": "2026-12-30T07:27:10-05:00",
   "source": "MAS daily brief",
   "display_only": true,
   "clusters": {
-    "ai_chips_china_curbs": {
-      "label": "AI chips · China export curbs",
-      "size": 5,
-      "direction": "down",
-      "basis": "Reuters 12/29: Intel, AMD and Broadcom were lower premarket amid looming curbs on chip exports to China. Separate 12/28 headlines tied Marvell and Super Micro declines to Trump letting the chip export bill become law.",
+    "cyber_gemini_code_theft": {
+      "label": "Cybersecurity · Gemini code theft",
+      "size": 3,
+      "direction": "up",
+      "basis": "Stock Titan 12/30: CrowdStrike, Fortinet and Palo Alto Networks rose premarket after Google disclosed that code from two Gemini AI models was copied. Stock Jabber 12/29 also named all three in the prior session's cybersecurity rally.",
       "source_urls": [
-        "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
-        "https://www.tikr.com/blog/marvell-falls-1-as-trump-lets-chip-export-bill-that-can-cause-lots-of-problems-become-law?ref=yahoofinance&tlnk=yf-261228-q3q3m8p2&.tsrc=rss",
-        "https://www.tikr.com/blog/super-micro-falls-4-as-trump-lets-chip-bill-become-law-bad-and-dangerous?ref=yahoofinance&tlnk=yf-261228-pq9q44xm&.tsrc=rss"
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+        "https://www.stockjabber.com/news/3645/cybersecurity-stocks-rally-after-google-confirms-gemini-ai-model-code-theft"
       ]
     },
-    "ai_infra_openai_miss": {
-      "label": "AI infrastructure · OpenAI miss",
+    "oracle_broadcom_openai_loan": {
+      "label": "AI chips · Oracle-Broadcom loan",
       "size": 2,
-      "direction": "down",
-      "basis": "24/7 Wall St. 12/28: Nebius and CoreWeave fell 4% as OpenAI reportedly missed its internal fourth-quarter target and burned billions in cash.",
+      "direction": "mixed",
+      "basis": "Verdict 12/30 reported a $16bn financing link between Oracle and Broadcom for OpenAI chips; The Information 12/29 separately reported Oracle was seeking up to $16bn to buy OpenAI's chips.",
       "source_urls": [
-        "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/?.tsrc=rss"
+        "https://www.verdict.co.uk/oracle-16bn-broadcom-loan-openai/",
+        "https://finance.yahoo.com/technology/ai/articles/oracle-seeks-borrow-16-bln-033612825.html"
       ]
     }
   },
   "symbols": {
-    "INTC": {
-      "cluster_id": "ai_chips_china_curbs"
+    "CRWD": {
+      "cluster_id": "cyber_gemini_code_theft"
     },
-    "AMD": {
-      "cluster_id": "ai_chips_china_curbs"
+    "FTNT": {
+      "cluster_id": "cyber_gemini_code_theft"
+    },
+    "PANW": {
+      "cluster_id": "cyber_gemini_code_theft"
+    },
+    "ORCL": {
+      "cluster_id": "oracle_broadcom_openai_loan"
     },
     "AVGO": {
-      "cluster_id": "ai_chips_china_curbs"
-    },
-    "MRVL": {
-      "cluster_id": "ai_chips_china_curbs"
-    },
-    "SMCI": {
-      "cluster_id": "ai_chips_china_curbs"
-    },
-    "NBIS": {
-      "cluster_id": "ai_infra_openai_miss"
-    },
-    "CRWV": {
-      "cluster_id": "ai_infra_openai_miss"
+      "cluster_id": "oracle_broadcom_openai_loan"
     }
   }
 }
