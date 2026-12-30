@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of_utc": "2026-12-30T15:01:22Z",
-  "as_of_et": "2026-12-30T10:01:22-05:00",
+  "as_of_utc": "2026-12-30T15:04:15Z",
+  "as_of_et": "2026-12-30T10:04:15-05:00",
   "session_date": "2026-12-30",
   "source": "yfinance 5m RTH via scripts/discovery/intraday_bars.py",
   "source_ok": true,
@@ -10,7 +10,7 @@
   "symbols": {
     "SLV": {
       "last": 37.24,
-      "vwap": 37.1395,
+      "vwap": 37.1396,
       "vwap_side": "above",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
@@ -118,7 +118,7 @@
     },
     "DVN": {
       "last": 43.82,
-      "vwap": 43.8096,
+      "vwap": 43.8066,
       "vwap_side": "at",
       "vwap_reclaim_time": null,
       "vwap_loss_time": "09:35",
@@ -154,7 +154,7 @@
     },
     "FTNT": {
       "last": 215.18,
-      "vwap": 214.055,
+      "vwap": 214.0549,
       "vwap_side": "above",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
@@ -190,7 +190,7 @@
     },
     "IBM": {
       "last": 288.5799,
-      "vwap": 286.7094,
+      "vwap": 286.7972,
       "vwap_side": "above",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
@@ -303,9 +303,9 @@
     },
     "NVDA": {
       "last": 138.75,
-      "vwap": 138.6162,
+      "vwap": 138.168,
       "vwap_side": "above",
-      "vwap_reclaim_time": "09:55",
+      "vwap_reclaim_time": "09:45",
       "vwap_loss_time": null,
       "or_high": 140.4799,
       "or_low": 136.79,
@@ -339,7 +339,7 @@
     },
     "PANW": {
       "last": 532.125,
-      "vwap": 528.7625,
+      "vwap": 528.7626,
       "vwap_side": "above",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
@@ -389,7 +389,7 @@
     },
     "SPY": {
       "last": 736.18,
-      "vwap": 736.2872,
+      "vwap": 736.2926,
       "vwap_side": "at",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
