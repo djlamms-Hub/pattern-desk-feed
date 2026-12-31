@@ -5,8 +5,8 @@
   "display_only": true,
   "settle_rule": "rth-60m-no-new-extreme+higher-low-v1",
   "session_date": "2026-12-31",
-  "as_of_utc": "2026-12-31T19:05:30Z",
-  "as_of_et": "2026-12-31T14:05:30-05:00",
+  "as_of_utc": "2026-12-31T19:52:42Z",
+  "as_of_et": "2026-12-31T14:52:42-05:00",
   "detected_at_et": "11:48",
   "tier": 2,
   "tier_label": "Shock",
@@ -242,6 +242,61 @@
             "passed": 1,
             "usable": 7,
             "share": 0.143
+          }
+        },
+        {
+          "at_et": "14:52",
+          "settled": false,
+          "driver_settled": false,
+          "cluster_settled": false,
+          "stale": false,
+          "new_extreme": [],
+          "decision": "failed",
+          "checks": {
+            "BTC-USD": {
+              "bars": 64,
+              "stale": false,
+              "last_bar_age_min": 2.7,
+              "last_bar_end": "2026-12-31T14:50:00-05:00",
+              "session_extreme": 51146.328125,
+              "extreme_ts": "09:35",
+              "extreme_age_min": 315.0,
+              "held_bars": 62,
+              "bounce": 48834.058594,
+              "bounce_ts": "11:50",
+              "swing": 49335.070312,
+              "swing_ts": "14:40",
+              "swing_held_bars": 1,
+              "higher_low": null,
+              "ok": false,
+              "lower_high": true,
+              "why": "higher low / lower high held only 1/12 bars"
+            },
+            "IBIT": {
+              "bars": 64,
+              "stale": false,
+              "last_bar_age_min": 2.7,
+              "last_bar_end": "2026-12-31T14:50:00-05:00",
+              "session_extreme": 28.975,
+              "extreme_ts": "09:35",
+              "extreme_age_min": 315.0,
+              "held_bars": 62,
+              "bounce": 27.6201,
+              "bounce_ts": "11:50",
+              "swing": 27.913401,
+              "swing_ts": "14:40",
+              "swing_held_bars": 1,
+              "higher_low": null,
+              "ok": false,
+              "lower_high": true,
+              "why": "higher low / lower high held only 1/12 bars"
+            }
+          },
+          "cluster": {
+            "settled": false,
+            "passed": 0,
+            "usable": 7,
+            "share": 0.0
           }
         }
       ],
