@@ -5,8 +5,8 @@
   "display_only": true,
   "settle_rule": "rth-60m-no-new-extreme+higher-low-v1",
   "session_date": "2026-12-31",
-  "as_of_utc": "2026-12-31T16:48:23Z",
-  "as_of_et": "2026-12-31T11:48:23-05:00",
+  "as_of_utc": "2026-12-31T17:48:38Z",
+  "as_of_et": "2026-12-31T12:48:38-05:00",
   "detected_at_et": "11:48",
   "tier": 2,
   "tier_label": "Shock",
@@ -127,6 +127,61 @@
               "higher_low": null,
               "ok": false,
               "why": "still at bounce low"
+            }
+          },
+          "cluster": {
+            "settled": false,
+            "passed": 0,
+            "usable": 7,
+            "share": 0.0
+          }
+        },
+        {
+          "at_et": "12:48",
+          "settled": false,
+          "driver_settled": false,
+          "cluster_settled": false,
+          "stale": false,
+          "new_extreme": [],
+          "decision": "failed",
+          "checks": {
+            "BTC-USD": {
+              "bars": 39,
+              "stale": false,
+              "last_bar_age_min": 3.6,
+              "last_bar_end": "2026-12-31T12:45:00-05:00",
+              "session_extreme": 51146.328125,
+              "extreme_ts": "09:35",
+              "extreme_age_min": 190.0,
+              "held_bars": 37,
+              "bounce": 48834.058594,
+              "bounce_ts": "11:50",
+              "swing": 49241.171875,
+              "swing_ts": "12:25",
+              "swing_held_bars": 3,
+              "higher_low": null,
+              "ok": false,
+              "lower_high": true,
+              "why": "higher low / lower high held only 3/12 bars"
+            },
+            "IBIT": {
+              "bars": 39,
+              "stale": false,
+              "last_bar_age_min": 3.6,
+              "last_bar_end": "2026-12-31T12:45:00-05:00",
+              "session_extreme": 28.975,
+              "extreme_ts": "09:35",
+              "extreme_age_min": 190.0,
+              "held_bars": 37,
+              "bounce": 27.6201,
+              "bounce_ts": "11:50",
+              "swing": 27.860001,
+              "swing_ts": "12:25",
+              "swing_held_bars": 3,
+              "higher_low": null,
+              "ok": false,
+              "lower_high": true,
+              "why": "higher low / lower high held only 3/12 bars"
             }
           },
           "cluster": {
