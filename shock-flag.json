@@ -5,8 +5,8 @@
   "display_only": true,
   "settle_rule": "rth-60m-no-new-extreme+higher-low-v1",
   "session_date": "2026-12-31",
-  "as_of_utc": "2026-12-31T17:48:38Z",
-  "as_of_et": "2026-12-31T12:48:38-05:00",
+  "as_of_utc": "2026-12-31T19:05:30Z",
+  "as_of_et": "2026-12-31T14:05:30-05:00",
   "detected_at_et": "11:48",
   "tier": 2,
   "tier_label": "Shock",
@@ -76,11 +76,11 @@
   },
   "settle": {
     "crypto": {
-      "status": "pending",
+      "status": "provisional",
       "earliest_et": "11:30",
       "last_check_et": "14:35",
       "shock_sign": 1,
-      "settle_time": null,
+      "settle_time": "14:05",
       "checks": [
         {
           "at_et": "11:48",
@@ -190,8 +190,65 @@
             "usable": 7,
             "share": 0.0
           }
+        },
+        {
+          "at_et": "14:05",
+          "settled": true,
+          "driver_settled": true,
+          "cluster_settled": false,
+          "stale": false,
+          "new_extreme": [],
+          "decision": "passed",
+          "checks": {
+            "BTC-USD": {
+              "bars": 55,
+              "stale": false,
+              "last_bar_age_min": 0.5,
+              "last_bar_end": "2026-12-31T14:05:00-05:00",
+              "session_extreme": 51146.328125,
+              "extreme_ts": "09:35",
+              "extreme_age_min": 270.0,
+              "held_bars": 53,
+              "bounce": 48834.058594,
+              "bounce_ts": "11:50",
+              "swing": 49241.171875,
+              "swing_ts": "12:25",
+              "swing_held_bars": 19,
+              "higher_low": null,
+              "ok": true,
+              "lower_high": true
+            },
+            "IBIT": {
+              "bars": 55,
+              "stale": false,
+              "last_bar_age_min": 0.5,
+              "last_bar_end": "2026-12-31T14:05:00-05:00",
+              "session_extreme": 28.975,
+              "extreme_ts": "09:35",
+              "extreme_age_min": 270.0,
+              "held_bars": 53,
+              "bounce": 27.6201,
+              "bounce_ts": "11:50",
+              "swing": 27.860001,
+              "swing_ts": "12:25",
+              "swing_held_bars": 19,
+              "higher_low": null,
+              "ok": true,
+              "lower_high": true
+            }
+          },
+          "cluster": {
+            "settled": false,
+            "passed": 1,
+            "usable": 7,
+            "share": 0.143
+          }
         }
-      ]
+      ],
+      "extreme_at_settle": {
+        "BTC-USD": 51146.328125,
+        "IBIT": 28.975
+      }
     }
   },
   "official_levels_source": "djlamms-Hub/predictive-patterns-production@563287e:archive/trader-levels/results/user-levels/2026-12/open_watch_2026-12-31.xlsx"
