@@ -1,0 +1,37 @@
+{
+  "checks": [
+    {
+      "at_et": "2026-12-31T12:40:20-05:00",
+      "errors": [],
+      "flag_source": "official",
+      "notes": [],
+      "shock_tier": 2,
+      "slot": "12:35"
+    }
+  ],
+  "drivers": {
+    "crypto": {
+      "cluster_n": 7,
+      "symbols": [
+        "BTC-USD",
+        "IBIT"
+      ]
+    }
+  },
+  "flag_source": "official",
+  "names": {},
+  "schema": "shock-rebound-shadow-state-v1",
+  "session_date": "2026-12-31",
+  "settle": {
+    "crypto": {
+      "settle_time_et": null,
+      "status": "not_applicable",
+      "why": "up shock; the rebound log is down-shock only"
+    }
+  },
+  "settle_rule": "rth-60m-no-new-extreme+higher-low-v1",
+  "shadow_only": true,
+  "shock_tier": 2,
+  "updated_et": "2026-12-31T12:40:20-05:00",
+  "version": "shock_rebound_shadow_v1"
+}
