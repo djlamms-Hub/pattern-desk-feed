@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T19:04:05Z",
+  "capturedAt": "2026-12-31T19:37:05Z",
   "note": "Live Robinhood overlay. This desk never places orders.",
   "pendingOrders": [],
   "accounts": [
@@ -57,8 +57,8 @@
           "multiplier": 100,
           "openedAt": "2026-12-29T15:03:01.242474Z",
           "lastBid": 0.12,
-          "lastAsk": 0.26,
-          "lastMark": 0.19,
+          "lastAsk": 0.25,
+          "lastMark": 0.185,
           "hardFloor": 0.111,
           "cost_flag": "ok"
         }
