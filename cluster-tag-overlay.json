@@ -1,28 +1,37 @@
 {
   "schema": "desk-cluster-tags-v1",
-  "session_date": "2026-12-30",
-  "as_of_et": "2026-12-30T07:27:10-05:00",
+  "session_date": "2026-12-31",
+  "as_of_et": "2026-12-31T07:25:29-05:00",
   "source": "MAS daily brief",
   "display_only": true,
   "clusters": {
     "cyber_gemini_code_theft": {
       "label": "Cybersecurity · Gemini code theft",
-      "size": 3,
+      "size": 4,
       "direction": "up",
-      "basis": "Stock Titan 12/30: CrowdStrike, Fortinet and Palo Alto Networks rose premarket after Google disclosed that code from two Gemini AI models was copied. Stock Jabber 12/29 also named all three in the prior session's cybersecurity rally.",
+      "basis": "December 30 headlines: CrowdStrike, Fortinet and Palo Alto Networks rallied after the Gemini code theft; Fastly also rallied amid the Google AI code theft and cybersecurity concerns.",
       "source_urls": [
-        "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
-        "https://www.stockjabber.com/news/3645/cybersecurity-stocks-rally-after-google-confirms-gemini-ai-model-code-theft"
+        "https://finance.yahoo.com/markets/stocks/articles/gemini-code-theft-triggers-cybersecurity-232250783.html",
+        "https://www.msn.com/en-us/money/top-stocks/fastly-stock-rallies-amid-google-ai-code-theft-cybersecurity-concerns/ar-AA2kCV5X"
       ]
     },
-    "oracle_broadcom_openai_loan": {
-      "label": "AI chips · Oracle-Broadcom loan",
+    "bigtech_california_legal": {
+      "label": "Big tech · California legal loss",
       "size": 2,
-      "direction": "mixed",
-      "basis": "Verdict 12/30 reported a $16bn financing link between Oracle and Broadcom for OpenAI chips; The Information 12/29 separately reported Oracle was seeking up to $16bn to buy OpenAI's chips.",
+      "direction": "down",
+      "basis": "Yahoo Finance December 31: Google, Meta and TikTok lost a major legal fight in California.",
       "source_urls": [
-        "https://www.verdict.co.uk/oracle-16bn-broadcom-loan-openai/",
-        "https://finance.yahoo.com/technology/ai/articles/oracle-seeks-borrow-16-bln-033612825.html"
+        "https://finance.yahoo.com/media-advertising/articles/google-meta-tiktok-lose-major-110418841.html"
+      ]
+    },
+    "brokerage_bernstein_pt_cuts": {
+      "label": "Crypto brokers · Bernstein PT cuts",
+      "size": 2,
+      "direction": "down",
+      "basis": "Yahoo Finance December 31: Bernstein cut its price target on Coinbase to $200 from $250 and on Robinhood to $125 from $160.",
+      "source_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/bernstein-adjusts-price-target-coinbase-110036171.html",
+        "https://finance.yahoo.com/markets/stocks/articles/bernstein-adjusts-price-target-robinhood-110033333.html"
       ]
     }
   },
@@ -36,11 +45,20 @@
     "PANW": {
       "cluster_id": "cyber_gemini_code_theft"
     },
-    "ORCL": {
-      "cluster_id": "oracle_broadcom_openai_loan"
+    "FSLY": {
+      "cluster_id": "cyber_gemini_code_theft"
     },
-    "AVGO": {
-      "cluster_id": "oracle_broadcom_openai_loan"
+    "GOOGL": {
+      "cluster_id": "bigtech_california_legal"
+    },
+    "META": {
+      "cluster_id": "bigtech_california_legal"
+    },
+    "COIN": {
+      "cluster_id": "brokerage_bernstein_pt_cuts"
+    },
+    "HOOD": {
+      "cluster_id": "brokerage_bernstein_pt_cuts"
     }
   }
 }
