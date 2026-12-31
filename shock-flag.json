@@ -4,39 +4,41 @@
   "detector_version": "shock-monitor-v1",
   "display_only": true,
   "settle_rule": "rth-60m-no-new-extreme+higher-low-v1",
-  "session_date": "2026-12-30",
-  "as_of_utc": "2026-12-30T15:48:52Z",
-  "as_of_et": "2026-12-30T10:48:52-05:00",
-  "detected_at_et": "10:48",
-  "tier": 0,
-  "tier_label": "Normal",
-  "banner": null,
-  "drivers": [],
+  "session_date": "2026-12-31",
+  "as_of_utc": "2026-12-31T16:48:23Z",
+  "as_of_et": "2026-12-31T11:48:23-05:00",
+  "detected_at_et": "11:48",
+  "tier": 2,
+  "tier_label": "Shock",
+  "banner": "Shock mode: crypto (BTC +5.1%, basket +3.0%) — cards below were built before the move",
+  "drivers": [
+    "crypto"
+  ],
   "fired_rules": {
-    "factor": false,
+    "factor": true,
     "index": false,
-    "tier1": false
+    "tier1": true
   },
   "suppressed_prior_tier2": false,
   "inputs": {
-    "btc_ovn": 0.02297,
-    "btc_ref": 47900.91,
-    "btc_0925": 49001.1,
-    "crypto_gap": 0.0144,
+    "btc_ovn": 0.05072,
+    "btc_ref": 48245.66,
+    "btc_0925": 50692.88,
+    "crypto_gap": 0.02963,
     "crypto_basket_n": 7,
-    "spy_gap": 0.0002,
-    "qqq_gap": 0.00243,
-    "pct_pinvalid": 0.4507,
-    "prior_session": "2026-12-29"
+    "spy_gap": -0.0018,
+    "qqq_gap": -0.00191,
+    "pct_pinvalid": 0.52778,
+    "prior_session": "2026-12-30"
   },
   "inputs_missing": [],
   "card_counts_at_open": {
-    "zoned": 71,
-    "with_open": 71,
-    "stopped": 5,
-    "past_t1": 12,
-    "ran": 15,
-    "valid": 39
+    "zoned": 72,
+    "with_open": 72,
+    "stopped": 8,
+    "past_t1": 14,
+    "ran": 16,
+    "valid": 34
   },
   "thresholds": {
     "tier2": {
@@ -61,7 +63,81 @@
       "BTDR"
     ]
   },
-  "clusters": {},
-  "settle": {},
-  "official_levels_source": "djlamms-Hub/predictive-patterns-production@343f030:archive/trader-levels/results/user-levels/2026-12/open_watch_2026-12-30.xlsx"
+  "clusters": {
+    "crypto": [
+      "COIN",
+      "CRCL",
+      "GLXY",
+      "IBIT",
+      "MARA",
+      "MSTR",
+      "RIOT"
+    ]
+  },
+  "settle": {
+    "crypto": {
+      "status": "pending",
+      "earliest_et": "11:30",
+      "last_check_et": "14:35",
+      "shock_sign": 1,
+      "settle_time": null,
+      "checks": [
+        {
+          "at_et": "11:48",
+          "settled": false,
+          "driver_settled": false,
+          "cluster_settled": false,
+          "stale": false,
+          "new_extreme": [],
+          "decision": "failed",
+          "checks": {
+            "BTC-USD": {
+              "bars": 27,
+              "stale": false,
+              "last_bar_age_min": 3.4,
+              "last_bar_end": "2026-12-31T11:45:00-05:00",
+              "session_extreme": 51146.328125,
+              "extreme_ts": "09:35",
+              "extreme_age_min": 130.0,
+              "held_bars": 25,
+              "bounce": 49109.46875,
+              "bounce_ts": "11:30",
+              "swing": 49340.890625,
+              "swing_ts": "11:35",
+              "swing_held_bars": 1,
+              "higher_low": null,
+              "ok": false,
+              "lower_high": true,
+              "why": "higher low / lower high held only 1/12 bars"
+            },
+            "IBIT": {
+              "bars": 27,
+              "stale": false,
+              "last_bar_age_min": 3.4,
+              "last_bar_end": "2026-12-31T11:45:00-05:00",
+              "session_extreme": 28.975,
+              "extreme_ts": "09:35",
+              "extreme_age_min": 130.0,
+              "held_bars": 25,
+              "bounce": 27.780001,
+              "bounce_ts": "11:40",
+              "swing": null,
+              "swing_ts": null,
+              "swing_held_bars": 0,
+              "higher_low": null,
+              "ok": false,
+              "why": "still at bounce low"
+            }
+          },
+          "cluster": {
+            "settled": false,
+            "passed": 0,
+            "usable": 7,
+            "share": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "official_levels_source": "djlamms-Hub/predictive-patterns-production@563287e:archive/trader-levels/results/user-levels/2026-12/open_watch_2026-12-31.xlsx"
 }
