@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "as_of_utc": "2026-12-31T15:01:11Z",
-  "as_of_et": "2026-12-31T10:01:11-05:00",
+  "as_of_utc": "2026-12-31T15:04:16Z",
+  "as_of_et": "2026-12-31T10:04:16-05:00",
   "session_date": "2026-12-31",
   "source": "yfinance 5m RTH via scripts/discovery/intraday_bars.py",
-  "source_ok": true,
-  "error": null,
+  "source_ok": false,
+  "error": "no prior close for: DIS",
   "bar_interval": "5m",
   "symbols": {
     "PANW": {
@@ -51,7 +51,7 @@
     },
     "SLV": {
       "last": 38.635,
-      "vwap": 38.8292,
+      "vwap": 38.8289,
       "vwap_side": "below",
       "vwap_reclaim_time": null,
       "vwap_loss_time": "09:40",
@@ -123,7 +123,7 @@
     },
     "BABA": {
       "last": 81.985,
-      "vwap": 82.3655,
+      "vwap": 82.3549,
       "vwap_side": "below",
       "vwap_reclaim_time": null,
       "vwap_loss_time": "09:35",
@@ -272,7 +272,7 @@
     },
     "CVNA": {
       "last": 77.12,
-      "vwap": 76.4867,
+      "vwap": 76.4798,
       "vwap_side": "above",
       "vwap_reclaim_time": "09:45",
       "vwap_loss_time": null,
@@ -308,7 +308,7 @@
     },
     "CVX": {
       "last": 213.85,
-      "vwap": 213.8783,
+      "vwap": 213.8798,
       "vwap_side": "at",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
@@ -344,16 +344,16 @@
     },
     "DIS": {
       "last": 134.13,
-      "vwap": 134.1746,
+      "vwap": 134.1719,
       "vwap_side": "at",
       "vwap_reclaim_time": null,
       "vwap_loss_time": null,
       "or_high": 134.67,
       "or_low": 133.85,
       "or_break": "inside",
-      "session_return_pct": -0.541,
-      "rs_vs_qqq": -0.189,
-      "rs_vs_spy": -0.227,
+      "session_return_pct": null,
+      "rs_vs_qqq": null,
+      "rs_vs_spy": null,
       "bars_used": 6,
       "entry_state": {
         "state": "amber",
@@ -394,7 +394,7 @@
     },
     "SPY": {
       "last": 727.32,
-      "vwap": 726.4606,
+      "vwap": 726.4232,
       "vwap_side": "above",
       "vwap_reclaim_time": "09:55",
       "vwap_loss_time": null,
